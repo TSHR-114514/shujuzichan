@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>手势水果忍者 · Hand Gesture Ninja</title>
+<script async src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-analytics@latest/lib/analytics.global.js"></script>
+<style>
+  :root{
+    --bg0:#070b18; --bg1:#101a33; --panel:rgba(16,26,51,.72);
+    --line:rgba(120,180,255,.18); --cyan:#4de8ff; --pink:#ff5fa2;
+    --gold:#ffd35c; --green:#6dffb3; --text:#e9f2ff; --muted:#8fa5c8;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;min-height:100%;font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--text)}
+  body{
+    background:
+      radial-gradient(1000px 600px at 12% -10%,rgba(77,232,255,.14),transparent 60%),
+      radial-gradient(900px 600px at 90% 10%,rgba(255,95,162,.12),transparent 60%),
+      linear-gradient(160deg,var(--bg0),var(--bg1) 60%,#070b18);
+    padding:22px 18px 40px;
+  }
+  .app{max-width:1220px;margin:0 auto}
+  header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:14px}
+  .logo{
+    width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:26px;
+    background:linear-gradient(145deg,rgba(77,232,255,.22),rgba(255,95,162,.18));
+    border:1px solid rgba(120,200,255,.35);box-shadow:0 0 26px rgba(77,232,255,.18)
+  }
+  h1{margin:0;font-size:24px;letter-spacing:1px}
+  .sub{margin:4px 0 0;color:var(--muted);font-size:13px}
+  .badge{
+    font-size:12px;padding:8px 13px;border-radius:999px;color:var(--cyan);
+    border:1px solid rgba(77,232,255,.35);background:rgba(77,232,255,.08)
+  }
+  .layout{display:grid;grid-template-columns:minmax(0,1fr) 286px;gap:18px;align-items:start}
+  @media (max-width:900px){.layout{grid-template-columns:1fr}}
+
+  .stage{
+    position:relative;width:100%;aspect-ratio:16/10;border-radius:22px;overflow:hidden;
+    border:1px solid rgba(130,190,255,.24);
+    box-shadow:0 24px 70px rgba(0,0,0,.48),inset 0 0 60px rgba(77,232,255,.05);
+    background:#050914;
+  }
+  #cam{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scaleX(-1);filter:saturate(.82) brightness(.5) contrast(1.08)}
+  #game{position:absolute;inset:0;width:100%;height:100%;z-index:2;display:block;cursor:crosshair}
+  .vignette{position:absolute;inset:0;z-index:1;pointer-events:none;
+    background:radial-gradient(ellipse at center,transparent 42%,rgba(3,7,18,.72) 100%)}
+  .hud{position:absolute;left:0;right:0;top:0;z-index:3;display:flex;justify-content:space-between;align-items:flex-start;padding:16px 18px;pointer-events:none}
+  .hud-box{background:rgba(6,12,28,.55);backdrop-filter:blur(8px);border:1px solid var(--line);border-radius:14px;padding:9px 14px}
+  .hud-label{font-size:11px;color:var(--muted);letter-spacing:2px}
+  .hud-value{font-size:26px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+  .lives{font-size:21px;letter-spacing:3px}
+  .hint{font-size:11px;color:var(--muted);margin-top:3px}
+
+  .gesture-pill{
+    position:absolute;left:18px;bottom:18px;z-index:3;display:flex;align-items:center;gap:10px;
+    background:rgba(6,12,28,.62);backdrop-filter:blur(8px);border:1px solid var(--line);
+    border-radius:999px;padding:8px 15px 8px 9px;pointer-events:none
+  }
+  .gesture-icon{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:rgba(77,232,255,.14);font-size:16px}
+  .gesture-name{font-weight:700;font-size:14px}
+  .gesture-desc{font-size:11px;color:var(--muted)}
+
+  .overlay{
+    position:absolute;inset:0;z-index:6;display:grid;place-items:center;padding:24px;text-align:center;
+    background:rgba(4,8,20,.78);backdrop-filter:blur(10px)
+  }
+  .overlay.hidden{display:none}
+  .card{max-width:560px;width:100%}
+  .kicker{color:var(--cyan);letter-spacing:4px;font-size:12px;margin-bottom:8px}
+  .card h2{margin:0 0 10px;font-size:32px;letter-spacing:2px}
+  .card p{color:#b9c8e2;font-size:14px;line-height:1.75;margin:8px 0}
+  .guide{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:18px 0}
+  .guide div{background:rgba(255,255,255,.045);border:1px solid var(--line);border-radius:12px;padding:11px 8px;font-size:12px;color:#c8d6ef}
+  .guide b{display:block;font-size:18px;margin-bottom:4px}
+  .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+  button{
+    font:inherit;cursor:pointer;border-radius:12px;padding:11px 20px;font-weight:700;font-size:14px;
+    border:1px solid rgba(77,232,255,.45);color:#04101c;background:linear-gradient(135deg,#5df0ff,#7cd8ff);
+    box-shadow:0 8px 24px rgba(77,232,255,.2);transition:.15s transform,.15s filter
+  }
+  button:hover{transform:translateY(-2px);filter:brightness(1.08)}
+  button.ghost{background:rgba(255,255,255,.05);color:var(--text);border-color:var(--line);box-shadow:none}
+  button.small{padding:8px 12px;font-size:12px}
+  .warn{color:#ffb3c8;font-size:12px;margin-top:12px}
+
+  aside{display:flex;flex-direction:column;gap:14px}
+  .panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:16px;backdrop-filter:blur(10px)}
+  .panel h3{margin:0 0 12px;font-size:13px;letter-spacing:2px;color:var(--cyan)}
+  .row{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid rgba(255,255,255,.06)}
+  .row:first-of-type{border-top:0}
+  .emoji{width:32px;text-align:center;font-size:20px}
+  .row-txt{flex:1;font-size:13px}
+  .row-txt small{display:block;color:var(--muted);font-size:11px;margin-top:2px}
+  .skill{margin-top:12px}
+  .skill-head{display:flex;justify-content:space-between;font-size:12px;margin-bottom:6px}
+  .bar{height:7px;border-radius:99px;background:rgba(255,255,255,.09);overflow:hidden}
+  .fill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,var(--cyan),#7aa8ff);transition:width .12s linear}
+  .fill.pink{background:linear-gradient(90deg,var(--pink),#ff9ec5)}
+  .fill.gold{background:linear-gradient(90deg,var(--gold),#ff9f5c)}
+  .status{display:flex;align-items:center;gap:8px;font-size:12px;color:var(--muted)}
+  .dot{width:8px;height:8px;border-radius:50%;background:#64748b;box-shadow:0 0 0 0 rgba(109,255,179,.4)}
+  .dot.on{background:var(--green);animation:pulse 1.6s infinite}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(109,255,179,.45)}70%{box-shadow:0 0 0 9px rgba(109,255,179,0)}100%{box-shadow:0 0 0 0 rgba(109,255,179,0)}}
+  .tips{font-size:12px;color:var(--muted);line-height:1.8}
+  .tips b{color:#dce9ff}
+  footer{margin-top:16px;text-align:center;color:#5f7396;font-size:11px}
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="brand">
+      <div class="logo">🖐️</div>
+      <div><h1>手势水果忍者</h1><p class="sub">摄像头捕捉手部动作 · 挥手切水果 · 手势释放技能</p></div>
+    </div>
+    <div class="badge">MediaPipe Hands · 实时骨骼追踪</div>
+  </header>
+
+  <div class="layout">
+    <div class="stage" id="stage">
+      <video id="cam" playsinline muted></video>
+      <div class="vignette"></div>
+      <canvas id="game"></canvas>
+
+      <div class="hud">
+        <div class="hud-box">
+          <div class="hud-label">SCORE</div>
+          <div class="hud-value" id="score">0</div>
+          <div class="hint">最高 <span id="best">0</span></div>
+        </div>
+        <div style="display:flex;gap:10px;align-items:flex-start">
+          <div class="hud-box" id="comboBox" style="display:none">
+            <div class="hud-label">COMBO</div><div class="hud-value" style="color:var(--gold)" id="combo">x2</div>
+          </div>
+          <div class="hud-box">
+            <div class="hud-label">LIFE</div>
+            <div class="lives" id="lives">❤️❤️❤️</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="gesture-pill">
+        <div class="gesture-icon" id="gIcon">✋</div>
+        <div><div class="gesture-name" id="gName">等待手势</div><div class="gesture-desc" id="gDesc">把手放进画面里试试</div></div>
+      </div>
+
+      <div class="overlay" id="overlay">
+        <div class="card">
+          <div class="kicker">HAND GESTURE GAME</div>
+          <h2 id="ovTitle">用手，切开整个屏幕</h2>
+          <p id="ovText">允许摄像头后，识别到的手指尖会变成你的“刀刃”。挥动手指切开水果，别碰黑色炸弹，也别让水果掉出去。</p>
+          <div class="guide" id="ovGuide">
+            <div><b>✋</b>张开手掌<br>正常切水果</div>
+            <div><b>✌️</b>比耶<br>8 秒双倍积分</div>
+            <div><b>👌</b>OK 手势<br>3 秒慢动作</div>
+            <div><b>✊→✋</b>握拳蓄力后张开<br>冲击波全屏清除</div>
+            <div><b>☝️</b>食指<br>精准刀刃</div>
+            <div><b>💥</b>黑色炸弹<br>切到扣 1 条命</div>
+          </div>
+          <div class="btns" id="ovBtns">
+            <button id="btnStart">开启摄像头开始</button>
+            <button class="ghost" id="btnDemo">无摄像头 · 鼠标试玩</button>
+          </div>
+          <div class="warn" id="ovWarn">摄像头画面只在本机浏览器内处理，不会上传。</div>
+        </div>
+      </div>
+    </div>
+
+    <aside>
+      <div class="panel">
+        <h3>状态</h3>
+        <div class="status"><span class="dot" id="camDot"></span><span id="camText">摄像头未开启</span></div>
+        <div class="row"><div class="emoji">🎯</div><div class="row-txt">当前手势<small id="sideGesture">未检测到手</small></div></div>
+        <div class="row"><div class="emoji">⚡</div><div class="row-txt">连击倍率<small id="sideCombo">x1</small></div></div>
+      </div>
+
+      <div class="panel">
+        <h3>手势技能</h3>
+        <div class="skill">
+          <div class="skill-head"><span>✌️ 双倍积分</span><span id="doubleState">就绪</span></div>
+          <div class="bar"><div class="fill" id="doubleBar" style="width:100%"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>👌 时间冻结</span><span id="freezeState">就绪</span></div>
+          <div class="bar"><div class="fill pink" id="freezeBar" style="width:100%"></div></div>
+        </div>
+        <div class="skill">
+          <div class="skill-head"><span>✊ 冲击波蓄力</span><span id="chargeState">握拳蓄力</span></div>
+          <div class="bar"><div class="fill gold" id="chargeBar" style="width:0%"></div></div>
+        </div>
+        <div style="margin-top:12px;display:flex;gap:8px">
+          <button class="ghost small" id="btnPause">暂停</button>
+          <button class="ghost small" id="btnRestart">重开</button>
+        </div>
+      </div>
+
+      <div class="panel">
+        <h3>操作提示</h3>
+        <div class="tips">
+          <b>摄像头模式</b>：手离摄像头 40–80 cm，光线充足、背景干净，识别更稳。<br>
+          <b>鼠标模式</b>：按住鼠标左键快速划过水果即可切开；<b>1</b> 双倍积分、<b>2</b> 慢动作、<b>空格</b> 冲击波。<br>
+          <b>小技巧</b>：连续快速切 3 个以上水果会触发连击加分。
+        </div>
+      </div>
+    </aside>
+  </div>
+  <footer>Local-only hand tracking · 无需后端 · 数据不离开浏览器</footer>
+</div>
+
+<script>
+/* ============ 基础状态 ============ */
+const W = 1000, H = 625;
+const canvas = document.getElementById('game');
+const ctx = canvas.getContext('2d');
+const dpr = Math.min(window.devicePixelRatio || 1, 2);
+canvas.width = W * dpr; canvas.height = H * dpr;
+ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+const stage = document.getElementById('stage');
+const video = document.getElementById('cam');
+
+const S = {
+  running:false, paused:false, over:false, mode:null,
+  score:0, best:+(localStorage.getItem('hgn-best')||0), lives:3,
+  fruits:[], halves:[], particles:[], rings:[], trail:[],
+  spawnTimer:0, lastSlice:0, combo:0, shake:0, flash:0,
+  doubleUntil:0, freezeUntil:0, doubleCD:0, freezeCD:0,
+  gesture:'none', prevGesture:'none', gestureSince:0,
+  fistCharge:0, fistStart:0, hand:null, tips:[], lastTips:new Map(),
+  mouse:{x:W/2,y:H/2,down:false,lastX:W/2,lastY:H/2,lastT:0},
+  now:0, lastFrame:0
+};
+document.getElementById('best').textContent = S.best;
+
+/* ============ 工具 ============ */
+const rand=(a,b)=>a+Math.random()*(b-a);
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const $=id=>document.getElementById(id);
+
+function loadScript(urls){
+  return new Promise((resolve,reject)=>{
+    let i=0;
+    const next=()=>{
+      if(i>=urls.length){reject(new Error('全部 CDN 加载失败'));return;}
+      const sc=document.createElement('script');
+      sc.src=urls[i++]; sc.crossOrigin='anonymous';
+      sc.onload=()=>resolve(sc.src);
+      sc.onerror=next;
+      document.head.appendChild(sc);
+    };
+    next();
+  });
+}
+
+/* ============ MediaPipe 手部识别 ============ */
+let hands=null, sending=false, detectStarted=false;
+const MP_VER='0.4.1675469240';
+const MP_URLS=[
+  `https://cdn.jsdelivr.net/npm/@mediapipe/hands@${MP_VER}/hands.js`,
+  `https://unpkg.com/@mediapipe/hands@${MP_VER}/hands.js`
+];
+
+async function initHands(){
+  if(hands) return;
+  const src=await loadScript(MP_URLS);
+  const base=src.substring(0,src.lastIndexOf('/')+1);
+  hands=new window.Hands({locateFile:f=>base+f});
+  hands.setOptions({maxNumHands:1,modelComplexity:1,minDetectionConfidence:.65,minTrackingConfidence:.65});
+  hands.onResults(onHandResults);
+}
+
+function videoAspect(){
+  return (video.videoWidth&&video.videoHeight)?video.videoWidth/video.videoHeight:W/H;
+}
+
+// 把归一化关键点映射到画布坐标（画面做了水平镜像 + object-fit cover）
+function toCanvas(lm){
+  const vw=video.videoWidth||640, vh=video.videoHeight||480;
+  const scale=Math.max(W/vw,H/vh);
+  const dw=vw*scale, dh=vh*scale;
+  const ox=(W-dw)/2, oy=(H-dh)/2;
+  return {x:ox+(1-lm.x)*dw, y:oy+lm.y*dh};
+}
+
+function angleAt(a,b,c){
+  const ax=(a.x-b.x)*videoAspect(), ay=a.y-b.y;
+  const cx=(c.x-b.x)*videoAspect(), cy=c.y-b.y;
+  const d=Math.hypot(ax,ay)*Math.hypot(cx,cy);
+  if(d<1e-6) return 0;
+  return Math.acos(clamp((ax*cx+ay*cy)/d,-1,1))*180/Math.PI;
+}
+function d2(a,b){
+  return Math.hypot((a.x-b.x)*videoAspect(),a.y-b.y);
+}
+
+function classifyGesture(lm){
+  if(!lm) return {name:'none',label:'未检测到手',icon:'✋',desc:'把手放进画面里'};
+  const ext=i=>{
+    const [m,p,d,t]=[i-3,i-2,i-1,i].map(k=>lm[k]);
+    return d2(t,lm[0])>d2(p,lm[0])*1.08 && angleAt(m,p,d)>122 && angleAt(p,d,t)>120;
+  };
+  const index=ext(8), middle=ext(12), ring=ext(16), pinky=ext(20);
+  const thumb=angleAt(lm[2],lm[3],lm[4])>132 && d2(lm[4],lm[5])>d2(lm[3],lm[5])*1.06;
+  const palm=d2(lm[0],lm[9])||1;
+  const n=[index,middle,ring,pinky].filter(Boolean).length;
+  if(d2(lm[4],lm[8])<palm*.46 && middle && ring && pinky)
+    return {name:'ok',label:'OK 👌',icon:'👌',desc:'时间冻结已触发'};
+  if(index&&middle&&!ring&&!pinky)
+    return {name:'v',label:'比耶 ✌️',icon:'✌️',desc:'双倍积分已触发'};
+  if(n===0&&!thumb)
+    return {name:'fist',label:'握拳 ✊',icon:'✊',desc:'正在蓄力，张开释放'};
+  if(n>=4&&thumb)
+    return {name:'open',label:'张开手掌 ✋',icon:'✋',desc:'挥动手指切水果'};
+  if(index&&!middle&&!ring&&!pinky)
+    return {name:'point',label:'食指 ☝️',icon:'☝️',desc:'精准刀刃模式'};
+  if(thumb&&n===0)
+    return {name:'thumb',label:'点赞 👍',icon:'👍',desc:'保持手势继续玩'};
+  return {name:'other',label:'识别中…',icon:'🤚',desc:'试试张开手掌 / 比耶'};
+}
+
+function onHandResults(res){
+  const lms=res.multiHandLandmarks&&res.multiHandLandmarks[0];
+  S.hand=lms||null;
+  if(S.hand){
+    drawHand(lms);
+    S.tips=[8,12,16,20].map(i=>toCanvas(lms[i]));
+    const g=classifyGesture(lms);
+    setGesture(g);
+  }else{
+    S.tips=[];
+    if(S.gesture!=='none') setGesture({name:'none',label:'未检测到手',icon:'✋',desc:'把手放进画面里'});
+  }
+}
+
+function setGesture(g){
+  if(g.name!==S.gesture){
+    // 手势切换：结算握拳蓄力
+    if(S.gesture==='fist'&&S.fistCharge>=.55&&S.running&&!S.paused) fireShockwave();
+    if(S.gesture==='fist'){S.fistStart=0;S.fistCharge=0;}
+    S.gesture=g.name; S.gestureSince=S.now;
+    if(g.name==='v'&&S.running&&!S.paused&&S.doubleCD<=0) activateDouble();
+    if(g.name==='ok'&&S.running&&!S.paused&&S.freezeCD<=0) activateFreeze();
+  }
+  $('gIcon').textContent=g.icon; $('gName').textContent=g.label; $('gDesc').textContent=g.desc;
+  $('sideGesture').textContent=g.label;
+  // 蓄力累积
+  if(g.name==='fist'&&S.running&&!S.paused){
+    if(!S.fistStart) S.fistStart=S.now;
+    S.fistCharge=clamp((S.now-S.fistStart)/900,0,1);
+  }
+}
+
+/* ============ 技能 ============ */
+function activateDouble(){
+  S.doubleUntil=S.now+8000; S.doubleCD=15000;
+  flashMessage('双倍积分 8 秒！','#4de8ff');
+}
+function activateFreeze(){
+  S.freezeUntil=S.now+3000; S.freezeCD=18000;
+  flashMessage('时间冻结 3 秒！','#ff5fa2');
+}
+function fireShockwave(){
+  S.fistCharge=0; S.fistStart=0; S.shake=16; S.flash=1;
+  S.rings.push({x:W/2,y:H/2,r:20,life:1});
+  let n=0;
+  S.fruits.forEach(f=>{if(f.type!=='bomb'){sliceFruit(f,true);n++;}});
+  flashMessage(`冲击波！清除 ${n} 个水果`,'#ffd35c');
+}
+let msg=null;
+function flashMessage(text,color){msg={text,color,life:1.3};}
+
+/* ============ 游戏对象 ============ */
+const FRUITS=[
+  {type:'apple',color:'#ff4d5e',light:'#ff9aa5',name:'苹果'},
+  {type:'orange',color:'#ff9e2c',light:'#ffd08a',name:'橙子'},
+  {type:'melon',color:'#2fd07a',light:'#9df3bf',name:'西瓜'},
+  {type:'lemon',color:'#ffe23d',light:'#fff2a1',name:'柠檬'},
+  {type:'kiwi',color:'#9bd345',light:'#d8f39e',name:'奇异果'}
+];
+function spawnFruit(){
+  const bomb=Math.random()<Math.min(.2,S.score/350+.04);
+  const r=rand(30,46);
+  const x=rand(130,W-130);
+  const f={
+    x, y:H+r+10, vx:rand(-70,70), vy:rand(-620,-500), r,
+    type:bomb?'bomb':FRUITS[Math.floor(Math.random()*FRUITS.length)],
+    angle:rand(0,6.28), spin:rand(-3,3), sliced:false
+  };
+  S.fruits.push(f);
+}
+function sliceFruit(f,shock){
+  if(f.sliced) return;
+  f.sliced=true;
+  if(f.type==='bomb'){
+    S.lives--; S.shake=18; S.flash=.7;
+    for(let i=0;i<24;i++) S.particles.push({x:f.x,y:f.y,vx:rand(-260,260),vy:rand(-260,120),r:rand(3,8),life:1,color:'#ff7a3d'});
+    flashMessage('切到炸弹！-1 生命','#ff7a8a');
+    if(S.lives<=0) gameOver();
+    return;
+  }
+  const now=S.now;
+  S.combo=(now-S.lastSlice<720)?S.combo+1:1;
+  S.lastSlice=now;
+  const base=10+Math.min(S.combo,8)*4;
+  S.score+=Math.round(base*(now<S.doubleUntil?2:1));
+  const dir=rand(.4,1);
+  S.halves.push({x:f.x,y:f.y,vx:-f.r*2.2*dir+rand(-40,40),vy:rand(-160,-60),r:f.r,angle:f.angle,spin:rand(-4,-1),type:f.type,side:-1,life:1.6});
+  S.halves.push({x:f.x,y:f.y,vx:f.r*2.2*dir+rand(-40,40),vy:rand(-160,-60),r:f.r,angle:f.angle,spin:rand(1,4),type:f.type,side:1,life:1.6});
+  for(let i=0;i<12;i++) S.particles.push({x:f.x,y:f.y,vx:rand(-220,220),vy:rand(-280,60),r:rand(2,6),life:1,color:f.type.color||f.type});
+  if(shock) S.score+=5;
+}
+
+/* ============ 绘制 ============ */
+function drawHand(lm){
+  const pts=lm.map(toCanvas);
+  const conn=[[0,1],[1,2],[2,3],[3,4],[0,5],[5,6],[6,7],[7,8],[5,9],[9,10],[10,11],[11,12],[9,13],[13,14],[14,15],[15,16],[13,17],[17,18],[18,19],[19,20],[0,17]];
+  ctx.save();
+  ctx.lineCap='round';
+  ctx.shadowColor='#4de8ff'; ctx.shadowBlur=12;
+  ctx.strokeStyle='rgba(77,232,255,.85)'; ctx.lineWidth=3;
+  ctx.beginPath();
+  conn.forEach(([a,b])=>{ctx.moveTo(pts[a].x,pts[a].y);ctx.lineTo(pts[b].x,pts[b].y);});
+  ctx.stroke();
+  ctx.shadowBlur=0;
+  pts.forEach((p,i)=>{
+    const tip=[4,8,12,16,20].includes(i);
+    ctx.beginPath();ctx.arc(p.x,p.y,tip?6:3.2,0,7);
+    ctx.fillStyle=tip?'#ff5fa2':'rgba(190,245,255,.9)';ctx.fill();
+  });
+  ctx.restore();
+}
+
+function drawFruit(f){
+  ctx.save();ctx.translate(f.x,f.y);ctx.rotate(f.angle);
+  if(f.type==='bomb'){
+    const g=ctx.createRadialGradient(-f.r*.3,-f.r*.3,2,0,0,f.r);
+    g.addColorStop(0,'#4a5570');g.addColorStop(1,'#0b1020');
+    ctx.beginPath();ctx.arc(0,0,f.r,0,7);ctx.fillStyle=g;ctx.fill();
+    ctx.strokeStyle='rgba(160,180,220,.5)';ctx.lineWidth=2;ctx.stroke();
+    ctx.strokeStyle='#c9a06a';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(0,-f.r);ctx.quadraticCurveTo(10,-f.r-16,20,-f.r-10);ctx.stroke();
+    ctx.fillStyle='#ffb84d';ctx.shadowColor='#ff8a3d';ctx.shadowBlur=16;
+    ctx.beginPath();ctx.arc(15,-f.r-11,5,0,7);ctx.fill();
+    ctx.shadowBlur=0;ctx.fillStyle='#fff';ctx.font='bold 22px sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText('✕',0,1);
+  }else{
+    const t=f.type;
+    const g=ctx.createRadialGradient(-f.r*.35,-f.r*.4,2,0,0,f.r);
+    g.addColorStop(0,t.light);g.addColorStop(.55,t.color);g.addColorStop(1,'rgba(0,0,0,.35)');
+    ctx.beginPath();ctx.arc(0,0,f.r,0,7);ctx.fillStyle=g;ctx.fill();
+    ctx.strokeStyle='rgba(255,255,255,.25)';ctx.lineWidth=1.5;ctx.stroke();
+    if(t.type==='melon'){
+      ctx.strokeStyle='rgba(10,80,40,.35)';ctx.lineWidth=3;
+      for(let i=-2;i<=2;i++){ctx.beginPath();ctx.moveTo(i*f.r*.32,-f.r*.92);ctx.quadraticCurveTo(i*f.r*.45,0,i*f.r*.32,f.r*.92);ctx.stroke();}
+    }
+    if(t.type==='orange'){
+      ctx.strokeStyle='rgba(255,240,190,.35)';ctx.lineWidth=1.5;
+      for(let i=0;i<6;i++){ctx.rotate(Math.PI/3);ctx.beginPath();ctx.moveTo(0,0);ctx.lineTo(f.r*.85,0);ctx.stroke();}
+    }
+    ctx.fillStyle='#5bbf62';ctx.beginPath();ctx.ellipse(f.r*.28,-f.r*.9,6,3,-.6,0,7);ctx.fill();
+    ctx.strokeStyle='#7a5230';ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(0,-f.r*.85);ctx.lineTo(2,-f.r*1.12);ctx.stroke();
+  }
+  ctx.restore();
+}
+
+function drawHalf(h){
+  const t=typeof h.type==='string'?{color:'#6dffb3',light:'#c9ffe0'}:h.type;
+  ctx.save();ctx.translate(h.x,h.y);ctx.rotate(h.angle);
+  ctx.beginPath();
+  if(h.side<0) ctx.rect(-h.r*1.2,-h.r*1.2,h.r*1.2,h.r*2.4);
+  else ctx.rect(0,-h.r*1.2,h.r*1.2,h.r*2.4);
+  ctx.clip();
+  const g=ctx.createRadialGradient(-h.r*.3,-h.r*.3,2,0,0,h.r);
+  g.addColorStop(0,t.light);g.addColorStop(1,t.color);
+  ctx.beginPath();ctx.arc(0,0,h.r,0,7);ctx.fillStyle=g;ctx.fill();
+  ctx.restore();
+  ctx.save();ctx.translate(h.x,h.y);ctx.rotate(h.angle);
+  ctx.strokeStyle='rgba(255,255,255,.75)';ctx.lineWidth=2;
+  ctx.beginPath();ctx.moveTo(0,-h.r);ctx.lineTo(0,h.r);ctx.stroke();ctx.restore();
+}
+
+function drawTrail(){
+  if(S.trail.length<2) return;
+  ctx.save();ctx.lineCap='round';ctx.lineJoin='round';
+  for(let i=1;i<S.trail.length;i++){
+    const a=S.trail[i-1],b=S.trail[i];
+    const age=(S.now-b.t)/380;
+    if(age>1||age<0) continue;
+    ctx.strokeStyle=`rgba(120,245,255,${(1-age)*.85})`;
+    ctx.shadowColor='#4de8ff';ctx.shadowBlur=14;
+    ctx.lineWidth=(1-age)*11+1;
+    ctx.beginPath();ctx.moveTo(a.x,a.y);ctx.lineTo(b.x,b.y);ctx.stroke();
+  }
+  ctx.restore();
+}
+
+function drawFX(){
+  S.rings.forEach(r=>{
+    ctx.save();ctx.strokeStyle=`rgba(255,211,92,${r.life*.9})`;ctx.lineWidth=10*r.life;
+    ctx.shadowColor='#ffd35c';ctx.shadowBlur=25;
+    ctx.beginPath();ctx.arc(r.x,r.y,r.r,0,7);ctx.stroke();ctx.restore();
+  });
+  if(S.flash>0){
+    ctx.fillStyle=`rgba(255,240,190,${S.flash*.32})`;ctx.fillRect(0,0,W,H);
+  }
+  if(msg){
+    ctx.save();ctx.globalAlpha=clamp(msg.life,0,1);
+    ctx.textAlign='center';ctx.font='bold 34px "PingFang SC",sans-serif';
+    ctx.fillStyle=msg.color;ctx.shadowColor=msg.color;ctx.shadowBlur=22;
+    ctx.fillText(msg.text,W/2,H*.42);ctx.restore();
+  }
+  if(S.now<S.freezeUntil){
+    ctx.save();ctx.strokeStyle='rgba(255,95,162,.55)';ctx.lineWidth=7;
+    ctx.strokeRect(4,4,W-8,H-8);
+    ctx.fillStyle='rgba(255,95,162,.9)';ctx.font='bold 15px sans-serif';ctx.textAlign='right';
+    ctx.fillText('⏱ TIME FREEZE',W-22,34);ctx.restore();
+  }
+}
+
+/* ============ 主循环 ============ */
+function update(dt){
+  const scale=(S.now<S.freezeUntil)?0.13:1;
+  const g=1150*scale;
+  S.spawnTimer-=dt*1000;
+  if(S.running&&!S.paused&&!S.over&&S.spawnTimer<=0){
+    const count=S.score>160&&Math.random()<.45?2:1;
+    for(let i=0;i<count;i++) spawnFruit();
+    S.spawnTimer=rand(Math.max(430,1050-S.score*2.4),Math.max(650,1450-S.score*2.4));
+  }
+  for(let i=S.fruits.length-1;i>=0;i--){
+    const f=S.fruits[i];
+    f.vy+=g*dt; f.x+=f.vx*dt;f.y+=f.vy*dt;f.angle+=f.spin*dt;
+    if(f.y>H+f.r+90){
+      if(f.type!=='bomb'&&!f.sliced){S.lives--;S.combo=0;flashMessage('漏掉水果！-1 生命','#ff9bb8');if(S.lives<=0)gameOver();}
+      S.fruits.splice(i,1);continue;
+    }
+    if(f.sliced&&f.type!=='bomb') S.fruits.splice(i,1);
+  }
+  for(let i=S.halves.length-1;i>=0;i--){
+    const h=S.halves[i];h.vy+=g*dt;h.x+=h.vx*dt;h.y+=h.vy*dt;h.angle+=h.spin*dt;h.life-=dt;
+    if(h.life<=0||h.y>H+80)S.halves.splice(i,1);
+  }
+  for(let i=S.particles.length-1;i>=0;i--){
+    const p=S.particles[i];p.vy+=700*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;p.life-=dt*1.4;
+    if(p.life<=0)S.particles.splice(i,1);
+  }
+  S.trail=S.trail.filter(p=>S.now-p.t<380);
+  S.rings.forEach(r=>{r.r+=900*dt;r.life-=dt*1.5;});S.rings=S.rings.filter(r=>r.life>0);
+  S.shake*=Math.pow(.001,dt); S.flash=Math.max(0,S.flash-dt*2.2);
+  if(msg){msg.life-=dt;if(msg.life<=0)msg=null;}
+
+  S.doubleCD=Math.max(0,S.doubleCD-dt*1000);
+  S.freezeCD=Math.max(0,S.freezeCD-dt*1000);
+  updateHUD();
+}
+
+function updateHUD(){
+  $('score').textContent=S.score;
+  $('best').textContent=Math.max(S.best,S.score);
+  $('lives').textContent='❤️'.repeat(Math.max(0,S.lives))+'🖤'.repeat(Math.max(0,3-S.lives));
+  const mul=S.combo>=2?S.combo:1;
+  $('comboBox').style.display=mul>=2?'block':'none';
+  $('combo').textContent='x'+mul;
+  $('sideCombo').textContent='x'+mul+(S.now<S.doubleUntil?' · 积分x2':'');
+  const dc=S.doubleCD>0?S.doubleCD/15000:1;
+  $('doubleBar').style.width=(dc*100)+'%';
+  $('doubleState').textContent=S.now<S.doubleUntil?`生效 ${Math.ceil((S.doubleUntil-S.now)/1000)}s`:S.doubleCD>0?`${Math.ceil(S.doubleCD/1000)}s`:'就绪';
+  const fc=S.freezeCD>0?S.freezeCD/18000:1;
+  $('freezeBar').style.width=(fc*100)+'%';
+  $('freezeState').textContent=S.now<S.freezeUntil?`生效 ${Math.ceil((S.freezeUntil-S.now)/1000)}s`:S.freezeCD>0?`${Math.ceil(S.freezeCD/1000)}s`:'就绪';
+  $('chargeBar').style.width=(S.fistCharge*100)+'%';
+  $('chargeState').textContent=S.fistCharge>=.55?'释放！':'握拳蓄力';
+}
+
+function draw(){
+  ctx.clearRect(0,0,W,H);
+  ctx.save();
+  if(S.shake>.3) ctx.translate(rand(-S.shake,S.shake),rand(-S.shake,S.shake));
+  drawTrail();
+  S.halves.forEach(drawHalf);
+  S.fruits.forEach(drawFruit);
+  S.particles.forEach(p=>{
+    ctx.globalAlpha=clamp(p.life,0,1);
+    ctx.fillStyle=p.color;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,7);ctx.fill();
+  });
+  ctx.globalAlpha=1;
+  if(S.mode==='camera'&&S.hand) drawHand(S.hand);
+  drawFX();
+  ctx.restore();
+}
+
+function loop(t){
+  S.now=t;
+  const dt=Math.min((t-S.lastFrame)/1000||0,.05);S.lastFrame=t;
+  if(S.running&&!S.paused&&!S.over) update(dt);
+  draw();
+  requestAnimationFrame(loop);
+}
+requestAnimationFrame(loop);
+
+/* ============ 切割碰撞 ============ */
+function checkSlices(){
+  if(!S.running||S.paused||S.over) return;
+  const tips=S.mode==='mouse'
+    ?(S.mouse.down?[{x:S.mouse.x,y:S.mouse.y}]:[])
+    :S.tips;
+  if(!tips.length) return;
+  const now=S.now;
+  tips.forEach((p,i)=>{
+    const key='t'+i, prev=S.lastTips.get(key);
+    let speed=0;
+    if(prev){const dt=(now-prev.t)/1000;if(dt>0)speed=Math.hypot(p.x-prev.x,p.y-prev.y)/dt;}
+    S.lastTips.set(key,{x:p.x,y:p.y,t:now});
+    if(speed<110) return;
+    S.trail.push({x:p.x,y:p.y,t:now});
+    S.fruits.forEach(f=>{
+      if(Math.hypot(p.x-f.x,p.y-f.y)<f.r+7) sliceFruit(f);
+    });
+  });
+}
+setInterval(checkSlices,16);
+
+/* ============ 启动 / 交互 ============ */
+function hideOverlay(){$('overlay').classList.add('hidden');}
+function showOverlay(title,text,html){
+  $('ovTitle').textContent=title;$('ovText').textContent=text;
+  $('ovGuide').innerHTML=html;
+  $('ovBtns').innerHTML='';
+  $('overlay').classList.remove('hidden');
+}
+function resetGame(){
+  S.score=0;S.lives=3;S.combo=0;S.fruits=[];S.halves=[];S.particles=[];S.trail=[];S.rings=[];
+  S.spawnTimer=600;S.over=false;S.paused=false;S.doubleUntil=0;S.freezeUntil=0;
+  S.lastTips.clear();
+  S.doubleCD=0;S.freezeCD=0;S.fistCharge=0;S.fistStart=0;S.shake=0;S.flash=0;msg=null;
+  $('btnPause').textContent='暂停';
+}
+function startGame(mode){
+  resetGame();S.mode=mode;S.running=true;hideOverlay();
+  if(mode==='camera'){
+    $('camDot').classList.add('on');$('camText').textContent='摄像头已开启 · 识别中';
+  }else{
+    $('camDot').classList.remove('on');$('camText').textContent='鼠标演示模式';
+    video.style.opacity=.18;
+  }
+}
+async function startCamera(){
+  $('btnStart').disabled=true;$('btnStart').textContent='正在初始化…';
+  try{
+    await initHands();
+    const stream=await navigator.mediaDevices.getUserMedia({video:{width:{ideal:640},height:{ideal:480},facingMode:'user'},audio:false});
+    video.srcObject=stream;await video.play();
+    if(!detectStarted){detectStarted=true;detectLoop();}
+    startGame('camera');
+  }catch(err){
+    $('btnStart').disabled=false;$('btnStart').textContent='重试开启摄像头';
+    $('ovWarn').innerHTML=`摄像头或模型加载失败：${err.message||err}。可点击“鼠标试玩”，或检查浏览器权限后重试。`;
+  }
+}
+async function detectLoop(){
+  if(S.mode==='camera'&&video.readyState>=2&&!sending&&hands){
+    sending=true;
+    try{await hands.send({image:video});}catch(e){console.warn('hand detect:',e);}
+    sending=false;
+  }
+  requestAnimationFrame(detectLoop);
+}
+function gameOver(){
+  S.over=true;S.running=false;
+  if(S.score>S.best){S.best=S.score;localStorage.setItem('hgn-best',S.best);}
+  showOverlay('游戏结束','最终得分 '+S.score+' · 最高纪录 '+S.best,
+    '<div><b>✌️</b> 双倍积分</div><div><b>👌</b> 时间冻结</div><div><b>✊→✋</b> 冲击波</div>');
+  const b=document.createElement('button');b.textContent='再来一局';
+  b.onclick=()=>{if(S.mode==='camera')startGame('camera');else startGame('mouse');};
+  $('ovBtns').appendChild(b);
+}
+
+$('btnStart').onclick=startCamera;
+$('btnDemo').onclick=()=>startGame('mouse');
+$('btnPause').onclick=()=>{
+  if(!S.running)return;
+  S.paused=!S.paused;$('btnPause').textContent=S.paused?'继续':'暂停';
+};
+$('btnRestart').onclick=()=>{
+  if(S.mode) startGame(S.mode);
+};
+canvas.addEventListener('pointerdown',e=>{
+  if(S.mode!=='mouse')return;
+  S.mouse.down=true;updateMouse(e);
+});
+canvas.addEventListener('pointermove',e=>{if(S.mode==='mouse')updateMouse(e);});
+window.addEventListener('pointerup',()=>{S.mouse.down=false;S.lastTips.clear();});
+function updateMouse(e){
+  const r=canvas.getBoundingClientRect();
+  S.mouse.x=(e.clientX-r.left)/r.width*W;
+  S.mouse.y=(e.clientY-r.top)/r.height*H;
+}
+window.addEventListener('keydown',e=>{
+  if(S.mode!=='mouse')return;
+  if(e.key==='1')activateDouble();
+  if(e.key==='2')activateFreeze();
+  if(e.code==='Space'){e.preventDefault();fireShockwave();}
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,542 @@
+[
+ {
+  "id": 0,
+  "name": "航拍全景",
+  "photo": "images/p00.jpg",
+  "wide": "images/w00.jpg",
+  "yaw": 4.31815,
+  "pitch": -0.47009,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 1,
+  "name": "田径场",
+  "photo": "images/p01.jpg",
+  "wide": "images/w01.jpg",
+  "yaw": -5.13006,
+  "pitch": -0.25644,
+  "square": true,
+  "category": 1
+ },
+ {
+  "id": 2,
+  "name": "校门",
+  "photo": "images/p02.jpg",
+  "wide": "images/w02.jpg",
+  "yaw": 0.03573,
+  "pitch": 0.23611,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 3,
+  "name": "校训石",
+  "photo": "images/p03.jpg",
+  "wide": "images/w03.jpg",
+  "yaw": -0.01518,
+  "pitch": 0.1127,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 4,
+  "name": "传媒学院",
+  "photo": "images/p04.jpg",
+  "wide": "images/w04.jpg",
+  "yaw": 0.00311,
+  "pitch": 0.4334,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 5,
+  "name": "艺术长廊",
+  "photo": "images/p05.jpg",
+  "wide": "images/w05.jpg",
+  "yaw": -0.24004,
+  "pitch": 0.01244,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 6,
+  "name": "博物馆",
+  "photo": "images/p06.jpg",
+  "wide": "images/w06.jpg",
+  "yaw": -0.0,
+  "pitch": -0.0,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 7,
+  "name": "美术馆",
+  "photo": "images/p07.jpg",
+  "wide": "images/w07.jpg",
+  "yaw": -3.05893,
+  "pitch": 0.03409,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 8,
+  "name": "北苑篮球场",
+  "photo": "images/p08.jpg",
+  "wide": "images/w08.jpg",
+  "yaw": -0.0,
+  "pitch": -0.0,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 9,
+  "name": "大剧院（芭蕾舞学院）",
+  "photo": "images/p09.jpg",
+  "wide": "images/w09.jpg",
+  "yaw": 0.00311,
+  "pitch": 0.21591,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 10,
+  "name": "大剧院（内景）",
+  "photo": "images/p10.jpg",
+  "wide": "images/w10.jpg",
+  "yaw": 0.00777,
+  "pitch": 0.22991,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 11,
+  "name": "第一教学大楼（中庭）",
+  "photo": "images/p11.jpg",
+  "wide": "images/w11.jpg",
+  "yaw": 0.00536,
+  "pitch": 0.50169,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 12,
+  "name": "第一教学楼",
+  "photo": "images/p12.jpg",
+  "wide": "images/w12.jpg",
+  "yaw": -0.04349,
+  "pitch": 0.03728,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 13,
+  "name": "图书馆 行政楼",
+  "photo": "images/p13.jpg",
+  "wide": "images/w13.jpg",
+  "yaw": 1.17105,
+  "pitch": -0.14933,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 14,
+  "name": "图书馆（内景）",
+  "photo": "images/p14.jpg",
+  "wide": "images/w14.jpg",
+  "yaw": -0.01087,
+  "pitch": 0.21902,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 15,
+  "name": "电竞室",
+  "photo": "images/p15.jpg",
+  "wide": "images/w15.jpg",
+  "yaw": -1.98997,
+  "pitch": 0.00733,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 16,
+  "name": "电影大楼",
+  "photo": "images/p16.jpg",
+  "wide": "images/w16.jpg",
+  "yaw": -0.01087,
+  "pitch": 0.29826,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 17,
+  "name": "东门教师活动中心",
+  "photo": "images/p17.jpg",
+  "wide": "images/w17.jpg",
+  "yaw": -0.01398,
+  "pitch": 0.31378,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 18,
+  "name": "东苑足球场",
+  "photo": "images/p18.jpg",
+  "wide": "images/w18.jpg",
+  "yaw": -4.69818,
+  "pitch": -0.19844,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 19,
+  "name": "东苑篮球场",
+  "photo": "images/p19.jpg",
+  "wide": "images/w19.jpg",
+  "yaw": -7.97629,
+  "pitch": -0.58236,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 20,
+  "name": "东苑食堂",
+  "photo": "images/p20.jpg",
+  "wide": "images/w20.jpg",
+  "yaw": 0.04833,
+  "pitch": 0.30765,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 21,
+  "name": "东苑食堂（内景）",
+  "photo": "images/p21.jpg",
+  "wide": "images/w21.jpg",
+  "yaw": 0.20586,
+  "pitch": 0.00545,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 22,
+  "name": "工程大楼",
+  "photo": "images/p22.jpg",
+  "wide": "images/w22.jpg",
+  "yaw": -0.0,
+  "pitch": 0.44579,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 23,
+  "name": "海经影棚",
+  "photo": "images/p23.jpg",
+  "wide": "images/w23.jpg",
+  "yaw": 0.0022,
+  "pitch": 0.30025,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 24,
+  "name": "创新创业大楼",
+  "photo": "images/p24.jpg",
+  "wide": "images/w24.jpg",
+  "yaw": -16.07188,
+  "pitch": 0.01881,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 25,
+  "name": "行政大楼 大堂",
+  "photo": "images/p25.jpg",
+  "wide": "images/w25.jpg",
+  "yaw": 0.10718,
+  "pitch": 0.2796,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 26,
+  "name": "驾校",
+  "photo": "images/p26.jpg",
+  "wide": "images/w26.jpg",
+  "yaw": -3.28459,
+  "pitch": -0.15746,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 27,
+  "name": "南音琴房",
+  "photo": "images/p27.jpg",
+  "wide": "images/w27.jpg",
+  "yaw": 0.03728,
+  "pitch": 0.25319,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 28,
+  "name": "南苑综合大楼（海口经济学院附属艺术学校）",
+  "photo": "images/p28.jpg",
+  "wide": "images/w28.jpg",
+  "yaw": -0.0,
+  "pitch": 0.18485,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 29,
+  "name": "人工湖（音乐舞台）",
+  "photo": "images/p29.jpg",
+  "wide": "images/w29.jpg",
+  "yaw": 0.03883,
+  "pitch": -0.08233,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 30,
+  "name": "人工湖",
+  "photo": "images/p30.jpg",
+  "wide": "images/w30.jpg",
+  "yaw": -0.08725,
+  "pitch": -0.03917,
+  "square": true,
+  "category": 1
+ },
+ {
+  "id": 31,
+  "name": "匹克球场",
+  "photo": "images/p31.jpg",
+  "wide": "images/w31.jpg",
+  "yaw": -4.08004,
+  "pitch": 0.05447,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 32,
+  "name": "沙滩排球场",
+  "photo": "images/p32.jpg",
+  "wide": "images/w32.jpg",
+  "yaw": -7.88555,
+  "pitch": -0.52355,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 33,
+  "name": "沙排小吃街",
+  "photo": "images/p33.jpg",
+  "wide": "images/w33.jpg",
+  "yaw": 0.13095,
+  "pitch": 0.04519,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 34,
+  "name": "实验中心",
+  "photo": "images/p34.jpg",
+  "wide": "images/w34.jpg",
+  "yaw": 0.00777,
+  "pitch": 0.23921,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 35,
+  "name": "体育馆",
+  "photo": "images/p35.jpg",
+  "wide": "images/w35.jpg",
+  "yaw": 0.01087,
+  "pitch": 0.21747,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 36,
+  "name": "音乐厅",
+  "photo": "images/p36.jpg",
+  "wide": "images/w36.jpg",
+  "yaw": 1.32486,
+  "pitch": 0.07135,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 37,
+  "name": "网球场",
+  "photo": "images/p37.jpg",
+  "wide": "images/w37.jpg",
+  "yaw": -0.12271,
+  "pitch": -0.00621,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 38,
+  "name": "西苑食堂",
+  "photo": "images/p38.jpg",
+  "wide": "images/w38.jpg",
+  "yaw": 0.00311,
+  "pitch": 0.29048,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 39,
+  "name": "西苑食堂（内景）",
+  "photo": "images/p39.jpg",
+  "wide": "images/w39.jpg",
+  "yaw": 0.02712,
+  "pitch": -0.02608,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 40,
+  "name": "南洋小街",
+  "photo": "images/p40.jpg",
+  "wide": "images/w40.jpg",
+  "yaw": -0.05868,
+  "pitch": 0.2559,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 41,
+  "name": "中马国际学院",
+  "photo": "images/p41.jpg",
+  "wide": "images/w41.jpg",
+  "yaw": -0.02019,
+  "pitch": 0.25475,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 42,
+  "name": "校史馆",
+  "photo": "images/p42.jpg",
+  "wide": "images/w42.jpg",
+  "yaw": -0.11495,
+  "pitch": -0.00777,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 43,
+  "name": "艺术大楼 中庭",
+  "photo": "images/p43.jpg",
+  "wide": "images/w43.jpg",
+  "yaw": -9.46166,
+  "pitch": 0.03932,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 44,
+  "name": "艺术大楼",
+  "photo": "images/p44.jpg",
+  "wide": "images/w44.jpg",
+  "yaw": -0.02019,
+  "pitch": 0.21591,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 45,
+  "name": "南苑剧场",
+  "photo": "images/p45.jpg",
+  "wide": "images/w45.jpg",
+  "yaw": -0.03826,
+  "pitch": 0.27925,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 46,
+  "name": "南苑舞蹈大楼",
+  "photo": "images/p46.jpg",
+  "wide": "images/w46.jpg",
+  "yaw": 0.04147,
+  "pitch": 0.27091,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 47,
+  "name": "南苑食堂",
+  "photo": "images/p47.jpg",
+  "wide": "images/w47.jpg",
+  "yaw": -0.01965,
+  "pitch": 0.49787,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 48,
+  "name": "南苑食堂（内景）",
+  "photo": "images/p48.jpg",
+  "wide": "images/w48.jpg",
+  "yaw": -4.48276,
+  "pitch": 0.14423,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 49,
+  "name": "游泳馆（室内）",
+  "photo": "images/p49.jpg",
+  "wide": "images/w49.jpg",
+  "yaw": 0.03262,
+  "pitch": 0.0233,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 50,
+  "name": "游泳馆",
+  "photo": "images/p50.jpg",
+  "wide": "images/w50.jpg",
+  "yaw": -0.01553,
+  "pitch": 0.19883,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 51,
+  "name": "游泳池",
+  "photo": "images/p51.jpg",
+  "wide": "images/w51.jpg",
+  "yaw": 0.99575,
+  "pitch": 0.06528,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 52,
+  "name": "电影院",
+  "photo": "images/p52.jpg",
+  "wide": "images/w52.jpg",
+  "yaw": -0.49466,
+  "pitch": -0.27386,
+  "square": false,
+  "category": 1
+ },
+ {
+  "id": 53,
+  "name": "数字展馆",
+  "photo": "images/p53.jpg",
+  "wide": "images/w53.jpg",
+  "yaw": -6.84427,
+  "pitch": -0.06002,
+  "square": false,
+  "category": 1
+ }
+]

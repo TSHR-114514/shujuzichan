@@ -1,0 +1,26054 @@
+  0
+SECTION
+  2
+HEADER
+  9
+$ACADVER
+  1
+AC1024
+  9
+$ACADMAINTVER
+ 70
+6
+  9
+$DWGCODEPAGE
+  3
+ANSI_1252
+  9
+$LASTSAVEDBY
+  1
+ezdxf
+  9
+$INSBASE
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$EXTMIN
+ 10
+1e+20
+ 20
+1e+20
+ 30
+1e+20
+  9
+$EXTMAX
+ 10
+-1e+20
+ 20
+-1e+20
+ 30
+-1e+20
+  9
+$LIMMIN
+ 10
+0.0
+ 20
+0.0
+  9
+$LIMMAX
+ 10
+420.0
+ 20
+297.0
+  9
+$ORTHOMODE
+ 70
+0
+  9
+$REGENMODE
+ 70
+1
+  9
+$FILLMODE
+ 70
+1
+  9
+$QTEXTMODE
+ 70
+0
+  9
+$MIRRTEXT
+ 70
+1
+  9
+$LTSCALE
+ 40
+1.0
+  9
+$ATTMODE
+ 70
+1
+  9
+$TEXTSIZE
+ 40
+2.5
+  9
+$TRACEWID
+ 40
+1.0
+  9
+$TEXTSTYLE
+  7
+OpenSans
+  9
+$CLAYER
+  8
+0
+  9
+$CELTYPE
+  6
+ByLayer
+  9
+$CECOLOR
+ 62
+256
+  9
+$CELTSCALE
+ 40
+1.0
+  9
+$DISPSILH
+ 70
+0
+  9
+$DIMSCALE
+ 40
+1.0
+  9
+$DIMASZ
+ 40
+0.175
+  9
+$DIMEXO
+ 40
+0.125
+  9
+$DIMDLI
+ 40
+3.75
+  9
+$DIMRND
+ 40
+0.0
+  9
+$DIMDLE
+ 40
+0.0
+  9
+$DIMEXE
+ 40
+0.375
+  9
+$DIMTP
+ 40
+0.0
+  9
+$DIMTM
+ 40
+0.0
+  9
+$DIMTXT
+ 40
+0.25
+  9
+$DIMCEN
+ 40
+2.5
+  9
+$DIMTSZ
+ 40
+0.0
+  9
+$DIMTOL
+ 70
+0
+  9
+$DIMLIM
+ 70
+0
+  9
+$DIMTIH
+ 70
+0
+  9
+$DIMTOH
+ 70
+0
+  9
+$DIMSE1
+ 70
+0
+  9
+$DIMSE2
+ 70
+0
+  9
+$DIMTAD
+ 70
+1
+  9
+$DIMZIN
+ 70
+12
+  9
+$DIMBLK
+  1
+ARCHTICK
+  9
+$DIMASO
+ 70
+1
+  9
+$DIMSHO
+ 70
+1
+  9
+$DIMPOST
+  1
+
+  9
+$DIMAPOST
+  1
+
+  9
+$DIMALT
+ 70
+0
+  9
+$DIMALTD
+ 70
+3
+  9
+$DIMALTF
+ 40
+0.03937007874
+  9
+$DIMLFAC
+ 40
+100.0
+  9
+$DIMTOFL
+ 70
+1
+  9
+$DIMTVP
+ 40
+0.0
+  9
+$DIMTIX
+ 70
+0
+  9
+$DIMSOXD
+ 70
+0
+  9
+$DIMSAH
+ 70
+0
+  9
+$DIMBLK1
+  1
+
+  9
+$DIMBLK2
+  1
+
+  9
+$DIMSTYLE
+  2
+EZDXF
+  9
+$DIMCLRD
+ 70
+0
+  9
+$DIMCLRE
+ 70
+0
+  9
+$DIMCLRT
+ 70
+0
+  9
+$DIMTFAC
+ 40
+0.5
+  9
+$DIMGAP
+ 40
+0.1
+  9
+$DIMJUST
+ 70
+0
+  9
+$DIMSD1
+ 70
+0
+  9
+$DIMSD2
+ 70
+0
+  9
+$DIMTOLJ
+ 70
+0
+  9
+$DIMTZIN
+ 70
+8
+  9
+$DIMALTZ
+ 70
+0
+  9
+$DIMALTTZ
+ 70
+0
+  9
+$DIMUPT
+ 70
+1
+  9
+$DIMDEC
+ 70
+2
+  9
+$DIMTDEC
+ 70
+2
+  9
+$DIMALTU
+ 70
+2
+  9
+$DIMALTTD
+ 70
+3
+  9
+$DIMTXSTY
+  7
+OpenSansCondensed-Light
+  9
+$DIMAUNIT
+ 70
+0
+  9
+$DIMADEC
+ 70
+2
+  9
+$DIMALTRND
+ 40
+0.0
+  9
+$DIMAZIN
+ 70
+3
+  9
+$DIMDSEP
+ 70
+46
+  9
+$DIMATFIT
+ 70
+3
+  9
+$DIMFRAC
+ 70
+0
+  9
+$DIMLDRBLK
+  1
+
+  9
+$DIMLUNIT
+ 70
+2
+  9
+$DIMLWD
+ 70
+-2
+  9
+$DIMLWE
+ 70
+-2
+  9
+$DIMTMOVE
+ 70
+2
+  9
+$DIMFXL
+ 40
+1.0
+  9
+$DIMFXLON
+ 70
+0
+  9
+$DIMJOGANG
+ 40
+0.785398163397
+  9
+$DIMTFILL
+ 70
+0
+  9
+$DIMTFILLCLR
+ 70
+0
+  9
+$DIMARCSYM
+ 70
+0
+  9
+$DIMLTYPE
+  6
+
+  9
+$DIMLTEX1
+  6
+
+  9
+$DIMLTEX2
+  6
+
+  9
+$DIMTXTDIRECTION
+ 70
+0
+  9
+$LUNITS
+ 70
+2
+  9
+$LUPREC
+ 70
+4
+  9
+$SKETCHINC
+ 40
+1.0
+  9
+$FILLETRAD
+ 40
+10.0
+  9
+$AUNITS
+ 70
+0
+  9
+$AUPREC
+ 70
+2
+  9
+$MENU
+  1
+.
+  9
+$ELEVATION
+ 40
+0.0
+  9
+$PELEVATION
+ 40
+0.0
+  9
+$THICKNESS
+ 40
+0.0
+  9
+$LIMCHECK
+ 70
+0
+  9
+$CHAMFERA
+ 40
+0.0
+  9
+$CHAMFERB
+ 40
+0.0
+  9
+$CHAMFERC
+ 40
+0.0
+  9
+$CHAMFERD
+ 40
+0.0
+  9
+$SKPOLY
+ 70
+0
+  9
+$TDCREATE
+ 40
+2461375.413923611
+  9
+$TDUCREATE
+ 40
+2458532.153996898
+  9
+$TDUPDATE
+ 40
+2461375.413923611
+  9
+$TDUUPDATE
+ 40
+2458532.1544311
+  9
+$TDINDWG
+ 40
+0.0
+  9
+$TDUSRTIMER
+ 40
+0.0
+  9
+$USRTIMER
+ 70
+1
+  9
+$ANGBASE
+ 50
+0.0
+  9
+$ANGDIR
+ 70
+0
+  9
+$PDMODE
+ 70
+0
+  9
+$PDSIZE
+ 40
+0.0
+  9
+$PLINEWID
+ 40
+0.0
+  9
+$SPLFRAME
+ 70
+0
+  9
+$SPLINETYPE
+ 70
+6
+  9
+$SPLINESEGS
+ 70
+8
+  9
+$HANDSEED
+  5
+3A8
+  9
+$SURFTAB1
+ 70
+6
+  9
+$SURFTAB2
+ 70
+6
+  9
+$SURFTYPE
+ 70
+6
+  9
+$SURFU
+ 70
+6
+  9
+$SURFV
+ 70
+6
+  9
+$UCSBASE
+  2
+
+  9
+$UCSNAME
+  2
+
+  9
+$UCSORG
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSXDIR
+ 10
+1.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSYDIR
+ 10
+0.0
+ 20
+1.0
+ 30
+0.0
+  9
+$UCSORTHOREF
+  2
+
+  9
+$UCSORTHOVIEW
+ 70
+0
+  9
+$UCSORGTOP
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGBOTTOM
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGLEFT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGRIGHT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGFRONT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$UCSORGBACK
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSBASE
+  2
+
+  9
+$PUCSNAME
+  2
+
+  9
+$PUCSORG
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSXDIR
+ 10
+1.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSYDIR
+ 10
+0.0
+ 20
+1.0
+ 30
+0.0
+  9
+$PUCSORTHOREF
+  2
+
+  9
+$PUCSORTHOVIEW
+ 70
+0
+  9
+$PUCSORGTOP
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGBOTTOM
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGLEFT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGRIGHT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGFRONT
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PUCSORGBACK
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$USERI1
+ 70
+0
+  9
+$USERI2
+ 70
+0
+  9
+$USERI3
+ 70
+0
+  9
+$USERI4
+ 70
+0
+  9
+$USERI5
+ 70
+0
+  9
+$USERR1
+ 40
+0.0
+  9
+$USERR2
+ 40
+0.0
+  9
+$USERR3
+ 40
+0.0
+  9
+$USERR4
+ 40
+0.0
+  9
+$USERR5
+ 40
+0.0
+  9
+$WORLDVIEW
+ 70
+1
+  9
+$SHADEDGE
+ 70
+3
+  9
+$SHADEDIF
+ 70
+70
+  9
+$TILEMODE
+ 70
+1
+  9
+$MAXACTVP
+ 70
+64
+  9
+$PINSBASE
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  9
+$PLIMCHECK
+ 70
+0
+  9
+$PEXTMIN
+ 10
+1e+20
+ 20
+1e+20
+ 30
+1e+20
+  9
+$PEXTMAX
+ 10
+-1e+20
+ 20
+-1e+20
+ 30
+-1e+20
+  9
+$PLIMMIN
+ 10
+0.0
+ 20
+0.0
+  9
+$PLIMMAX
+ 10
+420.0
+ 20
+297.0
+  9
+$UNITMODE
+ 70
+0
+  9
+$VISRETAIN
+ 70
+1
+  9
+$PLINEGEN
+ 70
+0
+  9
+$PSLTSCALE
+ 70
+1
+  9
+$TREEDEPTH
+ 70
+3020
+  9
+$CMLSTYLE
+  2
+Standard
+  9
+$CMLJUST
+ 70
+0
+  9
+$CMLSCALE
+ 40
+20.0
+  9
+$PROXYGRAPHICS
+ 70
+1
+  9
+$MEASUREMENT
+ 70
+1
+  9
+$CELWEIGHT
+370
+-1
+  9
+$ENDCAPS
+280
+0
+  9
+$JOINSTYLE
+280
+0
+  9
+$LWDISPLAY
+290
+0
+  9
+$INSUNITS
+ 70
+6
+  9
+$HYPERLINKBASE
+  1
+
+  9
+$STYLESHEET
+  1
+
+  9
+$XEDIT
+290
+1
+  9
+$CEPSNTYPE
+380
+0
+  9
+$PSTYLEMODE
+290
+1
+  9
+$FINGERPRINTGUID
+  2
+{A7834205-C56D-4575-9285-4FBE9542689F}
+  9
+$VERSIONGUID
+  2
+{EE82B749-CD1F-4AE3-A215-05745BE9303E}
+  9
+$EXTNAMES
+290
+1
+  9
+$PSVPSCALE
+ 40
+0.0
+  9
+$OLESTARTUP
+290
+0
+  9
+$SORTENTS
+280
+127
+  9
+$INDEXCTL
+280
+0
+  9
+$HIDETEXT
+280
+1
+  9
+$XCLIPFRAME
+280
+1
+  9
+$HALOGAP
+280
+0
+  9
+$OBSCOLOR
+ 70
+257
+  9
+$OBSLTYPE
+280
+0
+  9
+$INTERSECTIONDISPLAY
+280
+0
+  9
+$INTERSECTIONCOLOR
+ 70
+257
+  9
+$DIMASSOC
+280
+2
+  9
+$PROJECTNAME
+  1
+
+  9
+$CAMERADISPLAY
+290
+0
+  9
+$LENSLENGTH
+ 40
+50.0
+  9
+$CAMERAHEIGHT
+ 40
+0.0
+  9
+$STEPSPERSEC
+ 40
+24.0
+  9
+$STEPSIZE
+ 40
+100.0
+  9
+$3DDWFPREC
+ 40
+2.0
+  9
+$PSOLWIDTH
+ 40
+0.005
+  9
+$PSOLHEIGHT
+ 40
+0.08
+  9
+$LOFTANG1
+ 40
+1.570796326795
+  9
+$LOFTANG2
+ 40
+1.570796326795
+  9
+$LOFTMAG1
+ 40
+0.0
+  9
+$LOFTMAG2
+ 40
+0.0
+  9
+$LOFTPARAM
+ 70
+7
+  9
+$LOFTNORMALS
+280
+1
+  9
+$LATITUDE
+ 40
+37.795
+  9
+$LONGITUDE
+ 40
+-122.394
+  9
+$NORTHDIRECTION
+ 40
+0.0
+  9
+$TIMEZONE
+ 70
+-8000
+  9
+$LIGHTGLYPHDISPLAY
+280
+1
+  9
+$TILEMODELIGHTSYNCH
+280
+1
+  9
+$CMATERIAL
+347
+20
+  9
+$SOLIDHIST
+280
+0
+  9
+$SHOWHIST
+280
+1
+  9
+$DWFFRAME
+280
+2
+  9
+$DGNFRAME
+280
+2
+  9
+$REALWORLDSCALE
+290
+1
+  9
+$INTERFERECOLOR
+ 62
+256
+  9
+$CSHADOW
+280
+0
+  9
+$SHADOWPLANELOCATION
+ 40
+0.0
+  0
+ENDSEC
+  0
+SECTION
+  2
+CLASSES
+  0
+CLASS
+  1
+ACDBDICTIONARYWDFLT
+  2
+AcDbDictionaryWithDefault
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+SUN
+  2
+AcDbSun
+  3
+SCENEOE
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+VISUALSTYLE
+  2
+AcDbVisualStyle
+  3
+ObjectDBX Classes
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MATERIAL
+  2
+AcDbMaterial
+  3
+ObjectDBX Classes
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+SCALE
+  2
+AcDbScale
+  3
+ObjectDBX Classes
+ 90
+1153
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+TABLESTYLE
+  2
+AcDbTableStyle
+  3
+ObjectDBX Classes
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MLEADERSTYLE
+  2
+AcDbMLeaderStyle
+  3
+ACDB_MLEADERSTYLE_CLASS
+ 90
+4095
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+DICTIONARYVAR
+  2
+AcDbDictionaryVar
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+CELLSTYLEMAP
+  2
+AcDbCellStyleMap
+  3
+ObjectDBX Classes
+ 90
+1152
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+MENTALRAYRENDERSETTINGS
+  2
+AcDbMentalRayRenderSettings
+  3
+SCENEOE
+ 90
+1024
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBDETAILVIEWSTYLE
+  2
+AcDbDetailViewStyle
+  3
+ObjectDBX Classes
+ 90
+1025
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBSECTIONVIEWSTYLE
+  2
+AcDbSectionViewStyle
+  3
+ObjectDBX Classes
+ 90
+1025
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+RASTERVARIABLES
+  2
+AcDbRasterVariables
+  3
+ISM
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+ACDBPLACEHOLDER
+  2
+AcDbPlaceHolder
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+CLASS
+  1
+LAYOUT
+  2
+AcDbLayout
+  3
+ObjectDBX Classes
+ 90
+0
+ 91
+0
+280
+0
+281
+0
+  0
+ENDSEC
+  0
+SECTION
+  2
+TABLES
+  0
+TABLE
+  2
+VPORT
+  5
+8
+330
+0
+100
+AcDbSymbolTable
+ 70
+1
+  0
+VPORT
+  5
+23
+330
+8
+100
+AcDbSymbolTableRecord
+100
+AcDbViewportTableRecord
+  2
+*Active
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 11
+1.0
+ 21
+1.0
+ 12
+0.0
+ 22
+0.0
+ 13
+0.0
+ 23
+0.0
+ 14
+0.5
+ 24
+0.5
+ 15
+0.5
+ 25
+0.5
+ 16
+0.0
+ 26
+0.0
+ 36
+1.0
+ 17
+0.0
+ 27
+0.0
+ 37
+0.0
+ 40
+1000.0
+ 41
+1.34
+ 42
+50.0
+ 43
+0.0
+ 44
+0.0
+ 50
+0.0
+ 51
+0.0
+ 71
+0
+ 72
+1000
+ 73
+1
+ 74
+3
+ 75
+0
+ 76
+0
+ 77
+0
+ 78
+0
+281
+0
+ 65
+0
+146
+0.0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LTYPE
+  5
+2
+330
+0
+100
+AcDbSymbolTable
+ 70
+21
+  0
+LTYPE
+  5
+24
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByBlock
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+LTYPE
+  5
+25
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+ByLayer
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+LTYPE
+  5
+26
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+Continuous
+ 70
+0
+  3
+
+ 72
+65
+ 73
+0
+ 40
+0.0
+  0
+LTYPE
+  5
+2F
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+CENTER
+ 70
+0
+  3
+Center ____ _ ____ _ ____ _ ____ _ ____ _ ____
+ 72
+65
+ 73
+4
+ 40
+5.08
+ 49
+3.175
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+0.635
+ 74
+0
+ 49
+-0.635
+ 74
+0
+  0
+LTYPE
+  5
+30
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+CENTERX2
+ 70
+0
+  3
+Center (2x) ________  __  ________  __  ________
+ 72
+65
+ 73
+4
+ 40
+8.89
+ 49
+6.35
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+1.27
+ 74
+0
+ 49
+-0.635
+ 74
+0
+  0
+LTYPE
+  5
+31
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+CENTER2
+ 70
+0
+  3
+Center (.5x) ____ _ ____ _ ____ _ ____ _ ____
+ 72
+65
+ 73
+4
+ 40
+2.54
+ 49
+1.587
+ 74
+0
+ 49
+-0.318
+ 74
+0
+ 49
+0.318
+ 74
+0
+ 49
+-0.318
+ 74
+0
+  0
+LTYPE
+  5
+32
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHED
+ 70
+0
+  3
+Dashed __ __ __ __ __ __ __ __ __ __ __ __ __ _
+ 72
+65
+ 73
+2
+ 40
+1.524
+ 49
+1.27
+ 74
+0
+ 49
+-0.254
+ 74
+0
+  0
+LTYPE
+  5
+33
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHEDX2
+ 70
+0
+  3
+Dashed (2x) ____  ____  ____  ____  ____  ____
+ 72
+65
+ 73
+2
+ 40
+3.048
+ 49
+2.54
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+34
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHED2
+ 70
+0
+  3
+Dashed (.5x) _ _ _ _ _ _ _ _ _ _ _ _ _ _
+ 72
+65
+ 73
+2
+ 40
+0.762
+ 49
+0.635
+ 74
+0
+ 49
+-0.127
+ 74
+0
+  0
+LTYPE
+  5
+35
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+PHANTOM
+ 70
+0
+  3
+Phantom ______  __  __  ______  __  __  ______
+ 72
+65
+ 73
+6
+ 40
+6.35
+ 49
+3.175
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+0.635
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+0.635
+ 74
+0
+ 49
+-0.635
+ 74
+0
+  0
+LTYPE
+  5
+36
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+PHANTOMX2
+ 70
+0
+  3
+Phantom (2x)____________    ____    ____    ____________
+ 72
+65
+ 73
+6
+ 40
+10.795
+ 49
+6.35
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+1.27
+ 74
+0
+ 49
+-0.635
+ 74
+0
+ 49
+1.27
+ 74
+0
+ 49
+-0.635
+ 74
+0
+  0
+LTYPE
+  5
+37
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+PHANTOM2
+ 70
+0
+  3
+Phantom (.5x) ___ _ _ ___ _ _ ___ _ _ ___ _ _ ___
+ 72
+65
+ 73
+6
+ 40
+3.175
+ 49
+1.587
+ 74
+0
+ 49
+-0.318
+ 74
+0
+ 49
+0.318
+ 74
+0
+ 49
+-0.318
+ 74
+0
+ 49
+0.318
+ 74
+0
+ 49
+-0.318
+ 74
+0
+  0
+LTYPE
+  5
+38
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHDOT
+ 70
+0
+  3
+Dash dot __ . __ . __ . __ . __ . __ . __ . __
+ 72
+65
+ 73
+4
+ 40
+3.556
+ 49
+2.54
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+39
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHDOTX2
+ 70
+0
+  3
+Dash dot (2x) ____  .  ____  .  ____  .  ____
+ 72
+65
+ 73
+4
+ 40
+6.096
+ 49
+5.08
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+3A
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DASHDOT2
+ 70
+0
+  3
+Dash dot (.5x) _ . _ . _ . _ . _ . _ . _ . _
+ 72
+65
+ 73
+4
+ 40
+1.778
+ 49
+1.27
+ 74
+0
+ 49
+-0.254
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.254
+ 74
+0
+  0
+LTYPE
+  5
+3B
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DOT
+ 70
+0
+  3
+Dot .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .
+ 72
+65
+ 73
+2
+ 40
+0.508
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+3C
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DOTX2
+ 70
+0
+  3
+Dot (2x) .    .    .    .    .    .    .    . 
+ 72
+65
+ 73
+2
+ 40
+1.016
+ 49
+0.0
+ 74
+0
+ 49
+-1.016
+ 74
+0
+  0
+LTYPE
+  5
+3D
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DOT2
+ 70
+0
+  3
+Dot (.5) . . . . . . . . . . . . . . . . . . . 
+ 72
+65
+ 73
+2
+ 40
+0.254
+ 49
+0.0
+ 74
+0
+ 49
+-0.254
+ 74
+0
+  0
+LTYPE
+  5
+3E
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DIVIDE
+ 70
+0
+  3
+Divide __ . . __ . . __ . . __ . . __ . . __
+ 72
+65
+ 73
+6
+ 40
+4.064
+ 49
+2.54
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+3F
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DIVIDEX2
+ 70
+0
+  3
+Divide (2x) ____  . .  ____  . .  ____  . .  ____
+ 72
+65
+ 73
+6
+ 40
+6.604
+ 49
+5.08
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.508
+ 74
+0
+  0
+LTYPE
+  5
+40
+330
+2
+100
+AcDbSymbolTableRecord
+100
+AcDbLinetypeTableRecord
+  2
+DIVIDE2
+ 70
+0
+  3
+Divide(.5x) _ . _ . _ . _ . _ . _ . _ . _
+ 72
+65
+ 73
+6
+ 40
+2.032
+ 49
+1.27
+ 74
+0
+ 49
+-0.254
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.254
+ 74
+0
+ 49
+0.0
+ 74
+0
+ 49
+-0.254
+ 74
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+LAYER
+  5
+1
+330
+0
+100
+AcDbSymbolTable
+ 70
+12
+  0
+LAYER
+  5
+27
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+0
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+28
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+Defpoints
+ 70
+0
+ 62
+7
+  6
+Continuous
+290
+0
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+8A
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+图框
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+8B
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+标题栏
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+8C
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+0-墙
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+8D
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+0-窗
+ 70
+0
+ 62
+5
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+8E
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+0-门
+ 70
+0
+ 62
+2
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+8F
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+0-柱
+ 70
+0
+ 62
+8
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+90
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+实采档口-营业中
+ 70
+0
+ 62
+3
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+91
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+实采档口-歇业
+ 70
+0
+ 62
+1
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+92
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+文字
+ 70
+0
+ 62
+7
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+LAYER
+  5
+93
+330
+1
+100
+AcDbSymbolTableRecord
+100
+AcDbLayerTableRecord
+  2
+指北针
+ 70
+0
+ 62
+4
+  6
+Continuous
+370
+-3
+390
+13
+347
+21
+  0
+ENDTAB
+  0
+TABLE
+  2
+STYLE
+  5
+5
+330
+0
+100
+AcDbSymbolTable
+ 70
+26
+  0
+STYLE
+  5
+29
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+Standard
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+txt
+  4
+
+  0
+STYLE
+  5
+41
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-Light
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-Light.ttf
+  4
+
+  0
+STYLE
+  5
+42
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-Light-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-LightItalic.ttf
+  4
+
+  0
+STYLE
+  5
+43
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-Regular.ttf
+  4
+
+  0
+STYLE
+  5
+44
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-Italic.ttf
+  4
+
+  0
+STYLE
+  5
+45
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-SemiBold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-SemiBold.ttf
+  4
+
+  0
+STYLE
+  5
+46
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-SemiBoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-SemiBoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+47
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+48
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-BoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-BoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+49
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-ExtraBold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-ExtraBold.ttf
+  4
+
+  0
+STYLE
+  5
+4A
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSans-ExtraBoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSans-ExtraBoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+4B
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSansCondensed-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSansCondensed-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+4C
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSansCondensed-Light
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSansCondensed-Light.ttf
+  4
+
+  0
+STYLE
+  5
+4D
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+OpenSansCondensed-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+OpenSansCondensed-LightItalic.ttf
+  4
+
+  0
+STYLE
+  5
+4E
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSans
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSans-Regular.ttf
+  4
+
+  0
+STYLE
+  5
+4F
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSans-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSans-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+50
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSans-BoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSans-BoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+51
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSans-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSans-Italic.ttf
+  4
+
+  0
+STYLE
+  5
+52
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSerif
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSerif-Regular.ttf
+  4
+
+  0
+STYLE
+  5
+53
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSerif-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSerif-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+54
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSerif-BoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSerif-BoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+55
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationSerif-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationSerif-Italic.ttf
+  4
+
+  0
+STYLE
+  5
+56
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationMono
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationMono-Regular.ttf
+  4
+
+  0
+STYLE
+  5
+57
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationMono-Bold
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationMono-Bold.ttf
+  4
+
+  0
+STYLE
+  5
+58
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationMono-BoldItalic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationMono-BoldItalic.ttf
+  4
+
+  0
+STYLE
+  5
+59
+330
+5
+100
+AcDbSymbolTableRecord
+100
+AcDbTextStyleTableRecord
+  2
+LiberationMono-Italic
+ 70
+0
+ 40
+0.0
+ 41
+1.0
+ 50
+0.0
+ 71
+0
+ 42
+2.5
+  3
+LiberationMono-Italic.ttf
+  4
+
+  0
+ENDTAB
+  0
+TABLE
+  2
+VIEW
+  5
+7
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+UCS
+  5
+6
+330
+0
+100
+AcDbSymbolTable
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+APPID
+  5
+3
+330
+0
+100
+AcDbSymbolTable
+ 70
+3
+  0
+APPID
+  5
+2A
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+ACAD
+ 70
+0
+  0
+APPID
+  5
+3A5
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+HATCHBACKGROUNDCOLOR
+ 70
+0
+  0
+APPID
+  5
+3A6
+330
+3
+100
+AcDbSymbolTableRecord
+100
+AcDbRegAppTableRecord
+  2
+EZDXF
+ 70
+0
+  0
+ENDTAB
+  0
+TABLE
+  2
+DIMSTYLE
+  5
+4
+330
+0
+100
+AcDbSymbolTable
+ 70
+12
+100
+AcDbDimStyleTable
+  0
+DIMSTYLE
+105
+2B
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+Standard
+ 70
+0
+ 40
+1.0
+ 41
+2.5
+ 42
+0.625
+ 43
+3.75
+ 44
+1.25
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+2.5
+141
+2.5
+142
+0.0
+143
+0.03937007874
+144
+1.0
+145
+0.0
+146
+1.0
+147
+0.625
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+8
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+44
+279
+0
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+0
+289
+3
+290
+0
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+73
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZDXF
+ 70
+0
+ 40
+1.0
+ 41
+0.175
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+2.5
+142
+0.0
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+342
+74
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+7C
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_100_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.25
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+2.5
+142
+0.125
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+7D
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_50_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.125
+ 42
+0.0625
+ 43
+3.75
+ 44
+0.1875
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.125
+141
+2.5
+142
+0.0625
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.05
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+7E
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_25_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.0625
+ 42
+0.03125
+ 43
+3.75
+ 44
+0.09375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.0625
+141
+2.5
+142
+0.03125
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.025
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+7F
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_20_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.05
+ 42
+0.025
+ 43
+3.75
+ 44
+0.07500000000000001
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.05
+141
+2.5
+142
+0.025
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.020000000000000004
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+80
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_10_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.025
+ 42
+0.0125
+ 43
+3.75
+ 44
+0.037500000000000006
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.025
+141
+2.5
+142
+0.0125
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.010000000000000002
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+81
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_5_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.0125
+ 42
+0.00625
+ 43
+3.75
+ 44
+0.018750000000000003
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.0125
+141
+2.5
+142
+0.00625
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.005000000000000001
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+82
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_M_1_H25_CM
+ 70
+0
+ 40
+1.0
+ 41
+0.0025
+ 42
+0.00125
+ 43
+3.75
+ 44
+0.00375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.0025
+141
+2.5
+142
+0.00125
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.001
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+83
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_RADIUS
+ 70
+0
+ 40
+1.0
+ 41
+0.25
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+0.0
+142
+0.0
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+0
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+1
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+342
+84
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+88
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_RADIUS_INSIDE
+ 70
+0
+ 40
+1.0
+ 41
+0.25
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+0.0
+142
+0.0
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+0
+ 78
+12
+ 79
+3
+170
+0
+171
+3
+172
+0
+173
+0
+174
+1
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+0
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+0
+290
+0
+340
+4C
+342
+84
+371
+-2
+372
+-2
+  0
+DIMSTYLE
+105
+89
+330
+4
+100
+AcDbSymbolTableRecord
+100
+AcDbDimStyleTableRecord
+  2
+EZ_CURVED
+ 70
+0
+ 40
+1.0
+ 41
+0.25
+ 42
+0.125
+ 43
+3.75
+ 44
+0.375
+ 45
+0.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+2.5
+140
+0.25
+141
+2.5
+142
+0.0
+143
+0.03937007874
+144
+100.0
+145
+0.0
+146
+0.5
+147
+0.1
+148
+0.0
+ 69
+0
+ 70
+0
+ 71
+0
+ 72
+0
+ 73
+0
+ 74
+0
+ 75
+0
+ 76
+0
+ 77
+1
+ 78
+12
+ 79
+2
+ 90
+2
+170
+0
+171
+3
+172
+1
+173
+0
+174
+0
+175
+0
+176
+0
+177
+0
+178
+0
+179
+2
+271
+2
+272
+2
+273
+2
+274
+3
+275
+0
+276
+0
+277
+2
+278
+46
+279
+2
+280
+0
+281
+0
+282
+0
+283
+0
+284
+8
+285
+0
+286
+0
+288
+1
+289
+3
+290
+0
+340
+4C
+371
+-2
+372
+-2
+  0
+ENDTAB
+  0
+TABLE
+  2
+BLOCK_RECORD
+  5
+9
+330
+0
+100
+AcDbSymbolTable
+ 70
+5
+  0
+BLOCK_RECORD
+  5
+17
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Model_Space
+340
+1A
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+1B
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+*Paper_Space
+340
+1E
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+74
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+_ARCHTICK
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+78
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+_CLOSEDFILLED
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+BLOCK_RECORD
+  5
+84
+330
+9
+100
+AcDbSymbolTableRecord
+100
+AcDbBlockTableRecord
+  2
+_CLOSEDBLANK
+340
+0
+ 70
+0
+280
+1
+281
+0
+  0
+ENDTAB
+  0
+ENDSEC
+  0
+SECTION
+  2
+BLOCKS
+  0
+BLOCK
+  5
+18
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Model_Space
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Model_Space
+  1
+
+  0
+ENDBLK
+  5
+19
+330
+17
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+1C
+330
+1B
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+*Paper_Space
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+*Paper_Space
+  1
+
+  0
+ENDBLK
+  5
+1D
+330
+1B
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+75
+330
+74
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+_ARCHTICK
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+_ARCHTICK
+  1
+
+  0
+LWPOLYLINE
+  5
+77
+330
+74
+100
+AcDbEntity
+  8
+0
+  6
+BYBLOCK
+ 62
+0
+100
+AcDbPolyline
+ 90
+2
+ 70
+0
+ 43
+0.15
+ 10
+-0.5
+ 20
+-0.5
+ 10
+0.5
+ 20
+0.5
+  0
+ENDBLK
+  5
+76
+330
+74
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+79
+330
+78
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+_CLOSEDFILLED
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+_CLOSEDFILLED
+  1
+
+  0
+SOLID
+  5
+7B
+330
+78
+100
+AcDbEntity
+  8
+0
+  6
+BYBLOCK
+ 62
+0
+100
+AcDbTrace
+ 10
+-1.0
+ 20
+0.16439898372402537
+ 30
+0.0
+ 11
+0.0
+ 21
+0.0
+ 31
+0.0
+ 12
+-1.0
+ 22
+-0.16439898372402537
+ 32
+0.0
+ 13
+-1.0
+ 23
+-0.16439898372402537
+ 33
+0.0
+  0
+ENDBLK
+  5
+7A
+330
+78
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+BLOCK
+  5
+85
+330
+84
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockBegin
+  2
+_CLOSEDBLANK
+ 70
+0
+ 10
+0.0
+ 20
+0.0
+ 30
+0.0
+  3
+_CLOSEDBLANK
+  1
+
+  0
+LWPOLYLINE
+  5
+87
+330
+84
+100
+AcDbEntity
+  8
+0
+  6
+BYBLOCK
+ 62
+0
+100
+AcDbPolyline
+ 90
+3
+ 70
+1
+ 10
+-1.0
+ 20
+0.16439898372402537
+ 10
+0.0
+ 20
+0.0
+ 10
+-1.0
+ 20
+-0.16439898372402537
+  0
+ENDBLK
+  5
+86
+330
+84
+100
+AcDbEntity
+  8
+0
+100
+AcDbBlockEnd
+  0
+ENDSEC
+  0
+SECTION
+  2
+ENTITIES
+  0
+LWPOLYLINE
+  5
+94
+330
+17
+100
+AcDbEntity
+  8
+图框
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+0.5
+ 20
+0.5
+ 10
+83.6
+ 20
+0.5
+ 10
+83.6
+ 20
+58.9
+ 10
+0.5
+ 20
+58.9
+  0
+LINE
+  5
+95
+330
+17
+100
+AcDbEntity
+  8
+图框
+100
+AcDbLine
+ 10
+2.5
+ 20
+0.5
+ 30
+0.0
+ 11
+2.5
+ 21
+58.9
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+96
+330
+17
+100
+AcDbEntity
+  8
+标题栏
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+57.599999999999994
+ 20
+0.5
+ 10
+83.6
+ 20
+0.5
+ 10
+83.6
+ 20
+8.0
+ 10
+57.599999999999994
+ 20
+8.0
+  0
+LINE
+  5
+97
+330
+17
+100
+AcDbEntity
+  8
+标题栏
+100
+AcDbLine
+ 10
+57.599999999999994
+ 20
+3.0
+ 30
+0.0
+ 11
+83.6
+ 21
+3.0
+ 31
+0.0
+  0
+LINE
+  5
+98
+330
+17
+100
+AcDbEntity
+  8
+标题栏
+100
+AcDbLine
+ 10
+57.599999999999994
+ 20
+5.5
+ 30
+0.0
+ 11
+83.6
+ 21
+5.5
+ 31
+0.0
+  0
+LINE
+  5
+99
+330
+17
+100
+AcDbEntity
+  8
+标题栏
+100
+AcDbLine
+ 10
+66.6
+ 20
+0.5
+ 30
+0.0
+ 11
+66.6
+ 21
+8.0
+ 31
+0.0
+  0
+LINE
+  5
+9A
+330
+17
+100
+AcDbEntity
+  8
+标题栏
+100
+AcDbLine
+ 10
+75.6
+ 20
+0.5
+ 30
+0.0
+ 11
+75.6
+ 21
+5.5
+ 31
+0.0
+  0
+TEXT
+  5
+9B
+330
+17
+100
+AcDbEntity
+  8
+文字
+100
+AcDbText
+ 10
+58.099999999999994
+ 20
+6.1
+ 30
+0.0
+ 40
+1.2
+  1
+海口经济学院 东苑食堂
+100
+AcDbText
+  0
+TEXT
+  5
+9C
+330
+17
+100
+AcDbEntity
+  8
+文字
+100
+AcDbText
+ 10
+58.099999999999994
+ 20
+3.6
+ 30
+0.0
+ 40
+1.0
+  1
+一层现状平面图
+100
+AcDbText
+  0
+TEXT
+  5
+9D
+330
+17
+100
+AcDbEntity
+  8
+文字
+100
+AcDbText
+ 10
+67.0
+ 20
+6.1
+ 30
+0.0
+ 40
+0.8
+  1
+比例 1:100
+100
+AcDbText
+  0
+TEXT
+  5
+9E
+330
+17
+100
+AcDbEntity
+  8
+文字
+100
+AcDbText
+ 10
+67.0
+ 20
+4.6
+ 30
+0.0
+ 40
+0.8
+  1
+单位 m
+100
+AcDbText
+  0
+TEXT
+  5
+9F
+330
+17
+100
+AcDbEntity
+  8
+文字
+100
+AcDbText
+ 10
+67.0
+ 20
+3.2
+ 30
+0.0
+ 40
+0.7
+  1
+底图：00-1F原建筑平面图
+100
+AcDbText
+  0
+TEXT
+  5
+A0
+330
+17
+100
+AcDbEntity
+  8
+文字
+100
+AcDbText
+ 10
+67.0
+ 20
+1.7
+ 30
+0.0
+ 40
+0.7
+  1
+档口：学生实采（金山文档）
+100
+AcDbText
+  0
+TEXT
+  5
+A1
+330
+17
+100
+AcDbEntity
+  8
+文字
+100
+AcDbText
+ 10
+76.0
+ 20
+3.9
+ 30
+0.0
+ 40
+0.9
+  1
+DY-F01
+100
+AcDbText
+  0
+TEXT
+  5
+A2
+330
+17
+100
+AcDbEntity
+  8
+文字
+100
+AcDbText
+ 10
+76.0
+ 20
+1.7
+ 30
+0.0
+ 40
+0.8
+  1
+2026.11
+100
+AcDbText
+  0
+LINE
+  5
+A3
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+21.261562204244253
+ 20
+50.38231295143332
+ 30
+0.0
+ 11
+21.887644575584304
+ 21
+50.38231295143332
+ 31
+0.0
+  0
+LINE
+  5
+A4
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+61.12226392798391
+ 20
+50.38231295143187
+ 30
+0.0
+ 11
+61.95665796276749
+ 21
+50.38231295143187
+ 31
+0.0
+  0
+LINE
+  5
+A5
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+21.26156220425225
+ 20
+49.96492470387426
+ 30
+0.0
+ 11
+22.269998203087038
+ 21
+49.96492470387426
+ 31
+0.0
+  0
+LINE
+  5
+A6
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+23.974456624098277
+ 20
+49.96492470387378
+ 30
+0.0
+ 11
+26.548354376108794
+ 21
+49.96492470387378
+ 31
+0.0
+  0
+LINE
+  5
+A7
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+32.94947405278907
+ 20
+49.96492470387328
+ 30
+0.0
+ 11
+34.827606531791275
+ 21
+49.96492470387328
+ 31
+0.0
+  0
+LINE
+  5
+A8
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+37.33193601716314
+ 20
+49.96492470387328
+ 30
+0.0
+ 11
+39.10508155151729
+ 21
+49.96492470387328
+ 31
+0.0
+  0
+LINE
+  5
+A9
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+40.98332866553744
+ 20
+49.96492470387328
+ 30
+0.0
+ 11
+42.234813080451886
+ 21
+49.96492470387328
+ 31
+0.0
+  0
+LINE
+  5
+AA
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+44.11306019447204
+ 20
+49.96492470387328
+ 30
+0.0
+ 11
+45.88664720547646
+ 21
+49.96492470387328
+ 31
+0.0
+  0
+LINE
+  5
+AB
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+48.390976690817006
+ 20
+49.96492470387328
+ 30
+0.0
+ 11
+50.06134873211166
+ 21
+49.96492470387328
+ 31
+0.0
+  0
+LINE
+  5
+AC
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+51.939595846131816
+ 20
+49.96492470387328
+ 30
+0.0
+ 11
+52.39508985501097
+ 21
+49.96492470387328
+ 31
+0.0
+  0
+LINE
+  5
+AD
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+54.27333696903112
+ 20
+49.96492470387328
+ 30
+0.0
+ 11
+54.98040798661142
+ 21
+49.96492470387328
+ 31
+0.0
+  0
+LINE
+  5
+AE
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+56.85865510061142
+ 20
+49.96492470387328
+ 30
+0.0
+ 11
+59.24401681396375
+ 21
+49.96492470387328
+ 31
+0.0
+  0
+LINE
+  5
+AF
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+61.12226392798391
+ 20
+49.96492470387183
+ 30
+0.0
+ 11
+61.95665796276504
+ 21
+49.96492470387183
+ 31
+0.0
+  0
+LINE
+  5
+B0
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+66.33925251198156
+ 20
+18.4519758525038
+ 30
+0.0
+ 11
+67.3829604205041
+ 21
+18.4519758525038
+ 31
+0.0
+  0
+LINE
+  5
+B1
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+17.087679728633656
+ 20
+47.617430692719566
+ 30
+0.0
+ 11
+19.070273904543818
+ 21
+47.617430692719566
+ 31
+0.0
+  0
+LINE
+  5
+B2
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+17.087679728633656
+ 20
+46.67830713570949
+ 30
+0.0
+ 11
+19.070273904543818
+ 21
+46.67830713570949
+ 31
+0.0
+  0
+LINE
+  5
+B3
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+64.158402315662
+ 20
+46.677988902625586
+ 30
+0.0
+ 11
+66.13056178538247
+ 21
+46.677988902625586
+ 31
+0.0
+  0
+LINE
+  5
+B4
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+17.703451585682473
+ 20
+45.73918357869941
+ 30
+0.0
+ 11
+19.070273904543818
+ 21
+45.73918357869941
+ 31
+0.0
+  0
+LINE
+  5
+B5
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+17.363062668228324
+ 20
+16.81645509161664
+ 30
+0.0
+ 11
+19.22626855321986
+ 21
+16.81645509161664
+ 31
+0.0
+  0
+LINE
+  5
+B6
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+17.363062668228324
+ 20
+18.46150550037797
+ 30
+0.0
+ 11
+19.411329124150317
+ 21
+18.46150550037797
+ 31
+0.0
+  0
+LINE
+  5
+B7
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+17.087679728631763
+ 20
+16.372261296383094
+ 30
+0.0
+ 11
+19.411329124150317
+ 21
+16.372261296383094
+ 31
+0.0
+  0
+LINE
+  5
+B8
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+64.09579407852726
+ 20
+47.930153645305204
+ 30
+0.0
+ 11
+66.13056178538247
+ 21
+47.930153645305204
+ 31
+0.0
+  0
+LINE
+  5
+B9
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+64.15840231566152
+ 20
+47.3040712739637
+ 30
+0.0
+ 11
+66.13056178538247
+ 21
+47.3040712739637
+ 31
+0.0
+  0
+LINE
+  5
+BA
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+16.87898560485437
+ 20
+52.051865941673455
+ 30
+0.0
+ 11
+18.131150347534476
+ 21
+52.051865941673455
+ 31
+0.0
+  0
+LINE
+  5
+BB
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+20.009397461544427
+ 20
+52.051865941673455
+ 30
+0.0
+ 11
+21.261562204257075
+ 21
+52.051865941673455
+ 31
+0.0
+  0
+LINE
+  5
+BC
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+61.95665796276773
+ 20
+52.05218082304589
+ 30
+0.0
+ 11
+63.20883337896266
+ 21
+52.05218082304589
+ 31
+0.0
+  0
+LINE
+  5
+BD
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+65.08708049296315
+ 20
+52.05218082304589
+ 30
+0.0
+ 11
+66.33925590916633
+ 21
+52.05218082304589
+ 31
+0.0
+  0
+LINE
+  5
+BE
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+17.087679728633656
+ 20
+41.617156400962116
+ 30
+0.0
+ 11
+17.8901402280738
+ 21
+41.617156400962116
+ 31
+0.0
+  0
+LINE
+  5
+BF
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+19.768387342093956
+ 20
+41.617156400961626
+ 30
+0.0
+ 11
+21.261562204233996
+ 21
+41.617156400961626
+ 31
+0.0
+  0
+LINE
+  5
+C0
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+62.16535208654677
+ 20
+41.61715640095531
+ 30
+0.0
+ 11
+66.13056178538656
+ 21
+41.61715640095531
+ 31
+0.0
+  0
+LINE
+  5
+C1
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+17.115693762571105
+ 20
+18.660541917507455
+ 30
+0.0
+ 11
+17.637429072015102
+ 21
+18.660541917507455
+ 31
+0.0
+  0
+LINE
+  5
+C2
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+25.832171077591745
+ 20
+49.973794595199095
+ 30
+0.0
+ 11
+32.55909355674777
+ 21
+49.973794595199095
+ 31
+0.0
+  0
+LINE
+  5
+C3
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+25.33083923937181
+ 20
+10.313041185670524
+ 30
+0.0
+ 11
+33.55611462061373
+ 21
+10.313041185670524
+ 31
+0.0
+  0
+LINE
+  5
+C4
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+25.254785937015626
+ 20
+16.573600679698785
+ 30
+0.0
+ 11
+28.76082586949581
+ 21
+16.573600679698785
+ 31
+0.0
+  0
+LINE
+  5
+C5
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+25.463480060791735
+ 20
+14.121440674391177
+ 30
+0.0
+ 11
+26.976512458196893
+ 21
+14.121440674391177
+ 31
+0.0
+  0
+LINE
+  5
+C6
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+25.463480060793934
+ 20
+13.495358303050406
+ 30
+0.0
+ 11
+26.913904221064534
+ 21
+13.495358303050406
+ 31
+0.0
+  0
+LINE
+  5
+C7
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+25.463480060796623
+ 20
+12.86927593171011
+ 30
+0.0
+ 11
+26.91390422106673
+ 21
+12.86927593171011
+ 31
+0.0
+  0
+LINE
+  5
+C8
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+25.463480060799004
+ 20
+12.24319356037055
+ 30
+0.0
+ 11
+26.53521134228815
+ 21
+12.24319356037055
+ 31
+0.0
+  0
+LINE
+  5
+C9
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+18.131150347534476
+ 20
+52.02056182310598
+ 30
+0.0
+ 11
+20.009397461544427
+ 21
+52.02056182310598
+ 31
+0.0
+  0
+LINE
+  5
+CA
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+18.131150347534476
+ 20
+52.08317006024048
+ 30
+0.0
+ 11
+20.009397461544427
+ 21
+52.08317006024048
+ 31
+0.0
+  0
+LINE
+  5
+CB
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+58.19992841349355
+ 20
+41.82585052474117
+ 30
+0.0
+ 11
+61.74821561050595
+ 21
+41.82585052474117
+ 31
+0.0
+  0
+LINE
+  5
+CC
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+67.17426629672408
+ 20
+21.269482684120927
+ 30
+0.0
+ 11
+68.3218466878917
+ 21
+21.269482684120927
+ 31
+0.0
+  0
+LINE
+  5
+CD
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+14.79477810852611
+ 20
+33.46315198299653
+ 30
+0.0
+ 11
+16.144229784455018
+ 21
+33.46315198299653
+ 31
+0.0
+  0
+LINE
+  5
+CE
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+58.20016373472474
+ 20
+33.4780889253457
+ 30
+0.0
+ 11
+66.54794663576158
+ 21
+33.4780889253457
+ 31
+0.0
+  0
+LINE
+  5
+CF
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+57.9387878842508
+ 20
+19.808627169373235
+ 30
+0.0
+ 11
+64.35642301480449
+ 21
+19.808627169373235
+ 31
+0.0
+  0
+LINE
+  5
+D0
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+57.57408136341631
+ 20
+29.61711350018809
+ 30
+0.0
+ 11
+64.35665833604783
+ 21
+29.61711350018809
+ 31
+0.0
+  0
+LINE
+  5
+D1
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+57.574081363385176
+ 20
+37.13023274524806
+ 30
+0.0
+ 11
+64.98274410459548
+ 21
+37.13023274524806
+ 31
+0.0
+  0
+LINE
+  5
+D2
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+57.57408136338444
+ 20
+25.75613807512326
+ 30
+0.0
+ 11
+64.1477288910602
+ 21
+25.75613807512326
+ 31
+0.0
+  0
+LINE
+  5
+D3
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+57.57408136338401
+ 20
+22.782382622248242
+ 30
+0.0
+ 11
+64.1477288910602
+ 21
+22.782382622248242
+ 31
+0.0
+  0
+LINE
+  5
+D4
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+40.20755598760377
+ 20
+54.53311836883158
+ 30
+0.0
+ 11
+42.52979960712452
+ 21
+54.53311836883158
+ 31
+0.0
+  0
+LINE
+  5
+D5
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+40.215204961737115
+ 20
+55.14289145138318
+ 30
+0.0
+ 11
+42.529023801570396
+ 21
+55.14289145138318
+ 31
+0.0
+  0
+LINE
+  5
+D6
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+21.261562204238878
+ 20
+43.70892876054935
+ 30
+0.0
+ 11
+26.165982302361478
+ 21
+43.70892876054935
+ 31
+0.0
+  0
+LINE
+  5
+D7
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+27.209452921261565
+ 20
+43.70892876054935
+ 30
+0.0
+ 11
+33.15734363828376
+ 21
+43.70892876054935
+ 31
+0.0
+  0
+LINE
+  5
+D8
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+17.296373852413915
+ 20
+10.104347061890017
+ 30
+0.0
+ 11
+17.92245622375397
+ 21
+10.104347061890017
+ 31
+0.0
+  0
+LINE
+  5
+D9
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+19.487662152089076
+ 20
+10.104347061890017
+ 30
+0.0
+ 11
+25.017798053702027
+ 21
+10.104347061890017
+ 31
+0.0
+  0
+LINE
+  5
+DA
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+33.55611462061373
+ 20
+10.094034858255537
+ 30
+0.0
+ 11
+65.92186426442164
+ 21
+10.094034858255537
+ 31
+0.0
+  0
+LINE
+  5
+DB
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+33.55611462061373
+ 20
+10.51142310581606
+ 30
+0.0
+ 11
+65.92186426442164
+ 21
+10.51142310581606
+ 31
+0.0
+  0
+LINE
+  5
+DC
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+41.2961955333631
+ 20
+10.313041185670034
+ 30
+0.0
+ 11
+41.92227790470315
+ 21
+10.313041185670034
+ 31
+0.0
+  0
+LINE
+  5
+DD
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+62.16535208654628
+ 20
+44.01553855832001
+ 30
+0.0
+ 11
+63.156649174501396
+ 21
+44.01553855832001
+ 31
+0.0
+  0
+LINE
+  5
+DE
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+62.165352086545546
+ 20
+46.519868043680226
+ 30
+0.0
+ 11
+64.25229332434645
+ 21
+46.519868043680226
+ 31
+0.0
+  0
+LINE
+  5
+DF
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+50.38913726345105
+ 20
+45.217133387877894
+ 30
+0.0
+ 11
+54.771713862831405
+ 21
+45.217133387877894
+ 31
+0.0
+  0
+LINE
+  5
+E0
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+33.15734363828376
+ 20
+43.91762288432936
+ 30
+0.0
+ 11
+35.766020185533975
+ 21
+43.91762288432936
+ 31
+0.0
+  0
+LINE
+  5
+E1
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+66.33925590915614
+ 20
+17.721414309589676
+ 30
+0.0
+ 11
+66.96533828049618
+ 21
+17.721414309589676
+ 31
+0.0
+  0
+LINE
+  5
+E2
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+14.792044367053709
+ 20
+41.93020093834263
+ 30
+0.0
+ 11
+16.878985604853884
+ 21
+41.93020093834263
+ 31
+0.0
+  0
+LINE
+  5
+E3
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+17.087679728633656
+ 20
+47.14786891421453
+ 30
+0.0
+ 11
+19.070273904543818
+ 21
+47.14786891421453
+ 31
+0.0
+  0
+LINE
+  5
+E4
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+17.087679728633656
+ 20
+46.20874535720445
+ 30
+0.0
+ 11
+19.070273904543818
+ 21
+46.20874535720445
+ 31
+0.0
+  0
+LINE
+  5
+E5
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+14.77815331210828
+ 20
+18.34809223892637
+ 30
+0.0
+ 11
+16.878985604853884
+ 21
+18.34809223892637
+ 31
+0.0
+  0
+LINE
+  5
+E6
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+17.974377281264918
+ 20
+48.63417366876714
+ 30
+0.0
+ 11
+18.377853398634343
+ 21
+48.63417366876714
+ 31
+0.0
+  0
+LINE
+  5
+E7
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+16.67999172839
+ 20
+33.336059804010496
+ 30
+0.0
+ 11
+17.116013961988454
+ 21
+33.336059804010496
+ 31
+0.0
+  0
+LINE
+  5
+E8
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+65.04794493098328
+ 20
+49.126620196884524
+ 30
+0.0
+ 11
+65.45142104835264
+ 21
+49.126620196884524
+ 31
+0.0
+  0
+LINE
+  5
+E9
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+18.88959381471511
+ 20
+18.76488897939406
+ 30
+0.0
+ 11
+19.411329124151294
+ 21
+18.76488897939406
+ 31
+0.0
+  0
+LINE
+  5
+EA
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+66.33925251198156
+ 20
+18.76514914785789
+ 30
+0.0
+ 11
+67.17426629672408
+ 21
+18.76514914785789
+ 31
+0.0
+  0
+LINE
+  5
+EB
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+28.2528127971215
+ 20
+49.86057764198328
+ 30
+0.0
+ 11
+31.245015631778074
+ 21
+49.86057764198328
+ 31
+0.0
+  0
+LINE
+  5
+EC
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+55.52192247954779
+ 20
+49.86057764198232
+ 30
+0.0
+ 11
+61.887093254867494
+ 21
+49.86057764198232
+ 31
+0.0
+  0
+LINE
+  5
+ED
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+17.087679728633898
+ 20
+16.05186537024946
+ 30
+0.0
+ 11
+19.62002324793033
+ 21
+16.05186537024946
+ 31
+0.0
+  0
+LINE
+  5
+EE
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+26.115418785103998
+ 20
+11.467231460036679
+ 30
+0.0
+ 11
+26.518894902473363
+ 21
+11.467231460036679
+ 31
+0.0
+  0
+LINE
+  5
+EF
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+17.08765838160937
+ 20
+41.72150346295223
+ 30
+0.0
+ 11
+21.052868080454953
+ 21
+41.72150346295223
+ 31
+0.0
+  0
+LINE
+  5
+F0
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+57.574081363417044
+ 20
+41.72150346288127
+ 30
+0.0
+ 11
+60.28686965130972
+ 21
+41.72150346288127
+ 31
+0.0
+  0
+LINE
+  5
+F1
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+60.49556377507374
+ 20
+41.721503462862316
+ 30
+0.0
+ 11
+66.13056178538558
+ 21
+41.721503462862316
+ 31
+0.0
+  0
+LINE
+  5
+F2
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+57.574081363360875
+ 20
+29.512766438298556
+ 30
+0.0
+ 11
+60.28686885221267
+ 21
+29.512766438298556
+ 31
+0.0
+  0
+LINE
+  5
+F3
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+60.28686965132529
+ 20
+37.23457980158369
+ 30
+0.0
+ 11
+64.98274410459548
+ 21
+37.23457980158369
+ 31
+0.0
+  0
+LINE
+  5
+F4
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+57.574081363360875
+ 20
+25.6517910132313
+ 30
+0.0
+ 11
+60.286869651293486
+ 21
+25.6517910132313
+ 31
+0.0
+  0
+LINE
+  5
+F5
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+40.215204961737115
+ 20
+55.40000000000001
+ 30
+0.0
+ 11
+42.529023801570396
+ 21
+55.40000000000001
+ 31
+0.0
+  0
+LINE
+  5
+F6
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+25.463480060793934
+ 20
+16.469253617809002
+ 30
+0.0
+ 11
+28.552131745715798
+ 21
+16.469253617809002
+ 31
+0.0
+  0
+LINE
+  5
+F7
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+17.08765838160937
+ 20
+51.94783376126181
+ 30
+0.0
+ 11
+21.052868080454953
+ 21
+51.94783376126181
+ 31
+0.0
+  0
+LINE
+  5
+F8
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+19.227091208011608
+ 20
+21.895300836100635
+ 30
+0.0
+ 11
+19.620023247939063
+ 21
+21.895300836100635
+ 31
+0.0
+  0
+LINE
+  5
+F9
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+25.7592487610426
+ 20
+10.40707604392556
+ 30
+0.0
+ 11
+28.552131745715798
+ 21
+10.40707604392556
+ 31
+0.0
+  0
+LINE
+  5
+FA
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+33.15734363828376
+ 20
+49.44318939442324
+ 30
+0.0
+ 11
+35.661673123643965
+ 21
+49.44318939442324
+ 31
+0.0
+  0
+LINE
+  5
+FB
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+33.15734363828376
+ 20
+44.23066406999939
+ 30
+0.0
+ 11
+35.661673123643965
+ 21
+44.23066406999939
+ 31
+0.0
+  0
+LINE
+  5
+FC
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+62.06100502465181
+ 20
+51.94783376115784
+ 30
+0.0
+ 11
+62.06100502465181
+ 21
+49.33884233253323
+ 31
+0.0
+  0
+LINE
+  5
+FD
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+62.06100502465573
+ 20
+48.29537170252442
+ 30
+0.0
+ 11
+62.06100502465573
+ 21
+41.51280933907114
+ 31
+0.0
+  0
+LINE
+  5
+FE
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+61.6436167770941
+ 20
+52.15652788493396
+ 30
+0.0
+ 11
+61.6436167770941
+ 21
+50.06927176576038
+ 31
+0.0
+  0
+LINE
+  5
+FF
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+21.574603389919467
+ 20
+52.156213003563465
+ 30
+0.0
+ 11
+21.574603389919467
+ 21
+50.06927176576329
+ 31
+0.0
+  0
+LINE
+  5
+100
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+21.157215142360656
+ 20
+51.947518879783445
+ 30
+0.0
+ 11
+21.157215142360656
+ 21
+41.512809339072106
+ 31
+0.0
+  0
+LINE
+  5
+101
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+66.65229709483098
+ 20
+18.347496680929726
+ 30
+0.0
+ 11
+66.65229709483098
+ 21
+17.721414309589676
+ 31
+0.0
+  0
+LINE
+  5
+102
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+66.23490884727644
+ 20
+52.15652788493396
+ 30
+0.0
+ 11
+66.23490884727644
+ 21
+48.817107023091936
+ 31
+0.0
+  0
+LINE
+  5
+103
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+66.23490884727644
+ 20
+46.93885990907178
+ 30
+0.0
+ 11
+66.23490884727644
+ 21
+44.74757160932232
+ 31
+0.0
+  0
+LINE
+  5
+104
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+66.23490884727632
+ 20
+42.869324495302166
+ 30
+0.0
+ 11
+66.23490884727632
+ 21
+40.7822494720137
+ 31
+0.0
+  0
+LINE
+  5
+105
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+66.23490884727559
+ 20
+38.904002357993555
+ 30
+0.0
+ 11
+66.23490884727559
+ 21
+36.34070765210027
+ 31
+0.0
+  0
+LINE
+  5
+106
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+66.23490884727559
+ 20
+34.2537664143137
+ 30
+0.0
+ 11
+66.23490884727559
+ 21
+33.58243598714195
+ 31
+0.0
+  0
+LINE
+  5
+107
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+66.23485001696359
+ 20
+18.973843271630138
+ 30
+0.0
+ 11
+66.23485001696359
+ 21
+10.626082371340061
+ 31
+0.0
+  0
+LINE
+  5
+108
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+19.174620966433825
+ 20
+47.836559522689555
+ 30
+0.0
+ 11
+19.174620966433825
+ 21
+45.12230830105678
+ 31
+0.0
+  0
+LINE
+  5
+109
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+14.94161943241616
+ 20
+41.93020093834263
+ 30
+0.0
+ 11
+14.94161943241616
+ 21
+18.34809223892637
+ 31
+0.0
+  0
+LINE
+  5
+10A
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+15.254660618086124
+ 20
+41.93020093834263
+ 30
+0.0
+ 11
+15.254660618086124
+ 21
+18.34809223892637
+ 31
+0.0
+  0
+LINE
+  5
+10B
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+17.225371198431567
+ 20
+18.556196507023948
+ 30
+0.0
+ 11
+17.225371198431567
+ 21
+16.903964109452993
+ 31
+0.0
+  0
+LINE
+  5
+10C
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+19.31879883868506
+ 20
+18.556194855618408
+ 30
+0.0
+ 11
+19.31879883868506
+ 21
+16.260559494035306
+ 31
+0.0
+  0
+LINE
+  5
+10D
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+25.35913299890478
+ 20
+16.67794774159534
+ 30
+0.0
+ 11
+25.35913299890478
+ 21
+10.41738824756198
+ 31
+0.0
+  0
+LINE
+  5
+10E
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+16.99140542884265
+ 20
+35.87849614073402
+ 30
+0.0
+ 11
+16.99140542884265
+ 21
+32.64367012301048
+ 31
+0.0
+  0
+LINE
+  5
+10F
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+16.983332666744072
+ 20
+52.156213003563465
+ 30
+0.0
+ 11
+16.983332666744072
+ 21
+40.98831630217394
+ 31
+0.0
+  0
+LINE
+  5
+110
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+16.98333266674389
+ 20
+39.110069188153794
+ 30
+0.0
+ 11
+16.98333266674389
+ 21
+37.75674325475418
+ 31
+0.0
+  0
+LINE
+  5
+111
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+16.98333266674389
+ 20
+30.76542300899033
+ 30
+0.0
+ 11
+16.98333266674389
+ 21
+29.511950576314455
+ 31
+0.0
+  0
+LINE
+  5
+112
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+16.98333266674389
+ 20
+27.6337034622943
+ 30
+0.0
+ 11
+16.98333266674389
+ 21
+25.75614212600471
+ 31
+0.0
+  0
+LINE
+  5
+113
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+16.98333266674389
+ 20
+23.877895011984556
+ 30
+0.0
+ 11
+16.98333266674389
+ 21
+21.686606712294378
+ 31
+0.0
+  0
+LINE
+  5
+114
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+16.98333266674383
+ 20
+19.808359598274226
+ 30
+0.0
+ 11
+16.98333266674383
+ 21
+18.660541917503565
+ 31
+0.0
+  0
+LINE
+  5
+115
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+16.983332666744502
+ 20
+15.530394280140328
+ 30
+0.0
+ 11
+16.983332666744502
+ 21
+13.33910598046911
+ 31
+0.0
+  0
+LINE
+  5
+116
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+16.983332666744502
+ 20
+11.460858866449428
+ 30
+0.0
+ 11
+16.983332666744502
+ 21
+10.313041185670034
+ 31
+0.0
+  0
+LINE
+  5
+117
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+28.656478807607755
+ 20
+16.67794774160117
+ 30
+0.0
+ 11
+28.656478807607755
+ 21
+10.396763840291069
+ 31
+0.0
+  0
+LINE
+  5
+118
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+19.515676186043255
+ 20
+21.895300836100635
+ 30
+0.0
+ 11
+19.515676186043255
+ 21
+18.764888979392595
+ 31
+0.0
+  0
+LINE
+  5
+119
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+15.098140025251269
+ 20
+41.93020093834263
+ 30
+0.0
+ 11
+15.098140025251269
+ 21
+18.34809223892637
+ 31
+0.0
+  0
+LINE
+  5
+11A
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+67.2786133586141
+ 20
+21.373829746010934
+ 30
+0.0
+ 11
+67.2786133586141
+ 21
+18.55645502407787
+ 31
+0.0
+  0
+LINE
+  5
+11B
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+68.21749962600171
+ 20
+33.58243598714195
+ 30
+0.0
+ 11
+68.21749962600171
+ 21
+21.16513562223092
+ 31
+0.0
+  0
+LINE
+  5
+11C
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+64.25207595293439
+ 20
+32.278097702408104
+ 30
+0.0
+ 11
+64.25207595293439
+ 21
+26.95612929796708
+ 31
+0.0
+  0
+LINE
+  5
+11D
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+64.25207595293487
+ 20
+25.860485137011317
+ 30
+0.0
+ 11
+64.25207595293487
+ 21
+23.982373856200816
+ 31
+0.0
+  0
+LINE
+  5
+11E
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+64.25207595292541
+ 20
+22.88672968413825
+ 30
+0.0
+ 11
+64.25207595292541
+ 21
+19.70428010748323
+ 31
+0.0
+  0
+LINE
+  5
+11F
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+60.39121671318776
+ 20
+41.72150346287545
+ 30
+0.0
+ 11
+60.39121671318776
+ 21
+38.33022396253946
+ 31
+0.0
+  0
+LINE
+  5
+120
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+60.3912167129063
+ 20
+32.27809771351684
+ 30
+0.0
+ 11
+60.3912167129063
+ 21
+29.721460562076633
+ 31
+0.0
+  0
+LINE
+  5
+121
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+60.39121591405713
+ 20
+29.51276684716042
+ 30
+0.0
+ 11
+60.39121591405713
+ 21
+26.95612929796708
+ 31
+0.0
+  0
+LINE
+  5
+122
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+60.391216713183496
+ 20
+25.651791013233254
+ 30
+0.0
+ 11
+60.391216713183496
+ 21
+23.982373845092077
+ 31
+0.0
+  0
+LINE
+  5
+123
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+60.39121671315192
+ 20
+22.678035560358232
+ 30
+0.0
+ 11
+60.39121671315192
+ 21
+20.069487432583966
+ 31
+0.0
+  0
+LINE
+  5
+124
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+33.05299657639375
+ 20
+49.86057764198328
+ 30
+0.0
+ 11
+33.05299657639375
+ 21
+43.81327582243935
+ 31
+0.0
+  0
+LINE
+  5
+125
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+34.20059532484252
+ 20
+10.626082371340061
+ 30
+0.0
+ 11
+34.20059532484252
+ 21
+10.00000000000001
+ 31
+0.0
+  0
+LINE
+  5
+126
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+41.60923671903312
+ 20
+10.626082371340061
+ 30
+0.0
+ 11
+41.60923671903312
+ 21
+10.00000000000001
+ 31
+0.0
+  0
+LINE
+  5
+127
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+54.876060924721415
+ 20
+49.86057764198328
+ 30
+0.0
+ 11
+54.876060924721415
+ 21
+45.26879872307421
+ 31
+0.0
+  0
+LINE
+  5
+128
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+64.09579407852567
+ 20
+47.89884952687863
+ 30
+0.0
+ 11
+64.09579407852567
+ 21
+46.80320537688777
+ 31
+0.0
+  0
+LINE
+  5
+129
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+64.14794626245644
+ 20
+46.62421510557024
+ 30
+0.0
+ 11
+64.14794626245644
+ 21
+43.91119149643
+ 31
+0.0
+  0
+LINE
+  5
+12A
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+50.18044313967103
+ 20
+49.86057764198328
+ 30
+0.0
+ 11
+50.18044313967103
+ 21
+45.425827511657914
+ 31
+0.0
+  0
+LINE
+  5
+12B
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+35.97471430931399
+ 20
+49.86057764198328
+ 30
+0.0
+ 11
+35.97471430931399
+ 21
+44.12631700810938
+ 31
+0.0
+  0
+LINE
+  5
+12C
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+19.132882141677577
+ 20
+47.773951285554574
+ 30
+0.0
+ 11
+19.132882141677577
+ 21
+45.22542775045425
+ 31
+0.0
+  0
+LINE
+  5
+12D
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+19.216359791189827
+ 20
+47.773951285554574
+ 30
+0.0
+ 11
+19.216359791189827
+ 21
+45.166502350796904
+ 31
+0.0
+  0
+LINE
+  5
+12E
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+18.135193384985154
+ 20
+48.60330272028514
+ 30
+0.0
+ 11
+18.135193384985154
+ 21
+48.22734721590359
+ 31
+0.0
+  0
+LINE
+  5
+12F
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+18.039610282236502
+ 20
+48.1420497849449
+ 30
+0.0
+ 11
+18.039610282236502
+ 21
+47.04640563509981
+ 31
+0.0
+  0
+LINE
+  5
+130
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+16.878985604853884
+ 20
+35.87849614073402
+ 30
+0.0
+ 11
+16.878985604853884
+ 21
+32.64367012301048
+ 31
+0.0
+  0
+LINE
+  5
+131
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+16.878985604853884
+ 20
+18.660541917503565
+ 30
+0.0
+ 11
+16.878985604853884
+ 21
+17.408641394160483
+ 31
+0.0
+  0
+LINE
+  5
+132
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+65.20876103470346
+ 20
+49.09574924840253
+ 30
+0.0
+ 11
+65.20876103470346
+ 21
+48.719793744020976
+ 31
+0.0
+  0
+LINE
+  5
+133
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+65.11317793195487
+ 20
+48.63449631306227
+ 30
+0.0
+ 11
+65.11317793195487
+ 21
+47.538852163217186
+ 31
+0.0
+  0
+LINE
+  5
+134
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+64.15840231566176
+ 20
+47.89884952673771
+ 30
+0.0
+ 11
+64.15840231566176
+ 21
+46.78586771122512
+ 31
+0.0
+  0
+LINE
+  5
+135
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+17.087679728633656
+ 20
+46.938859909052354
+ 30
+0.0
+ 11
+17.087679728633656
+ 21
+44.75587931442444
+ 31
+0.0
+  0
+LINE
+  5
+136
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+66.13056178538558
+ 20
+38.904002357993555
+ 30
+0.0
+ 11
+66.13056178538558
+ 21
+37.23457980158369
+ 31
+0.0
+  0
+LINE
+  5
+137
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+19.62002324793082
+ 20
+18.764888979398425
+ 30
+0.0
+ 11
+19.62002324793082
+ 21
+16.05186537024946
+ 31
+0.0
+  0
+LINE
+  5
+138
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+26.976512458201043
+ 20
+14.090136555827105
+ 30
+0.0
+ 11
+26.976512458201043
+ 21
+12.618842983178457
+ 31
+0.0
+  0
+LINE
+  5
+139
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+26.913904221065998
+ 20
+14.090136555827105
+ 30
+0.0
+ 11
+26.913904221065998
+ 21
+12.587754755083534
+ 31
+0.0
+  0
+LINE
+  5
+13A
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+26.276234888824174
+ 20
+11.436360511554682
+ 30
+0.0
+ 11
+26.276234888824174
+ 21
+11.060405007173134
+ 31
+0.0
+  0
+LINE
+  5
+13B
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+26.219504415504424
+ 20
+13.161360589808613
+ 30
+0.0
+ 11
+26.219504415504424
+ 21
+11.549016416609486
+ 31
+0.0
+  0
+LINE
+  5
+13C
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+57.93878788425104
+ 20
+22.678035560358232
+ 30
+0.0
+ 11
+57.93878788425104
+ 21
+19.912974231264222
+ 31
+0.0
+  0
+LINE
+  5
+13D
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+64.35642301482537
+ 20
+25.86048513701327
+ 30
+0.0
+ 11
+64.35642301482537
+ 21
+23.982373856200816
+ 31
+0.0
+  0
+LINE
+  5
+13E
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+28.552131745715798
+ 20
+16.46925361781824
+ 30
+0.0
+ 11
+28.552131745715798
+ 21
+10.396763840185152
+ 31
+0.0
+  0
+LINE
+  5
+13F
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+25.463480060793934
+ 20
+16.46925361779977
+ 30
+0.0
+ 11
+25.463480060793934
+ 21
+10.41738824756198
+ 31
+0.0
+  0
+LINE
+  5
+140
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+21.052868080454953
+ 20
+51.94783376126181
+ 30
+0.0
+ 11
+21.052868080454953
+ 21
+41.72150346295223
+ 31
+0.0
+  0
+LINE
+  5
+141
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+66.33925251198156
+ 20
+18.973843271630138
+ 30
+0.0
+ 11
+66.33925251198156
+ 21
+10.626082371340061
+ 31
+0.0
+  0
+LINE
+  5
+142
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+35.661673123643965
+ 20
+49.44318939442324
+ 30
+0.0
+ 11
+35.661673123643965
+ 21
+44.23066406999939
+ 31
+0.0
+  0
+LINE
+  5
+143
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+33.15734363828376
+ 20
+49.44318939442324
+ 30
+0.0
+ 11
+33.15734363828376
+ 21
+44.23066406999939
+ 31
+0.0
+  0
+LINE
+  5
+144
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+27.209452921261565
+ 20
+44.64805231755942
+ 30
+0.0
+ 11
+27.209452921261565
+ 21
+43.60458169865934
+ 31
+0.0
+  0
+LINE
+  5
+145
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+35.352172322543396
+ 20
+50.60057894920853
+ 30
+0.0
+ 11
+35.352172322543396
+ 21
+49.64549033162025
+ 31
+0.0
+  0
+LINE
+  5
+146
+330
+17
+100
+AcDbEntity
+  8
+0-墙
+100
+AcDbLine
+ 10
+61.74796383898551
+ 20
+45.26879872307517
+ 30
+0.0
+ 11
+61.74796383898551
+ 21
+44.9040905207968
+ 31
+0.0
+  0
+LINE
+  5
+147
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+17.087679728633898
+ 20
+39.110069188153794
+ 30
+0.0
+ 11
+17.087679728633898
+ 21
+40.98831630217394
+ 31
+0.0
+  0
+LINE
+  5
+148
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+16.878985604853884
+ 20
+39.110069188153794
+ 30
+0.0
+ 11
+16.878985604853884
+ 21
+40.98831630217394
+ 31
+0.0
+  0
+LINE
+  5
+149
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+16.948550312780615
+ 20
+40.98831630217394
+ 30
+0.0
+ 11
+16.948550312780615
+ 21
+39.110069188153794
+ 31
+0.0
+  0
+LINE
+  5
+14A
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+17.018115020707224
+ 20
+40.98831630217394
+ 30
+0.0
+ 11
+17.018115020707224
+ 21
+39.110069188153794
+ 31
+0.0
+  0
+LINE
+  5
+14B
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+16.878985604853884
+ 20
+21.68660671230021
+ 30
+0.0
+ 11
+16.878985604853884
+ 21
+19.808359598280056
+ 31
+0.0
+  0
+LINE
+  5
+14C
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+17.087679728633898
+ 20
+21.68660671230021
+ 30
+0.0
+ 11
+17.087679728633898
+ 21
+19.808359598280056
+ 31
+0.0
+  0
+LINE
+  5
+14D
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+17.018115020707224
+ 20
+19.808359598280056
+ 30
+0.0
+ 11
+17.018115020707224
+ 21
+21.68660671230021
+ 31
+0.0
+  0
+LINE
+  5
+14E
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+16.948550312780615
+ 20
+19.808359598280056
+ 30
+0.0
+ 11
+16.948550312780615
+ 21
+21.68660671230021
+ 31
+0.0
+  0
+LINE
+  5
+14F
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+17.087679728633898
+ 20
+42.87763220039652
+ 30
+0.0
+ 11
+17.087679728633898
+ 21
+44.755879314416674
+ 31
+0.0
+  0
+LINE
+  5
+150
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+16.878985604853884
+ 20
+42.87763220039652
+ 30
+0.0
+ 11
+16.878985604853884
+ 21
+44.755879314416674
+ 31
+0.0
+  0
+LINE
+  5
+151
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+16.948550312780615
+ 20
+44.755879314416674
+ 30
+0.0
+ 11
+16.948550312780554
+ 21
+42.87763220039652
+ 31
+0.0
+  0
+LINE
+  5
+152
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+17.018115020707288
+ 20
+44.755879314416674
+ 30
+0.0
+ 11
+17.018115020707224
+ 21
+42.87763220039652
+ 31
+0.0
+  0
+LINE
+  5
+153
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+17.087679728633898
+ 20
+46.938859909051374
+ 30
+0.0
+ 11
+17.087679728633898
+ 21
+48.81710702307153
+ 31
+0.0
+  0
+LINE
+  5
+154
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+16.878985604853884
+ 20
+46.938859909051374
+ 30
+0.0
+ 11
+16.878985604853884
+ 21
+48.81710702307153
+ 31
+0.0
+  0
+LINE
+  5
+155
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+16.948550312780615
+ 20
+48.81710702307153
+ 30
+0.0
+ 11
+16.948550312780554
+ 21
+46.938859909051374
+ 31
+0.0
+  0
+LINE
+  5
+156
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+17.018115020707288
+ 20
+48.81710702307153
+ 30
+0.0
+ 11
+17.018115020707224
+ 21
+46.938859909051374
+ 31
+0.0
+  0
+LINE
+  5
+157
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+66.33925590916584
+ 20
+40.78224947201177
+ 30
+0.0
+ 11
+66.33925590916584
+ 21
+38.904002357991615
+ 31
+0.0
+  0
+LINE
+  5
+158
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+66.13056178538582
+ 20
+40.78224947201177
+ 30
+0.0
+ 11
+66.13056178538582
+ 21
+38.904002357991615
+ 31
+0.0
+  0
+LINE
+  5
+159
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+66.20012649331255
+ 20
+38.904002357991615
+ 30
+0.0
+ 11
+66.20012649331255
+ 21
+40.78224947201177
+ 31
+0.0
+  0
+LINE
+  5
+15A
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+66.26969120123917
+ 20
+38.904002357991615
+ 30
+0.0
+ 11
+66.26969120123917
+ 21
+40.78224947201177
+ 31
+0.0
+  0
+LINE
+  5
+15B
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+16.878985604853884
+ 20
+17.40864139416535
+ 30
+0.0
+ 11
+16.878985604853884
+ 21
+15.530394280145199
+ 31
+0.0
+  0
+LINE
+  5
+15C
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+17.087679728633898
+ 20
+17.40864139416535
+ 30
+0.0
+ 11
+17.087679728633898
+ 21
+15.530394280145199
+ 31
+0.0
+  0
+LINE
+  5
+15D
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+17.018115020707288
+ 20
+15.530394280145199
+ 30
+0.0
+ 11
+17.018115020707224
+ 21
+17.40864139416535
+ 31
+0.0
+  0
+LINE
+  5
+15E
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+16.948550312780615
+ 20
+15.530394280145199
+ 30
+0.0
+ 11
+16.948550312780554
+ 21
+17.40864139416535
+ 31
+0.0
+  0
+LINE
+  5
+15F
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+16.878985604853884
+ 20
+13.33910598046862
+ 30
+0.0
+ 11
+16.878985604853884
+ 21
+11.460858866448465
+ 31
+0.0
+  0
+LINE
+  5
+160
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+17.087679728633898
+ 20
+13.33910598046862
+ 30
+0.0
+ 11
+17.087679728633898
+ 21
+11.460858866448465
+ 31
+0.0
+  0
+LINE
+  5
+161
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+17.018115020707288
+ 20
+11.460858866448465
+ 30
+0.0
+ 11
+17.018115020707224
+ 21
+13.33910598046862
+ 31
+0.0
+  0
+LINE
+  5
+162
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+16.948550312780615
+ 20
+11.460858866448465
+ 30
+0.0
+ 11
+16.948550312780554
+ 21
+13.33910598046862
+ 31
+0.0
+  0
+LINE
+  5
+163
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+66.13056178538582
+ 20
+44.74757160933204
+ 30
+0.0
+ 11
+66.13056178538582
+ 21
+42.869324495311886
+ 31
+0.0
+  0
+LINE
+  5
+164
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+66.33925590916584
+ 20
+44.74757160933204
+ 30
+0.0
+ 11
+66.33925590916584
+ 21
+42.869324495311886
+ 31
+0.0
+  0
+LINE
+  5
+165
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+66.26969120123917
+ 20
+42.869324495311886
+ 30
+0.0
+ 11
+66.26969120123917
+ 21
+44.74757160933204
+ 31
+0.0
+  0
+LINE
+  5
+166
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+66.20012649331255
+ 20
+42.869324495311886
+ 30
+0.0
+ 11
+66.20012649331255
+ 21
+44.74757160933204
+ 31
+0.0
+  0
+LINE
+  5
+167
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+66.33925590916584
+ 20
+48.817107023083196
+ 30
+0.0
+ 11
+66.33925590916584
+ 21
+46.93885990906304
+ 31
+0.0
+  0
+LINE
+  5
+168
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+66.13056178538582
+ 20
+48.817107023083196
+ 30
+0.0
+ 11
+66.13056178538582
+ 21
+46.93885990906304
+ 31
+0.0
+  0
+LINE
+  5
+169
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+66.20012649331255
+ 20
+46.93885990906304
+ 30
+0.0
+ 11
+66.20012649331255
+ 21
+48.817107023083196
+ 31
+0.0
+  0
+LINE
+  5
+16A
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+66.26969120123917
+ 20
+46.93885990906304
+ 30
+0.0
+ 11
+66.26969120123917
+ 21
+48.817107023083196
+ 31
+0.0
+  0
+LINE
+  5
+16B
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+54.27333696903888
+ 20
+49.86057764198328
+ 30
+0.0
+ 11
+52.395089855018725
+ 21
+49.86057764198328
+ 31
+0.0
+  0
+LINE
+  5
+16C
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+54.27333696903888
+ 20
+50.06927176576329
+ 30
+0.0
+ 11
+52.395089855018725
+ 21
+50.06927176576329
+ 31
+0.0
+  0
+LINE
+  5
+16D
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+52.395089855018725
+ 20
+49.999707057836616
+ 30
+0.0
+ 11
+54.27333696903888
+ 21
+49.999707057836616
+ 31
+0.0
+  0
+LINE
+  5
+16E
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+52.395089855018725
+ 20
+49.930142349909964
+ 30
+0.0
+ 11
+54.27333696903888
+ 21
+49.930142349909964
+ 31
+0.0
+  0
+LINE
+  5
+16F
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+61.12226392798928
+ 20
+49.86057764198328
+ 30
+0.0
+ 11
+59.244016813969125
+ 21
+49.86057764198328
+ 31
+0.0
+  0
+LINE
+  5
+170
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+61.12226392798928
+ 20
+50.06927176576329
+ 30
+0.0
+ 11
+59.244016813969125
+ 21
+50.06927176576329
+ 31
+0.0
+  0
+LINE
+  5
+171
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+59.244016813969125
+ 20
+49.999707057836616
+ 30
+0.0
+ 11
+61.12226392798928
+ 21
+49.999707057836616
+ 31
+0.0
+  0
+LINE
+  5
+172
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+59.244016813969125
+ 20
+49.930142349909964
+ 30
+0.0
+ 11
+61.12226392798928
+ 21
+49.930142349909964
+ 31
+0.0
+  0
+LINE
+  5
+173
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+56.858655100616005
+ 20
+49.86057764198328
+ 30
+0.0
+ 11
+54.98040798659585
+ 21
+49.86057764198328
+ 31
+0.0
+  0
+LINE
+  5
+174
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+56.858655100616005
+ 20
+50.06927176576329
+ 30
+0.0
+ 11
+54.98040798659585
+ 21
+50.06927176576329
+ 31
+0.0
+  0
+LINE
+  5
+175
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+54.98040798659585
+ 20
+49.999707057836616
+ 30
+0.0
+ 11
+56.858655100616005
+ 21
+49.999707057836616
+ 31
+0.0
+  0
+LINE
+  5
+176
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+54.98040798659585
+ 20
+49.930142349909964
+ 30
+0.0
+ 11
+56.858655100616005
+ 21
+49.930142349909964
+ 31
+0.0
+  0
+LINE
+  5
+177
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+51.93959584613499
+ 20
+49.86057764198328
+ 30
+0.0
+ 11
+50.06134873211484
+ 21
+49.86057764198328
+ 31
+0.0
+  0
+LINE
+  5
+178
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+51.93959584613499
+ 20
+50.06927176576329
+ 30
+0.0
+ 11
+50.06134873211484
+ 21
+50.06927176576329
+ 31
+0.0
+  0
+LINE
+  5
+179
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+50.06134873211484
+ 20
+49.999707057836616
+ 30
+0.0
+ 11
+51.93959584613499
+ 21
+49.999707057836616
+ 31
+0.0
+  0
+LINE
+  5
+17A
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+50.06134873211484
+ 20
+49.930142349909964
+ 30
+0.0
+ 11
+51.93959584613499
+ 21
+49.930142349909964
+ 31
+0.0
+  0
+LINE
+  5
+17B
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+22.096209510076964
+ 20
+49.86057764198328
+ 30
+0.0
+ 11
+23.97445662409712
+ 21
+49.86057764198328
+ 31
+0.0
+  0
+LINE
+  5
+17C
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+22.096209510076964
+ 20
+50.06927176576329
+ 30
+0.0
+ 11
+23.97445662409712
+ 21
+50.06927176576329
+ 31
+0.0
+  0
+LINE
+  5
+17D
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+23.97445662409712
+ 20
+49.999707057836616
+ 30
+0.0
+ 11
+22.096209510076964
+ 21
+49.999707057836616
+ 31
+0.0
+  0
+LINE
+  5
+17E
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+23.97445662409712
+ 20
+49.930142349909964
+ 30
+0.0
+ 11
+22.096209510076964
+ 21
+49.930142349909964
+ 31
+0.0
+  0
+LINE
+  5
+17F
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+34.827606531791275
+ 20
+49.86057764198328
+ 30
+0.0
+ 11
+37.33193601715148
+ 21
+49.86057764198328
+ 31
+0.0
+  0
+LINE
+  5
+180
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+34.827606531791275
+ 20
+50.06927176576329
+ 30
+0.0
+ 11
+37.33193601715148
+ 21
+50.06927176576329
+ 31
+0.0
+  0
+LINE
+  5
+181
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+37.33193601715148
+ 20
+49.999707057836616
+ 30
+0.0
+ 11
+34.827606531791275
+ 21
+49.999707057836616
+ 31
+0.0
+  0
+LINE
+  5
+182
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+37.33193601715148
+ 20
+49.930142349909964
+ 30
+0.0
+ 11
+34.827606531791275
+ 21
+49.930142349909964
+ 31
+0.0
+  0
+LINE
+  5
+183
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+45.88664720546211
+ 20
+49.86057764198328
+ 30
+0.0
+ 11
+48.39097669082231
+ 21
+49.86057764198328
+ 31
+0.0
+  0
+LINE
+  5
+184
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+45.88664720546211
+ 20
+50.06927176576329
+ 30
+0.0
+ 11
+48.39097669082231
+ 21
+50.06927176576329
+ 31
+0.0
+  0
+LINE
+  5
+185
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+48.39097669082231
+ 20
+49.999707057836616
+ 30
+0.0
+ 11
+45.88664720546211
+ 21
+49.999707057836616
+ 31
+0.0
+  0
+LINE
+  5
+186
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+48.39097669082231
+ 20
+49.930142349909964
+ 30
+0.0
+ 11
+45.88664720546211
+ 21
+49.930142349909964
+ 31
+0.0
+  0
+LINE
+  5
+187
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+31.07122693877087
+ 20
+49.86057764198328
+ 30
+0.0
+ 11
+32.94947405279102
+ 21
+49.86057764198328
+ 31
+0.0
+  0
+LINE
+  5
+188
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+31.07122693877087
+ 20
+50.06927176576329
+ 30
+0.0
+ 11
+32.94947405279102
+ 21
+50.06927176576329
+ 31
+0.0
+  0
+LINE
+  5
+189
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+32.94947405279102
+ 20
+49.999707057836616
+ 30
+0.0
+ 11
+31.07122693877087
+ 21
+49.999707057836616
+ 31
+0.0
+  0
+LINE
+  5
+18A
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+32.94947405279102
+ 20
+49.930142349909964
+ 30
+0.0
+ 11
+31.07122693877087
+ 21
+49.930142349909964
+ 31
+0.0
+  0
+LINE
+  5
+18B
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+26.374565683101345
+ 20
+49.86057764198328
+ 30
+0.0
+ 11
+28.2528127971215
+ 21
+49.86057764198328
+ 31
+0.0
+  0
+LINE
+  5
+18C
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+26.374565683101345
+ 20
+50.06927176576329
+ 30
+0.0
+ 11
+28.2528127971215
+ 21
+50.06927176576329
+ 31
+0.0
+  0
+LINE
+  5
+18D
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+28.2528127971215
+ 20
+49.999707057836616
+ 30
+0.0
+ 11
+26.374565683101345
+ 21
+49.999707057836616
+ 31
+0.0
+  0
+LINE
+  5
+18E
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+28.2528127971215
+ 20
+49.930142349909964
+ 30
+0.0
+ 11
+26.374565683101345
+ 21
+49.930142349909964
+ 31
+0.0
+  0
+LINE
+  5
+18F
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+17.637429072022616
+ 20
+18.76488897939357
+ 30
+0.0
+ 11
+18.889593814702714
+ 21
+18.76488897939357
+ 31
+0.0
+  0
+LINE
+  5
+190
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+17.637429072022616
+ 20
+18.556194855613555
+ 30
+0.0
+ 11
+18.889593814702714
+ 21
+18.556194855613555
+ 31
+0.0
+  0
+LINE
+  5
+191
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+18.889593814702714
+ 20
+18.625759563540228
+ 30
+0.0
+ 11
+17.637429072022616
+ 21
+18.625759563540228
+ 31
+0.0
+  0
+LINE
+  5
+192
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+18.889593814702714
+ 20
+18.695324271466898
+ 30
+0.0
+ 11
+17.637429072022616
+ 21
+18.695324271466898
+ 31
+0.0
+  0
+LINE
+  5
+193
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+65.08708049298819
+ 20
+51.94783376115977
+ 30
+0.0
+ 11
+63.20883337896804
+ 21
+51.94783376115977
+ 31
+0.0
+  0
+LINE
+  5
+194
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+65.08708049298819
+ 20
+52.15652788493979
+ 30
+0.0
+ 11
+63.20883337896804
+ 21
+52.15652788493979
+ 31
+0.0
+  0
+LINE
+  5
+195
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+63.20883337896804
+ 20
+52.08696317701312
+ 30
+0.0
+ 11
+65.08708049298819
+ 21
+52.08696317701312
+ 31
+0.0
+  0
+LINE
+  5
+196
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+63.20883337896804
+ 20
+52.01739846908646
+ 30
+0.0
+ 11
+65.08708049298819
+ 21
+52.01739846908646
+ 31
+0.0
+  0
+LINE
+  5
+197
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+16.878985604853884
+ 20
+25.75614212600471
+ 30
+0.0
+ 11
+16.878985604853884
+ 21
+23.877895011984556
+ 31
+0.0
+  0
+LINE
+  5
+198
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+17.087679728633898
+ 20
+25.75614212600471
+ 30
+0.0
+ 11
+17.087679728633898
+ 21
+23.877895011984556
+ 31
+0.0
+  0
+LINE
+  5
+199
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+17.018115020707224
+ 20
+23.877895011984556
+ 30
+0.0
+ 11
+17.018115020707224
+ 21
+25.75614212600471
+ 31
+0.0
+  0
+LINE
+  5
+19A
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+16.948550312780615
+ 20
+23.877895011984556
+ 30
+0.0
+ 11
+16.948550312780615
+ 21
+25.75614212600471
+ 31
+0.0
+  0
+LINE
+  5
+19B
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+17.087679728633898
+ 20
+35.878496140730135
+ 30
+0.0
+ 11
+17.087679728633898
+ 21
+37.75674325475028
+ 31
+0.0
+  0
+LINE
+  5
+19C
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+16.878985604853884
+ 20
+35.878496140730135
+ 30
+0.0
+ 11
+16.878985604853884
+ 21
+37.75674325475028
+ 31
+0.0
+  0
+LINE
+  5
+19D
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+16.948550312780615
+ 20
+37.75674325475028
+ 30
+0.0
+ 11
+16.948550312780615
+ 21
+35.878496140730135
+ 31
+0.0
+  0
+LINE
+  5
+19E
+330
+17
+100
+AcDbEntity
+  8
+0-窗
+100
+AcDbLine
+ 10
+17.018115020707224
+ 20
+37.75674325475028
+ 30
+0.0
+ 11
+17.018115020707224
+ 21
+35.878496140730135
+ 31
+0.0
+  0
+LINE
+  5
+19F
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.98333266674389
+ 20
+32.64367012300563
+ 30
+0.0
+ 11
+16.06768719865912
+ 21
+32.64367012300563
+ 31
+0.0
+  0
+LINE
+  5
+1A0
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.98333266674389
+ 20
+32.59671394515512
+ 30
+0.0
+ 11
+16.06768719865912
+ 21
+32.59671394515512
+ 31
+0.0
+  0
+LINE
+  5
+1A1
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.98333266674389
+ 20
+32.64367012300563
+ 30
+0.0
+ 11
+16.98333266674389
+ 21
+32.59671394515512
+ 31
+0.0
+  0
+LINE
+  5
+1A2
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.06768719865912
+ 20
+32.59671394515512
+ 30
+0.0
+ 11
+16.06768719865912
+ 21
+32.64367012300563
+ 31
+0.0
+  0
+LINE
+  5
+1A3
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.98333266674389
+ 20
+31.704546543605105
+ 30
+0.0
+ 11
+16.91946046442816
+ 21
+31.706777024298447
+ 31
+0.0
+  0
+LINE
+  5
+1A4
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.91946046442816
+ 20
+31.706777024298447
+ 30
+0.0
+ 11
+16.855899447390918
+ 21
+31.713457551033926
+ 31
+0.0
+  0
+LINE
+  5
+1A5
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.855899447390918
+ 20
+31.713457551033926
+ 30
+0.0
+ 11
+16.79295926156737
+ 21
+31.72455560168233
+ 31
+0.0
+  0
+LINE
+  5
+1A6
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.79295926156737
+ 20
+31.72455560168233
+ 30
+0.0
+ 11
+16.73094655816977
+ 21
+31.74001710330589
+ 31
+0.0
+  0
+LINE
+  5
+1A7
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.73094655816977
+ 20
+31.74001710330589
+ 30
+0.0
+ 11
+16.670163454344365
+ 21
+31.759766712039042
+ 31
+0.0
+  0
+LINE
+  5
+1A8
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.670163454344365
+ 20
+31.759766712039042
+ 30
+0.0
+ 11
+16.610906091785722
+ 21
+31.783708260897246
+ 31
+0.0
+  0
+LINE
+  5
+1A9
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.610906091785722
+ 20
+31.783708260897246
+ 30
+0.0
+ 11
+16.55346313937573
+ 21
+31.81172503965779
+ 31
+0.0
+  0
+LINE
+  5
+1AA
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.55346313937573
+ 20
+31.81172503965779
+ 30
+0.0
+ 11
+16.498114477744537
+ 21
+31.843680634501567
+ 31
+0.0
+  0
+LINE
+  5
+1AB
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.498114477744537
+ 20
+31.843680634501567
+ 30
+0.0
+ 11
+16.445129771879138
+ 21
+31.879419263869842
+ 31
+0.0
+  0
+LINE
+  5
+1AC
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.445129771879138
+ 20
+31.879419263869842
+ 30
+0.0
+ 11
+16.394767099708602
+ 21
+31.918766897986885
+ 31
+0.0
+  0
+LINE
+  5
+1AD
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.394767099708602
+ 20
+31.918766897986885
+ 30
+0.0
+ 11
+16.347271860569297
+ 21
+31.961531762644928
+ 31
+0.0
+  0
+LINE
+  5
+1AE
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.347271860569297
+ 20
+31.961531762644928
+ 30
+0.0
+ 11
+16.302875459766277
+ 21
+32.00750562665521
+ 31
+0.0
+  0
+LINE
+  5
+1AF
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.302875459766277
+ 20
+32.00750562665521
+ 30
+0.0
+ 11
+16.261794189050402
+ 21
+32.05646436160915
+ 31
+0.0
+  0
+LINE
+  5
+1B0
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.261794189050402
+ 20
+32.05646436160915
+ 30
+0.0
+ 11
+16.22422816307224
+ 21
+32.10816956518606
+ 31
+0.0
+  0
+LINE
+  5
+1B1
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.22422816307224
+ 20
+32.10816956518606
+ 30
+0.0
+ 11
+16.190360423763774
+ 21
+32.162369288842726
+ 31
+0.0
+  0
+LINE
+  5
+1B2
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.190360423763774
+ 20
+32.162369288842726
+ 30
+0.0
+ 11
+16.160355932768436
+ 21
+32.2187994652047
+ 31
+0.0
+  0
+LINE
+  5
+1B3
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.160355932768436
+ 20
+32.2187994652047
+ 30
+0.0
+ 11
+16.134360955703457
+ 21
+32.277185195517085
+ 31
+0.0
+  0
+LINE
+  5
+1B4
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.134360955703457
+ 20
+32.277185195517085
+ 30
+0.0
+ 11
+16.112502054589758
+ 21
+32.337242009107484
+ 31
+0.0
+  0
+LINE
+  5
+1B5
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.112502054589758
+ 20
+32.337242009107484
+ 30
+0.0
+ 11
+16.094885751995175
+ 21
+32.398677346753274
+ 31
+0.0
+  0
+LINE
+  5
+1B6
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.094885751995175
+ 20
+32.398677346753274
+ 30
+0.0
+ 11
+16.08159791529709
+ 21
+32.46119186212656
+ 31
+0.0
+  0
+LINE
+  5
+1B7
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.08159791529709
+ 20
+32.46119186212656
+ 30
+0.0
+ 11
+16.07270319692091
+ 21
+32.52448101711375
+ 31
+0.0
+  0
+LINE
+  5
+1B8
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.07270319692091
+ 20
+32.52448101711375
+ 30
+0.0
+ 11
+16.06824497836439
+ 21
+32.58823646722467
+ 31
+0.0
+  0
+LINE
+  5
+1B9
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.06824497836439
+ 20
+32.58823646722467
+ 30
+0.0
+ 11
+16.067988215874376
+ 21
+32.59671393780825
+ 31
+0.0
+  0
+LINE
+  5
+1BA
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.067988215874376
+ 20
+30.812379194182846
+ 30
+0.0
+ 11
+16.071855718373065
+ 21
+30.87617320309832
+ 31
+0.0
+  0
+LINE
+  5
+1BB
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.071855718373065
+ 20
+30.87617320309832
+ 30
+0.0
+ 11
+16.080163806948523
+ 21
+30.939542033103873
+ 31
+0.0
+  0
+LINE
+  5
+1BC
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.080163806948523
+ 20
+30.939542033103873
+ 30
+0.0
+ 11
+16.09287206683789
+ 21
+31.002176953124213
+ 31
+0.0
+  0
+LINE
+  5
+1BD
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.09287206683789
+ 20
+31.002176953124213
+ 30
+0.0
+ 11
+16.109918532469635
+ 21
+31.06377281630539
+ 31
+0.0
+  0
+LINE
+  5
+1BE
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.109918532469635
+ 20
+31.06377281630539
+ 30
+0.0
+ 11
+16.13122024722494
+ 21
+31.124029520641784
+ 31
+0.0
+  0
+LINE
+  5
+1BF
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.13122024722494
+ 20
+31.124029520641784
+ 30
+0.0
+ 11
+16.15667331941396
+ 21
+31.18265354132263
+ 31
+0.0
+  0
+LINE
+  5
+1C0
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.15667331941396
+ 20
+31.18265354132263
+ 30
+0.0
+ 11
+16.186153817893704
+ 21
+31.239359204188784
+ 31
+0.0
+  0
+LINE
+  5
+1C1
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.186153817893704
+ 20
+31.239359204188784
+ 30
+0.0
+ 11
+16.219518051948654
+ 21
+31.29387029504641
+ 31
+0.0
+  0
+LINE
+  5
+1C2
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.219518051948654
+ 20
+31.29387029504641
+ 30
+0.0
+ 11
+16.256603522884998
+ 21
+31.345921263153723
+ 31
+0.0
+  0
+LINE
+  5
+1C3
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.256603522884998
+ 20
+31.345921263153723
+ 30
+0.0
+ 11
+16.297229595744078
+ 21
+31.39525845269566
+ 31
+0.0
+  0
+LINE
+  5
+1C4
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.297229595744078
+ 20
+31.39525845269566
+ 30
+0.0
+ 11
+16.34119822699209
+ 21
+31.44164150218712
+ 31
+0.0
+  0
+LINE
+  5
+1C5
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.34119822699209
+ 20
+31.44164150218712
+ 30
+0.0
+ 11
+16.388295307947033
+ 21
+31.48484449198348
+ 31
+0.0
+  0
+LINE
+  5
+1C6
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.388295307947033
+ 20
+31.48484449198348
+ 30
+0.0
+ 11
+16.438291336492163
+ 21
+31.52465689587482
+ 31
+0.0
+  0
+LINE
+  5
+1C7
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.438291336492163
+ 20
+31.52465689587482
+ 30
+0.0
+ 11
+16.490942760503216
+ 21
+31.560884812560616
+ 31
+0.0
+  0
+LINE
+  5
+1C8
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.490942760503216
+ 20
+31.560884812560616
+ 30
+0.0
+ 11
+16.545993069382785
+ 21
+31.593351693339415
+ 31
+0.0
+  0
+LINE
+  5
+1C9
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.545993069382785
+ 20
+31.593351693339415
+ 30
+0.0
+ 11
+16.603174053522988
+ 21
+31.62189934967909
+ 31
+0.0
+  0
+LINE
+  5
+1CA
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.603174053522988
+ 20
+31.62189934967909
+ 30
+0.0
+ 11
+16.66220711974473
+ 21
+31.646388736882624
+ 31
+0.0
+  0
+LINE
+  5
+1CB
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.66220711974473
+ 20
+31.646388736882624
+ 30
+0.0
+ 11
+16.72280466271245
+ 21
+31.66670051384933
+ 31
+0.0
+  0
+LINE
+  5
+1CC
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.72280466271245
+ 20
+31.66670051384933
+ 30
+0.0
+ 11
+16.784671506319647
+ 21
+31.68273577076458
+ 31
+0.0
+  0
+LINE
+  5
+1CD
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.784671506319647
+ 20
+31.68273577076458
+ 30
+0.0
+ 11
+16.847506191139697
+ 21
+31.694416308980287
+ 31
+0.0
+  0
+LINE
+  5
+1CE
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.847506191139697
+ 20
+31.694416308980287
+ 30
+0.0
+ 11
+16.911002597733443
+ 21
+31.701685312728568
+ 31
+0.0
+  0
+LINE
+  5
+1CF
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.911002597733443
+ 20
+31.701685312728568
+ 30
+0.0
+ 11
+16.974851401153924
+ 21
+31.70450729314553
+ 31
+0.0
+  0
+LINE
+  5
+1D0
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.974851401153924
+ 20
+31.70450729314553
+ 30
+0.0
+ 11
+16.98333266674389
+ 21
+31.704546588386
+ 31
+0.0
+  0
+LINE
+  5
+1D1
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.98333266674389
+ 20
+30.812379186835976
+ 30
+0.0
+ 11
+16.06768719865912
+ 21
+30.812379186835976
+ 31
+0.0
+  0
+LINE
+  5
+1D2
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.98333266674389
+ 20
+30.765423008985472
+ 30
+0.0
+ 11
+16.06768719865912
+ 21
+30.765423008985472
+ 31
+0.0
+  0
+LINE
+  5
+1D3
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.06768719865912
+ 20
+30.812379186835976
+ 30
+0.0
+ 11
+16.06768719865912
+ 21
+30.765423008985472
+ 31
+0.0
+  0
+LINE
+  5
+1D4
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.98333266674389
+ 20
+30.765423008985472
+ 30
+0.0
+ 11
+16.98333266674389
+ 21
+30.812379186835976
+ 31
+0.0
+  0
+LINE
+  5
+1D5
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.227091208011608
+ 20
+21.686606712312834
+ 30
+0.0
+ 11
+19.227091208011608
+ 21
+22.602252180397667
+ 31
+0.0
+  0
+LINE
+  5
+1D6
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.180135030161058
+ 20
+21.686606712312834
+ 30
+0.0
+ 11
+19.180135030161058
+ 21
+22.602252180397667
+ 31
+0.0
+  0
+LINE
+  5
+1D7
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.227091208011608
+ 20
+21.686606712312834
+ 30
+0.0
+ 11
+19.180135030161058
+ 21
+21.686606712312834
+ 31
+0.0
+  0
+LINE
+  5
+1D8
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.180135030161058
+ 20
+22.602252180397667
+ 30
+0.0
+ 11
+19.227091208011608
+ 21
+22.602252180397667
+ 31
+0.0
+  0
+LINE
+  5
+1D9
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.28796762861108
+ 20
+21.686606712312834
+ 30
+0.0
+ 11
+18.290198109304395
+ 21
+21.750478914628594
+ 31
+0.0
+  0
+LINE
+  5
+1DA
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.290198109304395
+ 20
+21.750478914628594
+ 30
+0.0
+ 11
+18.296878636039875
+ 21
+21.814039931665803
+ 31
+0.0
+  0
+LINE
+  5
+1DB
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.296878636039875
+ 20
+21.814039931665803
+ 30
+0.0
+ 11
+18.307976686688264
+ 21
+21.87698011748938
+ 31
+0.0
+  0
+LINE
+  5
+1DC
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.307976686688264
+ 20
+21.87698011748938
+ 30
+0.0
+ 11
+18.323438188311886
+ 21
+21.938992820886956
+ 31
+0.0
+  0
+LINE
+  5
+1DD
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.323438188311886
+ 20
+21.938992820886956
+ 30
+0.0
+ 11
+18.343187797044973
+ 21
+21.999775924712424
+ 31
+0.0
+  0
+LINE
+  5
+1DE
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.343187797044973
+ 20
+21.999775924712424
+ 30
+0.0
+ 11
+18.367129345903212
+ 21
+22.059033287271063
+ 31
+0.0
+  0
+LINE
+  5
+1DF
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.367129345903212
+ 20
+22.059033287271063
+ 30
+0.0
+ 11
+18.39514612466374
+ 21
+22.116476239681024
+ 31
+0.0
+  0
+LINE
+  5
+1E0
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.39514612466374
+ 20
+22.116476239681024
+ 30
+0.0
+ 11
+18.42710171950751
+ 21
+22.17182490131225
+ 31
+0.0
+  0
+LINE
+  5
+1E1
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.42710171950751
+ 20
+22.17182490131225
+ 30
+0.0
+ 11
+18.462840348875822
+ 21
+22.22480960717762
+ 31
+0.0
+  0
+LINE
+  5
+1E2
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.462840348875822
+ 20
+22.22480960717762
+ 30
+0.0
+ 11
+18.50218798299282
+ 21
+22.27517227934817
+ 31
+0.0
+  0
+LINE
+  5
+1E3
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.50218798299282
+ 20
+22.27517227934817
+ 30
+0.0
+ 11
+18.54495284765086
+ 21
+22.322667518487425
+ 31
+0.0
+  0
+LINE
+  5
+1E4
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.54495284765086
+ 20
+22.322667518487425
+ 30
+0.0
+ 11
+18.590926711661194
+ 21
+22.367063919290445
+ 31
+0.0
+  0
+LINE
+  5
+1E5
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.590926711661194
+ 20
+22.367063919290445
+ 30
+0.0
+ 11
+18.639885446615114
+ 21
+22.40814519000632
+ 31
+0.0
+  0
+LINE
+  5
+1E6
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.639885446615114
+ 20
+22.40814519000632
+ 30
+0.0
+ 11
+18.69159065019204
+ 21
+22.44571121598453
+ 31
+0.0
+  0
+LINE
+  5
+1E7
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.69159065019204
+ 20
+22.44571121598453
+ 30
+0.0
+ 11
+18.745790373848692
+ 21
+22.479578955292997
+ 31
+0.0
+  0
+LINE
+  5
+1E8
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.745790373848692
+ 20
+22.479578955292997
+ 30
+0.0
+ 11
+18.80222055021064
+ 21
+22.50958344628835
+ 31
+0.0
+  0
+LINE
+  5
+1E9
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.80222055021064
+ 20
+22.50958344628835
+ 30
+0.0
+ 11
+18.860606280523047
+ 21
+22.53557842335333
+ 31
+0.0
+  0
+LINE
+  5
+1EA
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.860606280523047
+ 20
+22.53557842335333
+ 30
+0.0
+ 11
+18.920663094113433
+ 21
+22.557437324466996
+ 31
+0.0
+  0
+LINE
+  5
+1EB
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.920663094113433
+ 20
+22.557437324466996
+ 30
+0.0
+ 11
+18.98209843175925
+ 21
+22.575053627061546
+ 31
+0.0
+  0
+LINE
+  5
+1EC
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.98209843175925
+ 20
+22.575053627061546
+ 30
+0.0
+ 11
+19.044612947132496
+ 21
+22.588341463759683
+ 31
+0.0
+  0
+LINE
+  5
+1ED
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.044612947132496
+ 20
+22.588341463759683
+ 30
+0.0
+ 11
+19.107902102119713
+ 21
+22.597236182135845
+ 31
+0.0
+  0
+LINE
+  5
+1EE
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.107902102119713
+ 20
+22.597236182135845
+ 30
+0.0
+ 11
+19.1716575522306
+ 21
+22.601694400692367
+ 31
+0.0
+  0
+LINE
+  5
+1EF
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.1716575522306
+ 20
+22.601694400692367
+ 30
+0.0
+ 11
+19.180135022814188
+ 21
+22.601951163182406
+ 31
+0.0
+  0
+LINE
+  5
+1F0
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.39580027918881
+ 20
+22.601951163182406
+ 30
+0.0
+ 11
+17.459594288104267
+ 21
+22.59808366068372
+ 31
+0.0
+  0
+LINE
+  5
+1F1
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.459594288104267
+ 20
+22.59808366068372
+ 30
+0.0
+ 11
+17.522963118109836
+ 21
+22.589775572108202
+ 31
+0.0
+  0
+LINE
+  5
+1F2
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.522963118109836
+ 20
+22.589775572108202
+ 30
+0.0
+ 11
+17.585598038130193
+ 21
+22.577067312218837
+ 31
+0.0
+  0
+LINE
+  5
+1F3
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.585598038130193
+ 20
+22.577067312218837
+ 30
+0.0
+ 11
+17.64719390131134
+ 21
+22.560020846587133
+ 31
+0.0
+  0
+LINE
+  5
+1F4
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.64719390131134
+ 20
+22.560020846587133
+ 30
+0.0
+ 11
+17.70745060564775
+ 21
+22.53871913183181
+ 31
+0.0
+  0
+LINE
+  5
+1F5
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.70745060564775
+ 20
+22.53871913183181
+ 30
+0.0
+ 11
+17.766074626328564
+ 21
+22.51326605964281
+ 31
+0.0
+  0
+LINE
+  5
+1F6
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.766074626328564
+ 20
+22.51326605964281
+ 30
+0.0
+ 11
+17.822780289194732
+ 21
+22.48378556116308
+ 31
+0.0
+  0
+LINE
+  5
+1F7
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.822780289194732
+ 20
+22.48378556116308
+ 30
+0.0
+ 11
+17.877291380052355
+ 21
+22.450421327108113
+ 31
+0.0
+  0
+LINE
+  5
+1F8
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.877291380052355
+ 20
+22.450421327108113
+ 30
+0.0
+ 11
+17.929342348159686
+ 21
+22.413335856171756
+ 31
+0.0
+  0
+LINE
+  5
+1F9
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.929342348159686
+ 20
+22.413335856171756
+ 30
+0.0
+ 11
+17.978679537701595
+ 21
+22.37270978331266
+ 31
+0.0
+  0
+LINE
+  5
+1FA
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.978679537701595
+ 20
+22.37270978331266
+ 30
+0.0
+ 11
+18.0250625871931
+ 21
+22.328741152064648
+ 31
+0.0
+  0
+LINE
+  5
+1FB
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.0250625871931
+ 20
+22.328741152064648
+ 30
+0.0
+ 11
+18.06826557698943
+ 21
+22.28164407110974
+ 31
+0.0
+  0
+LINE
+  5
+1FC
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.06826557698943
+ 20
+22.28164407110974
+ 30
+0.0
+ 11
+18.108077980880786
+ 21
+22.23164804256459
+ 31
+0.0
+  0
+LINE
+  5
+1FD
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.108077980880786
+ 20
+22.23164804256459
+ 30
+0.0
+ 11
+18.144305897566564
+ 21
+22.17899661855351
+ 31
+0.0
+  0
+LINE
+  5
+1FE
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.144305897566564
+ 20
+22.17899661855351
+ 30
+0.0
+ 11
+18.17677277834535
+ 21
+22.123946309673954
+ 31
+0.0
+  0
+LINE
+  5
+1FF
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.17677277834535
+ 20
+22.123946309673954
+ 30
+0.0
+ 11
+18.205320434685028
+ 21
+22.06676532553375
+ 31
+0.0
+  0
+LINE
+  5
+200
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.205320434685028
+ 20
+22.06676532553375
+ 30
+0.0
+ 11
+18.229809821888555
+ 21
+22.007732259312057
+ 31
+0.0
+  0
+LINE
+  5
+201
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.229809821888555
+ 20
+22.007732259312057
+ 30
+0.0
+ 11
+18.25012159885528
+ 21
+21.947134716344337
+ 31
+0.0
+  0
+LINE
+  5
+202
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.25012159885528
+ 20
+21.947134716344337
+ 30
+0.0
+ 11
+18.26615685577053
+ 21
+21.88526787273712
+ 31
+0.0
+  0
+LINE
+  5
+203
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.26615685577053
+ 20
+21.88526787273712
+ 30
+0.0
+ 11
+18.27783739398625
+ 21
+21.822433187917056
+ 31
+0.0
+  0
+LINE
+  5
+204
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.27783739398625
+ 20
+21.822433187917056
+ 30
+0.0
+ 11
+18.28510639773455
+ 21
+21.758936781323307
+ 31
+0.0
+  0
+LINE
+  5
+205
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.28510639773455
+ 20
+21.758936781323307
+ 30
+0.0
+ 11
+18.287928378151523
+ 21
+21.695087977902848
+ 31
+0.0
+  0
+LINE
+  5
+206
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.287928378151523
+ 20
+21.695087977902848
+ 30
+0.0
+ 11
+18.28796767339198
+ 21
+21.686606712312834
+ 31
+0.0
+  0
+LINE
+  5
+207
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.395800271841942
+ 20
+21.686606712312834
+ 30
+0.0
+ 11
+17.395800271841942
+ 21
+22.602252180397667
+ 31
+0.0
+  0
+LINE
+  5
+208
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.348844093991453
+ 20
+21.686606712312834
+ 30
+0.0
+ 11
+17.348844093991453
+ 21
+22.602252180397667
+ 31
+0.0
+  0
+LINE
+  5
+209
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.395800271841942
+ 20
+22.602252180397667
+ 30
+0.0
+ 11
+17.348844093991453
+ 21
+22.602252180397667
+ 31
+0.0
+  0
+LINE
+  5
+20A
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.348844093991453
+ 20
+21.686606712312834
+ 30
+0.0
+ 11
+17.395800271841942
+ 21
+21.686606712312834
+ 31
+0.0
+  0
+LINE
+  5
+20B
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+42.234813080450905
+ 20
+49.96492470387328
+ 30
+0.0
+ 11
+42.234813080450905
+ 21
+50.88057017195811
+ 31
+0.0
+  0
+LINE
+  5
+20C
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+42.281769258301395
+ 20
+49.96492470387328
+ 30
+0.0
+ 11
+42.281769258301395
+ 21
+50.88057017195811
+ 31
+0.0
+  0
+LINE
+  5
+20D
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+42.234813080450905
+ 20
+49.96492470387328
+ 30
+0.0
+ 11
+42.281769258301395
+ 21
+49.96492470387328
+ 31
+0.0
+  0
+LINE
+  5
+20E
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+42.281769258301395
+ 20
+50.88057017195811
+ 30
+0.0
+ 11
+42.234813080450905
+ 21
+50.88057017195811
+ 31
+0.0
+  0
+LINE
+  5
+20F
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.173936659851435
+ 20
+49.96492470387328
+ 30
+0.0
+ 11
+43.17170617915806
+ 21
+50.028796906189044
+ 31
+0.0
+  0
+LINE
+  5
+210
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.17170617915806
+ 20
+50.028796906189044
+ 30
+0.0
+ 11
+43.16502565242258
+ 21
+50.09235792322626
+ 31
+0.0
+  0
+LINE
+  5
+211
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.16502565242258
+ 20
+50.09235792322626
+ 30
+0.0
+ 11
+43.15392760177419
+ 21
+50.15529810904984
+ 31
+0.0
+  0
+LINE
+  5
+212
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.15392760177419
+ 20
+50.15529810904984
+ 30
+0.0
+ 11
+43.13846610015063
+ 21
+50.21731081244741
+ 31
+0.0
+  0
+LINE
+  5
+213
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.13846610015063
+ 20
+50.21731081244741
+ 30
+0.0
+ 11
+43.11871649141748
+ 21
+50.27809391627287
+ 31
+0.0
+  0
+LINE
+  5
+214
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.11871649141748
+ 20
+50.27809391627287
+ 30
+0.0
+ 11
+43.09477494255924
+ 21
+50.33735127883151
+ 31
+0.0
+  0
+LINE
+  5
+215
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.09477494255924
+ 20
+50.33735127883151
+ 30
+0.0
+ 11
+43.06675816379872
+ 21
+50.39479423124148
+ 31
+0.0
+  0
+LINE
+  5
+216
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.06675816379872
+ 20
+50.39479423124148
+ 30
+0.0
+ 11
+43.03480256895494
+ 21
+50.4501428928727
+ 31
+0.0
+  0
+LINE
+  5
+217
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.03480256895494
+ 20
+50.4501428928727
+ 30
+0.0
+ 11
+42.999063939586634
+ 21
+50.50312759873807
+ 31
+0.0
+  0
+LINE
+  5
+218
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+42.999063939586634
+ 20
+50.50312759873807
+ 30
+0.0
+ 11
+42.959716305469634
+ 21
+50.553490270908625
+ 31
+0.0
+  0
+LINE
+  5
+219
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+42.959716305469634
+ 20
+50.553490270908625
+ 30
+0.0
+ 11
+42.916951440811594
+ 21
+50.60098551004788
+ 31
+0.0
+  0
+LINE
+  5
+21A
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+42.916951440811594
+ 20
+50.60098551004788
+ 30
+0.0
+ 11
+42.87097757680132
+ 21
+50.6453819108509
+ 31
+0.0
+  0
+LINE
+  5
+21B
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+42.87097757680132
+ 20
+50.6453819108509
+ 30
+0.0
+ 11
+42.82201884184734
+ 21
+50.686463181566765
+ 31
+0.0
+  0
+LINE
+  5
+21C
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+42.82201884184734
+ 20
+50.686463181566765
+ 30
+0.0
+ 11
+42.77031363827047
+ 21
+50.72402920754499
+ 31
+0.0
+  0
+LINE
+  5
+21D
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+42.77031363827047
+ 20
+50.72402920754499
+ 30
+0.0
+ 11
+42.716113914613764
+ 21
+50.75789694685345
+ 31
+0.0
+  0
+LINE
+  5
+21E
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+42.716113914613764
+ 20
+50.75789694685345
+ 30
+0.0
+ 11
+42.65968373825181
+ 21
+50.7879014378488
+ 31
+0.0
+  0
+LINE
+  5
+21F
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+42.65968373825181
+ 20
+50.7879014378488
+ 30
+0.0
+ 11
+42.601298007939405
+ 21
+50.813896414913785
+ 31
+0.0
+  0
+LINE
+  5
+220
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+42.601298007939405
+ 20
+50.813896414913785
+ 30
+0.0
+ 11
+42.54124119434902
+ 21
+50.835755316027445
+ 31
+0.0
+  0
+LINE
+  5
+221
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+42.54124119434902
+ 20
+50.835755316027445
+ 30
+0.0
+ 11
+42.4798058567032
+ 21
+50.85337161862199
+ 31
+0.0
+  0
+LINE
+  5
+222
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+42.4798058567032
+ 20
+50.85337161862199
+ 30
+0.0
+ 11
+42.41729134132996
+ 21
+50.86665945532013
+ 31
+0.0
+  0
+LINE
+  5
+223
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+42.41729134132996
+ 20
+50.86665945532013
+ 30
+0.0
+ 11
+42.35400218634274
+ 21
+50.8755541736963
+ 31
+0.0
+  0
+LINE
+  5
+224
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+42.35400218634274
+ 20
+50.8755541736963
+ 30
+0.0
+ 11
+42.29024673623185
+ 21
+50.880012392252816
+ 31
+0.0
+  0
+LINE
+  5
+225
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+42.29024673623185
+ 20
+50.880012392252816
+ 30
+0.0
+ 11
+42.281769265648265
+ 21
+50.880269154742855
+ 31
+0.0
+  0
+LINE
+  5
+226
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+44.066104009273644
+ 20
+50.880269154742855
+ 30
+0.0
+ 11
+44.002310000358186
+ 21
+50.87640165224417
+ 31
+0.0
+  0
+LINE
+  5
+227
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+44.002310000358186
+ 20
+50.87640165224417
+ 30
+0.0
+ 11
+43.93894117035262
+ 21
+50.86809356366865
+ 31
+0.0
+  0
+LINE
+  5
+228
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.93894117035262
+ 20
+50.86809356366865
+ 30
+0.0
+ 11
+43.87630625033232
+ 21
+50.855385303779286
+ 31
+0.0
+  0
+LINE
+  5
+229
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.87630625033232
+ 20
+50.855385303779286
+ 30
+0.0
+ 11
+43.814710387151116
+ 21
+50.838338838147585
+ 31
+0.0
+  0
+LINE
+  5
+22A
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.814710387151116
+ 20
+50.838338838147585
+ 30
+0.0
+ 11
+43.754453682814706
+ 21
+50.81703712339226
+ 31
+0.0
+  0
+LINE
+  5
+22B
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.754453682814706
+ 20
+50.81703712339226
+ 30
+0.0
+ 11
+43.69582966213389
+ 21
+50.79158405120326
+ 31
+0.0
+  0
+LINE
+  5
+22C
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.69582966213389
+ 20
+50.79158405120326
+ 30
+0.0
+ 11
+43.63912399926772
+ 21
+50.76210355272353
+ 31
+0.0
+  0
+LINE
+  5
+22D
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.63912399926772
+ 20
+50.76210355272353
+ 30
+0.0
+ 11
+43.584612908410094
+ 21
+50.728739318668566
+ 31
+0.0
+  0
+LINE
+  5
+22E
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.584612908410094
+ 20
+50.728739318668566
+ 30
+0.0
+ 11
+43.53256194030276
+ 21
+50.69165384773221
+ 31
+0.0
+  0
+LINE
+  5
+22F
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.53256194030276
+ 20
+50.69165384773221
+ 30
+0.0
+ 11
+43.48322475076086
+ 21
+50.651027774873114
+ 31
+0.0
+  0
+LINE
+  5
+230
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.48322475076086
+ 20
+50.651027774873114
+ 30
+0.0
+ 11
+43.436841701269415
+ 21
+50.607059143625094
+ 31
+0.0
+  0
+LINE
+  5
+231
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.436841701269415
+ 20
+50.607059143625094
+ 30
+0.0
+ 11
+43.393638711473024
+ 21
+50.55996206267019
+ 31
+0.0
+  0
+LINE
+  5
+232
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.393638711473024
+ 20
+50.55996206267019
+ 30
+0.0
+ 11
+43.35382630758167
+ 21
+50.50996603412504
+ 31
+0.0
+  0
+LINE
+  5
+233
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.35382630758167
+ 20
+50.50996603412504
+ 30
+0.0
+ 11
+43.31759839089589
+ 21
+50.457314610113954
+ 31
+0.0
+  0
+LINE
+  5
+234
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.31759839089589
+ 20
+50.457314610113954
+ 30
+0.0
+ 11
+43.285131510117104
+ 21
+50.40226430123441
+ 31
+0.0
+  0
+LINE
+  5
+235
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.285131510117104
+ 20
+50.40226430123441
+ 30
+0.0
+ 11
+43.25658385377743
+ 21
+50.34508331709421
+ 31
+0.0
+  0
+LINE
+  5
+236
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.25658385377743
+ 20
+50.34508331709421
+ 30
+0.0
+ 11
+43.2320944665739
+ 21
+50.286050250872506
+ 31
+0.0
+  0
+LINE
+  5
+237
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.2320944665739
+ 20
+50.286050250872506
+ 30
+0.0
+ 11
+43.211782689607176
+ 21
+50.225452707904786
+ 31
+0.0
+  0
+LINE
+  5
+238
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.211782689607176
+ 20
+50.225452707904786
+ 30
+0.0
+ 11
+43.195747432691924
+ 21
+50.16358586429757
+ 31
+0.0
+  0
+LINE
+  5
+239
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.195747432691924
+ 20
+50.16358586429757
+ 30
+0.0
+ 11
+43.1840668944762
+ 21
+50.10075117947751
+ 31
+0.0
+  0
+LINE
+  5
+23A
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.1840668944762
+ 20
+50.10075117947751
+ 30
+0.0
+ 11
+43.176797890727904
+ 21
+50.037254772883756
+ 31
+0.0
+  0
+LINE
+  5
+23B
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.176797890727904
+ 20
+50.037254772883756
+ 30
+0.0
+ 11
+43.17397591031099
+ 21
+49.9734059694633
+ 31
+0.0
+  0
+LINE
+  5
+23C
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+43.17397591031099
+ 20
+49.9734059694633
+ 30
+0.0
+ 11
+43.17393661507054
+ 21
+49.96492470387328
+ 31
+0.0
+  0
+LINE
+  5
+23D
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+44.066104016620514
+ 20
+49.96492470387328
+ 30
+0.0
+ 11
+44.066104016620514
+ 21
+50.88057017195811
+ 31
+0.0
+  0
+LINE
+  5
+23E
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+44.11306019447106
+ 20
+49.96492470387328
+ 30
+0.0
+ 11
+44.11306019447106
+ 21
+50.88057017195811
+ 31
+0.0
+  0
+LINE
+  5
+23F
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+44.066104016620514
+ 20
+50.88057017195811
+ 30
+0.0
+ 11
+44.11306019447106
+ 21
+50.88057017195811
+ 31
+0.0
+  0
+LINE
+  5
+240
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+44.11306019447106
+ 20
+49.96492470387328
+ 30
+0.0
+ 11
+44.066104016620514
+ 21
+49.96492470387328
+ 31
+0.0
+  0
+LINE
+  5
+241
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.10508155151949
+ 20
+49.96492470387328
+ 30
+0.0
+ 11
+39.10508155151949
+ 21
+50.88057017195811
+ 31
+0.0
+  0
+LINE
+  5
+242
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.15203772936997
+ 20
+49.96492470387328
+ 30
+0.0
+ 11
+39.15203772936997
+ 21
+50.88057017195811
+ 31
+0.0
+  0
+LINE
+  5
+243
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.10508155151949
+ 20
+49.96492470387328
+ 30
+0.0
+ 11
+39.15203772936997
+ 21
+49.96492470387328
+ 31
+0.0
+  0
+LINE
+  5
+244
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.15203772936997
+ 20
+50.88057017195811
+ 30
+0.0
+ 11
+39.10508155151949
+ 21
+50.88057017195811
+ 31
+0.0
+  0
+LINE
+  5
+245
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.04420513092001
+ 20
+49.96492470387328
+ 30
+0.0
+ 11
+40.041974650226635
+ 21
+50.028796906189044
+ 31
+0.0
+  0
+LINE
+  5
+246
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.041974650226635
+ 20
+50.028796906189044
+ 30
+0.0
+ 11
+40.035294123491155
+ 21
+50.09235792322626
+ 31
+0.0
+  0
+LINE
+  5
+247
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.035294123491155
+ 20
+50.09235792322626
+ 30
+0.0
+ 11
+40.02419607284277
+ 21
+50.15529810904984
+ 31
+0.0
+  0
+LINE
+  5
+248
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.02419607284277
+ 20
+50.15529810904984
+ 30
+0.0
+ 11
+40.00873457121921
+ 21
+50.21731081244741
+ 31
+0.0
+  0
+LINE
+  5
+249
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.00873457121921
+ 20
+50.21731081244741
+ 30
+0.0
+ 11
+39.98898496248606
+ 21
+50.27809391627287
+ 31
+0.0
+  0
+LINE
+  5
+24A
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.98898496248606
+ 20
+50.27809391627287
+ 30
+0.0
+ 11
+39.965043413627825
+ 21
+50.33735127883151
+ 31
+0.0
+  0
+LINE
+  5
+24B
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.965043413627825
+ 20
+50.33735127883151
+ 30
+0.0
+ 11
+39.937026634867294
+ 21
+50.39479423124148
+ 31
+0.0
+  0
+LINE
+  5
+24C
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.937026634867294
+ 20
+50.39479423124148
+ 30
+0.0
+ 11
+39.905071040023515
+ 21
+50.4501428928727
+ 31
+0.0
+  0
+LINE
+  5
+24D
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.905071040023515
+ 20
+50.4501428928727
+ 30
+0.0
+ 11
+39.86933241065527
+ 21
+50.50312759873807
+ 31
+0.0
+  0
+LINE
+  5
+24E
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.86933241065527
+ 20
+50.50312759873807
+ 30
+0.0
+ 11
+39.82998477653821
+ 21
+50.553490270908625
+ 31
+0.0
+  0
+LINE
+  5
+24F
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.82998477653821
+ 20
+50.553490270908625
+ 30
+0.0
+ 11
+39.78721991188017
+ 21
+50.60098551004788
+ 31
+0.0
+  0
+LINE
+  5
+250
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.78721991188017
+ 20
+50.60098551004788
+ 30
+0.0
+ 11
+39.7412460478699
+ 21
+50.6453819108509
+ 31
+0.0
+  0
+LINE
+  5
+251
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.7412460478699
+ 20
+50.6453819108509
+ 30
+0.0
+ 11
+39.692287312915916
+ 21
+50.686463181566765
+ 31
+0.0
+  0
+LINE
+  5
+252
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.692287312915916
+ 20
+50.686463181566765
+ 30
+0.0
+ 11
+39.64058210933906
+ 21
+50.72402920754499
+ 31
+0.0
+  0
+LINE
+  5
+253
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.64058210933906
+ 20
+50.72402920754499
+ 30
+0.0
+ 11
+39.58638238568234
+ 21
+50.75789694685345
+ 31
+0.0
+  0
+LINE
+  5
+254
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.58638238568234
+ 20
+50.75789694685345
+ 30
+0.0
+ 11
+39.529952209320385
+ 21
+50.7879014378488
+ 31
+0.0
+  0
+LINE
+  5
+255
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.529952209320385
+ 20
+50.7879014378488
+ 30
+0.0
+ 11
+39.47156647900798
+ 21
+50.813896414913785
+ 31
+0.0
+  0
+LINE
+  5
+256
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.47156647900798
+ 20
+50.813896414913785
+ 30
+0.0
+ 11
+39.4115096654176
+ 21
+50.835755316027445
+ 31
+0.0
+  0
+LINE
+  5
+257
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.4115096654176
+ 20
+50.835755316027445
+ 30
+0.0
+ 11
+39.35007432777184
+ 21
+50.85337161862199
+ 31
+0.0
+  0
+LINE
+  5
+258
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.35007432777184
+ 20
+50.85337161862199
+ 30
+0.0
+ 11
+39.287559812398534
+ 21
+50.86665945532013
+ 31
+0.0
+  0
+LINE
+  5
+259
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.287559812398534
+ 20
+50.86665945532013
+ 30
+0.0
+ 11
+39.22427065741138
+ 21
+50.8755541736963
+ 31
+0.0
+  0
+LINE
+  5
+25A
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.22427065741138
+ 20
+50.8755541736963
+ 30
+0.0
+ 11
+39.160515207300435
+ 21
+50.880012392252816
+ 31
+0.0
+  0
+LINE
+  5
+25B
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.160515207300435
+ 20
+50.880012392252816
+ 30
+0.0
+ 11
+39.15203773671684
+ 21
+50.880269154742855
+ 31
+0.0
+  0
+LINE
+  5
+25C
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.93637248034222
+ 20
+50.880269154742855
+ 30
+0.0
+ 11
+40.87257847142676
+ 21
+50.87640165224417
+ 31
+0.0
+  0
+LINE
+  5
+25D
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.87257847142676
+ 20
+50.87640165224417
+ 30
+0.0
+ 11
+40.8092096414212
+ 21
+50.86809356366865
+ 31
+0.0
+  0
+LINE
+  5
+25E
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.8092096414212
+ 20
+50.86809356366865
+ 30
+0.0
+ 11
+40.7465747214009
+ 21
+50.855385303779286
+ 31
+0.0
+  0
+LINE
+  5
+25F
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.7465747214009
+ 20
+50.855385303779286
+ 30
+0.0
+ 11
+40.684978858219694
+ 21
+50.838338838147585
+ 31
+0.0
+  0
+LINE
+  5
+260
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.684978858219694
+ 20
+50.838338838147585
+ 30
+0.0
+ 11
+40.62472215388328
+ 21
+50.81703712339226
+ 31
+0.0
+  0
+LINE
+  5
+261
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.62472215388328
+ 20
+50.81703712339226
+ 30
+0.0
+ 11
+40.566098133202466
+ 21
+50.79158405120326
+ 31
+0.0
+  0
+LINE
+  5
+262
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.566098133202466
+ 20
+50.79158405120326
+ 30
+0.0
+ 11
+40.5093924703363
+ 21
+50.76210355272353
+ 31
+0.0
+  0
+LINE
+  5
+263
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.5093924703363
+ 20
+50.76210355272353
+ 30
+0.0
+ 11
+40.45488137947867
+ 21
+50.728739318668566
+ 31
+0.0
+  0
+LINE
+  5
+264
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.45488137947867
+ 20
+50.728739318668566
+ 30
+0.0
+ 11
+40.40283041137135
+ 21
+50.69165384773221
+ 31
+0.0
+  0
+LINE
+  5
+265
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.40283041137135
+ 20
+50.69165384773221
+ 30
+0.0
+ 11
+40.35349322182944
+ 21
+50.651027774873114
+ 31
+0.0
+  0
+LINE
+  5
+266
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.35349322182944
+ 20
+50.651027774873114
+ 30
+0.0
+ 11
+40.30711017233799
+ 21
+50.607059143625094
+ 31
+0.0
+  0
+LINE
+  5
+267
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.30711017233799
+ 20
+50.607059143625094
+ 30
+0.0
+ 11
+40.2639071825416
+ 21
+50.55996206267019
+ 31
+0.0
+  0
+LINE
+  5
+268
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.2639071825416
+ 20
+50.55996206267019
+ 30
+0.0
+ 11
+40.22409477865025
+ 21
+50.50996603412504
+ 31
+0.0
+  0
+LINE
+  5
+269
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.22409477865025
+ 20
+50.50996603412504
+ 30
+0.0
+ 11
+40.187866861964466
+ 21
+50.457314610113954
+ 31
+0.0
+  0
+LINE
+  5
+26A
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.187866861964466
+ 20
+50.457314610113954
+ 30
+0.0
+ 11
+40.15539998118568
+ 21
+50.40226430123441
+ 31
+0.0
+  0
+LINE
+  5
+26B
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.15539998118568
+ 20
+50.40226430123441
+ 30
+0.0
+ 11
+40.126852324846006
+ 21
+50.34508331709421
+ 31
+0.0
+  0
+LINE
+  5
+26C
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.126852324846006
+ 20
+50.34508331709421
+ 30
+0.0
+ 11
+40.102362937642475
+ 21
+50.286050250872506
+ 31
+0.0
+  0
+LINE
+  5
+26D
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.102362937642475
+ 20
+50.286050250872506
+ 30
+0.0
+ 11
+40.08205116067575
+ 21
+50.225452707904786
+ 31
+0.0
+  0
+LINE
+  5
+26E
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.08205116067575
+ 20
+50.225452707904786
+ 30
+0.0
+ 11
+40.0660159037605
+ 21
+50.16358586429757
+ 31
+0.0
+  0
+LINE
+  5
+26F
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.0660159037605
+ 20
+50.16358586429757
+ 30
+0.0
+ 11
+40.05433536554478
+ 21
+50.10075117947751
+ 31
+0.0
+  0
+LINE
+  5
+270
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.05433536554478
+ 20
+50.10075117947751
+ 30
+0.0
+ 11
+40.047066361796546
+ 21
+50.037254772883756
+ 31
+0.0
+  0
+LINE
+  5
+271
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.047066361796546
+ 20
+50.037254772883756
+ 30
+0.0
+ 11
+40.04424438137957
+ 21
+49.9734059694633
+ 31
+0.0
+  0
+LINE
+  5
+272
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.04424438137957
+ 20
+49.9734059694633
+ 30
+0.0
+ 11
+40.044205086139115
+ 21
+49.96492470387328
+ 31
+0.0
+  0
+LINE
+  5
+273
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.93637248768909
+ 20
+49.96492470387328
+ 30
+0.0
+ 11
+40.93637248768909
+ 21
+50.88057017195811
+ 31
+0.0
+  0
+LINE
+  5
+274
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.98332866553964
+ 20
+49.96492470387328
+ 30
+0.0
+ 11
+40.98332866553964
+ 21
+50.88057017195811
+ 31
+0.0
+  0
+LINE
+  5
+275
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.93637248768909
+ 20
+50.88057017195811
+ 30
+0.0
+ 11
+40.98332866553964
+ 21
+50.88057017195811
+ 31
+0.0
+  0
+LINE
+  5
+276
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.98332866553964
+ 20
+49.96492470387328
+ 30
+0.0
+ 11
+40.93637248768909
+ 21
+49.96492470387328
+ 31
+0.0
+  0
+LINE
+  5
+277
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.98333266674389
+ 20
+29.511950576311538
+ 30
+0.0
+ 11
+16.06768719865912
+ 21
+29.511950576311538
+ 31
+0.0
+  0
+LINE
+  5
+278
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.98333266674389
+ 20
+29.464994398461034
+ 30
+0.0
+ 11
+16.06768719865912
+ 21
+29.464994398461034
+ 31
+0.0
+  0
+LINE
+  5
+279
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.98333266674389
+ 20
+29.511950576311538
+ 30
+0.0
+ 11
+16.98333266674389
+ 21
+29.464994398461034
+ 31
+0.0
+  0
+LINE
+  5
+27A
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.06768719865912
+ 20
+29.464994398461034
+ 30
+0.0
+ 11
+16.06768719865912
+ 21
+29.511950576311538
+ 31
+0.0
+  0
+LINE
+  5
+27B
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.98333266674389
+ 20
+28.572826996911015
+ 30
+0.0
+ 11
+16.91946046442816
+ 21
+28.575057477604357
+ 31
+0.0
+  0
+LINE
+  5
+27C
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.91946046442816
+ 20
+28.575057477604357
+ 30
+0.0
+ 11
+16.855899447390918
+ 21
+28.581738004339837
+ 31
+0.0
+  0
+LINE
+  5
+27D
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.855899447390918
+ 20
+28.581738004339837
+ 30
+0.0
+ 11
+16.79295926156737
+ 21
+28.59283605498824
+ 31
+0.0
+  0
+LINE
+  5
+27E
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.79295926156737
+ 20
+28.59283605498824
+ 30
+0.0
+ 11
+16.73094655816977
+ 21
+28.608297556611817
+ 31
+0.0
+  0
+LINE
+  5
+27F
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.73094655816977
+ 20
+28.608297556611817
+ 30
+0.0
+ 11
+16.670163454344365
+ 21
+28.628047165344952
+ 31
+0.0
+  0
+LINE
+  5
+280
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.670163454344365
+ 20
+28.628047165344952
+ 30
+0.0
+ 11
+16.610906091785722
+ 21
+28.651988714203174
+ 31
+0.0
+  0
+LINE
+  5
+281
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.610906091785722
+ 20
+28.651988714203174
+ 30
+0.0
+ 11
+16.55346313937573
+ 21
+28.6800054929637
+ 31
+0.0
+  0
+LINE
+  5
+282
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.55346313937573
+ 20
+28.6800054929637
+ 30
+0.0
+ 11
+16.498114477744537
+ 21
+28.711961087807477
+ 31
+0.0
+  0
+LINE
+  5
+283
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.498114477744537
+ 20
+28.711961087807477
+ 30
+0.0
+ 11
+16.445129771879138
+ 21
+28.74769971717577
+ 31
+0.0
+  0
+LINE
+  5
+284
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.445129771879138
+ 20
+28.74769971717577
+ 30
+0.0
+ 11
+16.394767099708602
+ 21
+28.787047351292795
+ 31
+0.0
+  0
+LINE
+  5
+285
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.394767099708602
+ 20
+28.787047351292795
+ 30
+0.0
+ 11
+16.347271860569297
+ 21
+28.829812215950838
+ 31
+0.0
+  0
+LINE
+  5
+286
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.347271860569297
+ 20
+28.829812215950838
+ 30
+0.0
+ 11
+16.302875459766277
+ 21
+28.875786079961124
+ 31
+0.0
+  0
+LINE
+  5
+287
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.302875459766277
+ 20
+28.875786079961124
+ 30
+0.0
+ 11
+16.261794189050402
+ 21
+28.924744814915062
+ 31
+0.0
+  0
+LINE
+  5
+288
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.261794189050402
+ 20
+28.924744814915062
+ 30
+0.0
+ 11
+16.22422816307224
+ 21
+28.97645001849197
+ 31
+0.0
+  0
+LINE
+  5
+289
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.22422816307224
+ 20
+28.97645001849197
+ 30
+0.0
+ 11
+16.190360423763774
+ 21
+29.030649742148654
+ 31
+0.0
+  0
+LINE
+  5
+28A
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.190360423763774
+ 20
+29.030649742148654
+ 30
+0.0
+ 11
+16.160355932768436
+ 21
+29.087079918510607
+ 31
+0.0
+  0
+LINE
+  5
+28B
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.160355932768436
+ 20
+29.087079918510607
+ 30
+0.0
+ 11
+16.134360955703457
+ 21
+29.145465648822995
+ 31
+0.0
+  0
+LINE
+  5
+28C
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.134360955703457
+ 20
+29.145465648822995
+ 30
+0.0
+ 11
+16.112502054589758
+ 21
+29.205522462413395
+ 31
+0.0
+  0
+LINE
+  5
+28D
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.112502054589758
+ 20
+29.205522462413395
+ 30
+0.0
+ 11
+16.094885751995175
+ 21
+29.2669578000592
+ 31
+0.0
+  0
+LINE
+  5
+28E
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.094885751995175
+ 20
+29.2669578000592
+ 30
+0.0
+ 11
+16.08159791529709
+ 21
+29.329472315432472
+ 31
+0.0
+  0
+LINE
+  5
+28F
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.08159791529709
+ 20
+29.329472315432472
+ 30
+0.0
+ 11
+16.07270319692091
+ 21
+29.39276147041966
+ 31
+0.0
+  0
+LINE
+  5
+290
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.07270319692091
+ 20
+29.39276147041966
+ 30
+0.0
+ 11
+16.06824497836439
+ 21
+29.45651692053058
+ 31
+0.0
+  0
+LINE
+  5
+291
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.06824497836439
+ 20
+29.45651692053058
+ 30
+0.0
+ 11
+16.067988215874376
+ 21
+29.464994391114168
+ 31
+0.0
+  0
+LINE
+  5
+292
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.067988215874376
+ 20
+27.680659647488756
+ 30
+0.0
+ 11
+16.071855718373065
+ 21
+27.74445365640423
+ 31
+0.0
+  0
+LINE
+  5
+293
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.071855718373065
+ 20
+27.74445365640423
+ 30
+0.0
+ 11
+16.080163806948523
+ 21
+27.807822486409783
+ 31
+0.0
+  0
+LINE
+  5
+294
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.080163806948523
+ 20
+27.807822486409783
+ 30
+0.0
+ 11
+16.09287206683789
+ 21
+27.870457406430123
+ 31
+0.0
+  0
+LINE
+  5
+295
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.09287206683789
+ 20
+27.870457406430123
+ 30
+0.0
+ 11
+16.109918532469635
+ 21
+27.932053269611302
+ 31
+0.0
+  0
+LINE
+  5
+296
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.109918532469635
+ 20
+27.932053269611302
+ 30
+0.0
+ 11
+16.13122024722494
+ 21
+27.99230997394771
+ 31
+0.0
+  0
+LINE
+  5
+297
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.13122024722494
+ 20
+27.99230997394771
+ 30
+0.0
+ 11
+16.15667331941396
+ 21
+28.05093399462854
+ 31
+0.0
+  0
+LINE
+  5
+298
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.15667331941396
+ 20
+28.05093399462854
+ 30
+0.0
+ 11
+16.186153817893704
+ 21
+28.107639657494698
+ 31
+0.0
+  0
+LINE
+  5
+299
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.186153817893704
+ 20
+28.107639657494698
+ 30
+0.0
+ 11
+16.219518051948654
+ 21
+28.162150748352335
+ 31
+0.0
+  0
+LINE
+  5
+29A
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.219518051948654
+ 20
+28.162150748352335
+ 30
+0.0
+ 11
+16.256603522884998
+ 21
+28.214201716459634
+ 31
+0.0
+  0
+LINE
+  5
+29B
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.256603522884998
+ 20
+28.214201716459634
+ 30
+0.0
+ 11
+16.297229595744078
+ 21
+28.26353890600157
+ 31
+0.0
+  0
+LINE
+  5
+29C
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.297229595744078
+ 20
+28.26353890600157
+ 30
+0.0
+ 11
+16.34119822699209
+ 21
+28.30992195549303
+ 31
+0.0
+  0
+LINE
+  5
+29D
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.34119822699209
+ 20
+28.30992195549303
+ 30
+0.0
+ 11
+16.388295307947033
+ 21
+28.35312494528939
+ 31
+0.0
+  0
+LINE
+  5
+29E
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.388295307947033
+ 20
+28.35312494528939
+ 30
+0.0
+ 11
+16.438291336492163
+ 21
+28.392937349180748
+ 31
+0.0
+  0
+LINE
+  5
+29F
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.438291336492163
+ 20
+28.392937349180748
+ 30
+0.0
+ 11
+16.490942760503216
+ 21
+28.429165265866544
+ 31
+0.0
+  0
+LINE
+  5
+2A0
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.490942760503216
+ 20
+28.429165265866544
+ 30
+0.0
+ 11
+16.545993069382785
+ 21
+28.46163214664533
+ 31
+0.0
+  0
+LINE
+  5
+2A1
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.545993069382785
+ 20
+28.46163214664533
+ 30
+0.0
+ 11
+16.603174053522988
+ 21
+28.490179802985004
+ 31
+0.0
+  0
+LINE
+  5
+2A2
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.603174053522988
+ 20
+28.490179802985004
+ 30
+0.0
+ 11
+16.66220711974473
+ 21
+28.514669190188535
+ 31
+0.0
+  0
+LINE
+  5
+2A3
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.66220711974473
+ 20
+28.514669190188535
+ 30
+0.0
+ 11
+16.72280466271245
+ 21
+28.534980967155256
+ 31
+0.0
+  0
+LINE
+  5
+2A4
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.72280466271245
+ 20
+28.534980967155256
+ 30
+0.0
+ 11
+16.784671506319647
+ 21
+28.55101622407049
+ 31
+0.0
+  0
+LINE
+  5
+2A5
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.784671506319647
+ 20
+28.55101622407049
+ 30
+0.0
+ 11
+16.847506191139697
+ 21
+28.562696762286198
+ 31
+0.0
+  0
+LINE
+  5
+2A6
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.847506191139697
+ 20
+28.562696762286198
+ 30
+0.0
+ 11
+16.911002597733443
+ 21
+28.569965766034496
+ 31
+0.0
+  0
+LINE
+  5
+2A7
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.911002597733443
+ 20
+28.569965766034496
+ 30
+0.0
+ 11
+16.974851401153924
+ 21
+28.57278774645144
+ 31
+0.0
+  0
+LINE
+  5
+2A8
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.974851401153924
+ 20
+28.57278774645144
+ 30
+0.0
+ 11
+16.98333266674389
+ 21
+28.57282704169191
+ 31
+0.0
+  0
+LINE
+  5
+2A9
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.98333266674389
+ 20
+27.68065964014189
+ 30
+0.0
+ 11
+16.06768719865912
+ 21
+27.68065964014189
+ 31
+0.0
+  0
+LINE
+  5
+2AA
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.98333266674389
+ 20
+27.633703462291386
+ 30
+0.0
+ 11
+16.06768719865912
+ 21
+27.633703462291386
+ 31
+0.0
+  0
+LINE
+  5
+2AB
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.06768719865912
+ 20
+27.68065964014189
+ 30
+0.0
+ 11
+16.06768719865912
+ 21
+27.633703462291386
+ 31
+0.0
+  0
+LINE
+  5
+2AC
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.98333266674389
+ 20
+27.633703462291386
+ 30
+0.0
+ 11
+16.98333266674389
+ 21
+27.68065964014189
+ 31
+0.0
+  0
+LINE
+  5
+2AD
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.768387342093956
+ 20
+41.617156400962116
+ 30
+0.0
+ 11
+19.768387342093956
+ 21
+40.7015109328773
+ 31
+0.0
+  0
+LINE
+  5
+2AE
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.721431164243405
+ 20
+41.617156400962116
+ 30
+0.0
+ 11
+19.721431164243405
+ 21
+40.7015109328773
+ 31
+0.0
+  0
+LINE
+  5
+2AF
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.768387342093956
+ 20
+41.617156400962116
+ 30
+0.0
+ 11
+19.721431164243405
+ 21
+41.617156400962116
+ 31
+0.0
+  0
+LINE
+  5
+2B0
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.721431164243405
+ 20
+40.7015109328773
+ 30
+0.0
+ 11
+19.768387342093956
+ 21
+40.7015109328773
+ 31
+0.0
+  0
+LINE
+  5
+2B1
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.82926376269343
+ 20
+41.617156400962116
+ 30
+0.0
+ 11
+18.83149424338674
+ 21
+41.55328419864635
+ 31
+0.0
+  0
+LINE
+  5
+2B2
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.83149424338674
+ 20
+41.55328419864635
+ 30
+0.0
+ 11
+18.83817477012222
+ 21
+41.48972318160914
+ 31
+0.0
+  0
+LINE
+  5
+2B3
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.83817477012222
+ 20
+41.48972318160914
+ 30
+0.0
+ 11
+18.84927282077061
+ 21
+41.42678299578558
+ 31
+0.0
+  0
+LINE
+  5
+2B4
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.84927282077061
+ 20
+41.42678299578558
+ 30
+0.0
+ 11
+18.864734322394234
+ 21
+41.364770292387995
+ 31
+0.0
+  0
+LINE
+  5
+2B5
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.864734322394234
+ 20
+41.364770292387995
+ 30
+0.0
+ 11
+18.884483931127384
+ 21
+41.303987188562544
+ 31
+0.0
+  0
+LINE
+  5
+2B6
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.884483931127384
+ 20
+41.303987188562544
+ 30
+0.0
+ 11
+18.90842547998556
+ 21
+41.244729826003905
+ 31
+0.0
+  0
+LINE
+  5
+2B7
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.90842547998556
+ 20
+41.244729826003905
+ 30
+0.0
+ 11
+18.936442258746084
+ 21
+41.187286873593926
+ 31
+0.0
+  0
+LINE
+  5
+2B8
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.936442258746084
+ 20
+41.187286873593926
+ 30
+0.0
+ 11
+18.96839785358986
+ 21
+41.13193821196271
+ 31
+0.0
+  0
+LINE
+  5
+2B9
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.96839785358986
+ 20
+41.13193821196271
+ 30
+0.0
+ 11
+19.00413648295817
+ 21
+41.07895350609733
+ 31
+0.0
+  0
+LINE
+  5
+2BA
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.00413648295817
+ 20
+41.07895350609733
+ 30
+0.0
+ 11
+19.043484117075224
+ 21
+41.0285908339268
+ 31
+0.0
+  0
+LINE
+  5
+2BB
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.043484117075224
+ 20
+41.0285908339268
+ 30
+0.0
+ 11
+19.08624898173327
+ 21
+40.981095594787526
+ 31
+0.0
+  0
+LINE
+  5
+2BC
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.08624898173327
+ 20
+40.981095594787526
+ 30
+0.0
+ 11
+19.132222845743538
+ 21
+40.9366991939845
+ 31
+0.0
+  0
+LINE
+  5
+2BD
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.132222845743538
+ 20
+40.9366991939845
+ 30
+0.0
+ 11
+19.18118158069746
+ 21
+40.895617923268645
+ 31
+0.0
+  0
+LINE
+  5
+2BE
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.18118158069746
+ 20
+40.895617923268645
+ 30
+0.0
+ 11
+19.232886784274385
+ 21
+40.85805189729044
+ 31
+0.0
+  0
+LINE
+  5
+2BF
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.232886784274385
+ 20
+40.85805189729044
+ 30
+0.0
+ 11
+19.28708650793104
+ 21
+40.82418415798197
+ 31
+0.0
+  0
+LINE
+  5
+2C0
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.28708650793104
+ 20
+40.82418415798197
+ 30
+0.0
+ 11
+19.343516684292993
+ 21
+40.794179666986615
+ 31
+0.0
+  0
+LINE
+  5
+2C1
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.343516684292993
+ 20
+40.794179666986615
+ 30
+0.0
+ 11
+19.401902414605395
+ 21
+40.76818468992163
+ 31
+0.0
+  0
+LINE
+  5
+2C2
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.401902414605395
+ 20
+40.76818468992163
+ 30
+0.0
+ 11
+19.461959228195777
+ 21
+40.746325788807965
+ 31
+0.0
+  0
+LINE
+  5
+2C3
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.461959228195777
+ 20
+40.746325788807965
+ 30
+0.0
+ 11
+19.5233945658416
+ 21
+40.72870948621342
+ 31
+0.0
+  0
+LINE
+  5
+2C4
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.5233945658416
+ 20
+40.72870948621342
+ 30
+0.0
+ 11
+19.5859090812149
+ 21
+40.71542164951528
+ 31
+0.0
+  0
+LINE
+  5
+2C5
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.5859090812149
+ 20
+40.71542164951528
+ 30
+0.0
+ 11
+19.64919823620206
+ 21
+40.706526931139116
+ 31
+0.0
+  0
+LINE
+  5
+2C6
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.64919823620206
+ 20
+40.706526931139116
+ 30
+0.0
+ 11
+19.712953686313007
+ 21
+40.70206871258259
+ 31
+0.0
+  0
+LINE
+  5
+2C7
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.712953686313007
+ 20
+40.70206871258259
+ 30
+0.0
+ 11
+19.72143115689654
+ 21
+40.701811950092555
+ 31
+0.0
+  0
+LINE
+  5
+2C8
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.937096413271156
+ 20
+40.701811950092555
+ 30
+0.0
+ 11
+18.000890422186615
+ 21
+40.70567945259124
+ 31
+0.0
+  0
+LINE
+  5
+2C9
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.000890422186615
+ 20
+40.70567945259124
+ 30
+0.0
+ 11
+18.064259252192183
+ 21
+40.713987541166745
+ 31
+0.0
+  0
+LINE
+  5
+2CA
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.064259252192183
+ 20
+40.713987541166745
+ 30
+0.0
+ 11
+18.12689417221254
+ 21
+40.72669580105611
+ 31
+0.0
+  0
+LINE
+  5
+2CB
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.12689417221254
+ 20
+40.72669580105611
+ 30
+0.0
+ 11
+18.188490035393688
+ 21
+40.74374226668783
+ 31
+0.0
+  0
+LINE
+  5
+2CC
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.188490035393688
+ 20
+40.74374226668783
+ 30
+0.0
+ 11
+18.248746739730095
+ 21
+40.765043981443135
+ 31
+0.0
+  0
+LINE
+  5
+2CD
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.248746739730095
+ 20
+40.765043981443135
+ 30
+0.0
+ 11
+18.307370760410908
+ 21
+40.79049705363215
+ 31
+0.0
+  0
+LINE
+  5
+2CE
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.307370760410908
+ 20
+40.79049705363215
+ 30
+0.0
+ 11
+18.36407642327708
+ 21
+40.81997755211188
+ 31
+0.0
+  0
+LINE
+  5
+2CF
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.36407642327708
+ 20
+40.81997755211188
+ 30
+0.0
+ 11
+18.418587514134703
+ 21
+40.85334178616684
+ 31
+0.0
+  0
+LINE
+  5
+2D0
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.418587514134703
+ 20
+40.85334178616684
+ 30
+0.0
+ 11
+18.470638482242034
+ 21
+40.89042725710319
+ 31
+0.0
+  0
+LINE
+  5
+2D1
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.470638482242034
+ 20
+40.89042725710319
+ 30
+0.0
+ 11
+18.519975671784
+ 21
+40.9310533299623
+ 31
+0.0
+  0
+LINE
+  5
+2D2
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.519975671784
+ 20
+40.9310533299623
+ 30
+0.0
+ 11
+18.566358721275446
+ 21
+40.97502196121032
+ 31
+0.0
+  0
+LINE
+  5
+2D3
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.566358721275446
+ 20
+40.97502196121032
+ 30
+0.0
+ 11
+18.609561711071777
+ 21
+41.02211904216523
+ 31
+0.0
+  0
+LINE
+  5
+2D4
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.609561711071777
+ 20
+41.02211904216523
+ 30
+0.0
+ 11
+18.649374114963134
+ 21
+41.072115070710375
+ 31
+0.0
+  0
+LINE
+  5
+2D5
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.649374114963134
+ 20
+41.072115070710375
+ 30
+0.0
+ 11
+18.685602031648912
+ 21
+41.12476649472144
+ 31
+0.0
+  0
+LINE
+  5
+2D6
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.685602031648912
+ 20
+41.12476649472144
+ 30
+0.0
+ 11
+18.718068912427757
+ 21
+41.17981680360099
+ 31
+0.0
+  0
+LINE
+  5
+2D7
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.718068912427757
+ 20
+41.17981680360099
+ 30
+0.0
+ 11
+18.746616568767433
+ 21
+41.23699778774122
+ 31
+0.0
+  0
+LINE
+  5
+2D8
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.746616568767433
+ 20
+41.23699778774122
+ 30
+0.0
+ 11
+18.771105955970903
+ 21
+41.296030853962904
+ 31
+0.0
+  0
+LINE
+  5
+2D9
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.771105955970903
+ 20
+41.296030853962904
+ 30
+0.0
+ 11
+18.791417732937624
+ 21
+41.356628396930624
+ 31
+0.0
+  0
+LINE
+  5
+2DA
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.791417732937624
+ 20
+41.356628396930624
+ 30
+0.0
+ 11
+18.807452989852877
+ 21
+41.418495240537844
+ 31
+0.0
+  0
+LINE
+  5
+2DB
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.807452989852877
+ 20
+41.418495240537844
+ 30
+0.0
+ 11
+18.819133528068598
+ 21
+41.48132992535789
+ 31
+0.0
+  0
+LINE
+  5
+2DC
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.819133528068598
+ 20
+41.48132992535789
+ 30
+0.0
+ 11
+18.826402531816896
+ 21
+41.544826331951654
+ 31
+0.0
+  0
+LINE
+  5
+2DD
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.826402531816896
+ 20
+41.544826331951654
+ 30
+0.0
+ 11
+18.82922451223387
+ 21
+41.60867513537212
+ 31
+0.0
+  0
+LINE
+  5
+2DE
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+18.82922451223387
+ 20
+41.60867513537212
+ 30
+0.0
+ 11
+18.829263807474327
+ 21
+41.617156400962116
+ 31
+0.0
+  0
+LINE
+  5
+2DF
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.93709640592429
+ 20
+41.617156400962116
+ 30
+0.0
+ 11
+17.93709640592429
+ 21
+40.7015109328773
+ 31
+0.0
+  0
+LINE
+  5
+2E0
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.8901402280738
+ 20
+41.617156400962116
+ 30
+0.0
+ 11
+17.8901402280738
+ 21
+40.7015109328773
+ 31
+0.0
+  0
+LINE
+  5
+2E1
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.93709640592429
+ 20
+40.7015109328773
+ 30
+0.0
+ 11
+17.8901402280738
+ 21
+40.7015109328773
+ 31
+0.0
+  0
+LINE
+  5
+2E2
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.8901402280738
+ 20
+41.617156400962116
+ 30
+0.0
+ 11
+17.93709640592429
+ 21
+41.617156400962116
+ 31
+0.0
+  0
+LINE
+  5
+2E3
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+28.088457831509814
+ 20
+10.417388247564894
+ 30
+0.0
+ 11
+26.523251903175925
+ 21
+10.417388247565874
+ 31
+0.0
+  0
+LINE
+  5
+2E4
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+26.523251903175925
+ 20
+10.417388247565874
+ 30
+0.0
+ 11
+26.523251903175925
+ 21
+10.20869412378488
+ 31
+0.0
+  0
+LINE
+  5
+2E5
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+26.523251903175925
+ 20
+10.20869412378488
+ 30
+0.0
+ 11
+28.088457831509814
+ 21
+10.20869412378196
+ 31
+0.0
+  0
+LINE
+  5
+2E6
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+28.088457831509814
+ 20
+10.20869412378196
+ 30
+0.0
+ 11
+28.088457831509814
+ 21
+10.417388247564894
+ 31
+0.0
+  0
+LINE
+  5
+2E7
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.227091208011608
+ 20
+21.895300836100635
+ 30
+0.0
+ 11
+17.348844093991453
+ 21
+21.895300836095764
+ 31
+0.0
+  0
+LINE
+  5
+2E8
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.348844093991453
+ 20
+21.895300836095764
+ 30
+0.0
+ 11
+17.348844093991453
+ 21
+21.686606712312834
+ 31
+0.0
+  0
+LINE
+  5
+2E9
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.348844093991453
+ 20
+21.686606712312834
+ 30
+0.0
+ 11
+19.227091208011608
+ 21
+21.686606712317705
+ 31
+0.0
+  0
+LINE
+  5
+2EA
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.227091208011608
+ 20
+21.686606712317705
+ 30
+0.0
+ 11
+19.227091208011608
+ 21
+21.895300836100635
+ 31
+0.0
+  0
+LINE
+  5
+2EB
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.768387342093956
+ 20
+41.72150346286185
+ 30
+0.0
+ 11
+17.8901402280738
+ 21
+41.72150346285504
+ 31
+0.0
+  0
+LINE
+  5
+2EC
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.8901402280738
+ 20
+41.72150346285504
+ 30
+0.0
+ 11
+17.8901402280738
+ 21
+41.512809339072106
+ 31
+0.0
+  0
+LINE
+  5
+2ED
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.8901402280738
+ 20
+41.512809339072106
+ 30
+0.0
+ 11
+19.768387342093956
+ 21
+41.51280933907891
+ 31
+0.0
+  0
+LINE
+  5
+2EE
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+19.768387342093956
+ 20
+41.51280933907891
+ 30
+0.0
+ 11
+19.768387342093956
+ 21
+41.72150346286185
+ 31
+0.0
+  0
+LINE
+  5
+2EF
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.878985604851014
+ 20
+32.64367012301048
+ 30
+0.0
+ 11
+16.878985604856325
+ 21
+30.76542300899033
+ 31
+0.0
+  0
+LINE
+  5
+2F0
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.878985604856325
+ 20
+30.76542300899033
+ 30
+0.0
+ 11
+17.087679728639273
+ 21
+30.76542300899033
+ 31
+0.0
+  0
+LINE
+  5
+2F1
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.087679728639273
+ 20
+30.76542300899033
+ 30
+0.0
+ 11
+17.087679728633898
+ 21
+32.64367012301048
+ 31
+0.0
+  0
+LINE
+  5
+2F2
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.087679728633898
+ 20
+32.64367012301048
+ 30
+0.0
+ 11
+16.878985604851014
+ 21
+32.64367012301048
+ 31
+0.0
+  0
+LINE
+  5
+2F3
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.878985604851014
+ 20
+29.511950576314455
+ 30
+0.0
+ 11
+16.878985604856325
+ 21
+27.6337034622943
+ 31
+0.0
+  0
+LINE
+  5
+2F4
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+16.878985604856325
+ 20
+27.6337034622943
+ 30
+0.0
+ 11
+17.087679728639273
+ 21
+27.6337034622943
+ 31
+0.0
+  0
+LINE
+  5
+2F5
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.087679728639273
+ 20
+27.6337034622943
+ 30
+0.0
+ 11
+17.087679728633898
+ 21
+29.511950576314455
+ 31
+0.0
+  0
+LINE
+  5
+2F6
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+17.087679728633898
+ 20
+29.511950576314455
+ 30
+0.0
+ 11
+16.878985604851014
+ 21
+29.511950576314455
+ 31
+0.0
+  0
+LINE
+  5
+2F7
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+44.11306019447204
+ 20
+50.0692717657662
+ 30
+0.0
+ 11
+42.234813080451886
+ 21
+50.0692717657662
+ 31
+0.0
+  0
+LINE
+  5
+2F8
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+42.234813080451886
+ 20
+50.0692717657662
+ 30
+0.0
+ 11
+42.234813080451886
+ 21
+49.86057764198328
+ 31
+0.0
+  0
+LINE
+  5
+2F9
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+42.234813080451886
+ 20
+49.86057764198328
+ 30
+0.0
+ 11
+44.11306019447204
+ 21
+49.86057764198328
+ 31
+0.0
+  0
+LINE
+  5
+2FA
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+44.11306019447204
+ 20
+49.86057764198328
+ 30
+0.0
+ 11
+44.11306019447204
+ 21
+50.0692717657662
+ 31
+0.0
+  0
+LINE
+  5
+2FB
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.98332866553744
+ 20
+50.0692717657662
+ 30
+0.0
+ 11
+39.10508155151729
+ 21
+50.0692717657662
+ 31
+0.0
+  0
+LINE
+  5
+2FC
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.10508155151729
+ 20
+50.0692717657662
+ 30
+0.0
+ 11
+39.10508155151729
+ 21
+49.86057764198328
+ 31
+0.0
+  0
+LINE
+  5
+2FD
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+39.10508155151729
+ 20
+49.86057764198328
+ 30
+0.0
+ 11
+40.98332866553744
+ 21
+49.86057764198328
+ 31
+0.0
+  0
+LINE
+  5
+2FE
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+40.98332866553744
+ 20
+49.86057764198328
+ 30
+0.0
+ 11
+40.98332866553744
+ 21
+50.0692717657662
+ 31
+0.0
+  0
+LINE
+  5
+2FF
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.21749962600512
+ 20
+22.20882823104651
+ 30
+0.0
+ 11
+69.13314509408995
+ 21
+22.20882823104651
+ 31
+0.0
+  0
+LINE
+  5
+300
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.21749962600512
+ 20
+22.255784408897014
+ 30
+0.0
+ 11
+69.13314509408995
+ 21
+22.255784408897014
+ 31
+0.0
+  0
+LINE
+  5
+301
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.21749962600512
+ 20
+22.20882823104651
+ 30
+0.0
+ 11
+68.21749962600512
+ 21
+22.255784408897014
+ 31
+0.0
+  0
+LINE
+  5
+302
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+69.13314509408995
+ 20
+22.255784408897014
+ 30
+0.0
+ 11
+69.13314509408995
+ 21
+22.20882823104651
+ 31
+0.0
+  0
+LINE
+  5
+303
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.21749962600512
+ 20
+23.147951810447033
+ 30
+0.0
+ 11
+68.28137182832091
+ 21
+23.14572132975369
+ 31
+0.0
+  0
+LINE
+  5
+304
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.28137182832091
+ 20
+23.14572132975369
+ 30
+0.0
+ 11
+68.3449328453581
+ 21
+23.13904080301821
+ 31
+0.0
+  0
+LINE
+  5
+305
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.3449328453581
+ 20
+23.13904080301821
+ 30
+0.0
+ 11
+68.40787303118171
+ 21
+23.127942752369805
+ 31
+0.0
+  0
+LINE
+  5
+306
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.40787303118171
+ 20
+23.127942752369805
+ 30
+0.0
+ 11
+68.46988573457925
+ 21
+23.112481250746228
+ 31
+0.0
+  0
+LINE
+  5
+307
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.46988573457925
+ 20
+23.112481250746228
+ 30
+0.0
+ 11
+68.53066883840471
+ 21
+23.092731642013092
+ 31
+0.0
+  0
+LINE
+  5
+308
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.53066883840471
+ 20
+23.092731642013092
+ 30
+0.0
+ 11
+68.58992620096336
+ 21
+23.068790093154874
+ 31
+0.0
+  0
+LINE
+  5
+309
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.58992620096336
+ 20
+23.068790093154874
+ 30
+0.0
+ 11
+68.64736915337335
+ 21
+23.040773314394347
+ 31
+0.0
+  0
+LINE
+  5
+30A
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.64736915337335
+ 20
+23.040773314394347
+ 30
+0.0
+ 11
+68.70271781500455
+ 21
+23.00881771955057
+ 31
+0.0
+  0
+LINE
+  5
+30B
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.70271781500455
+ 20
+23.00881771955057
+ 30
+0.0
+ 11
+68.75570252086993
+ 21
+22.973079090182278
+ 31
+0.0
+  0
+LINE
+  5
+30C
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.75570252086993
+ 20
+22.973079090182278
+ 30
+0.0
+ 11
+68.80606519304047
+ 21
+22.933731456065253
+ 31
+0.0
+  0
+LINE
+  5
+30D
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.80606519304047
+ 20
+22.933731456065253
+ 30
+0.0
+ 11
+68.85356043217972
+ 21
+22.890966591407206
+ 31
+0.0
+  0
+LINE
+  5
+30E
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.85356043217972
+ 20
+22.890966591407206
+ 30
+0.0
+ 11
+68.89795683298274
+ 21
+22.84499272739692
+ 31
+0.0
+  0
+LINE
+  5
+30F
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.89795683298274
+ 20
+22.84499272739692
+ 30
+0.0
+ 11
+68.9390381036986
+ 21
+22.796033992442986
+ 31
+0.0
+  0
+LINE
+  5
+310
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.9390381036986
+ 20
+22.796033992442986
+ 30
+0.0
+ 11
+68.97660412967684
+ 21
+22.744328788866078
+ 31
+0.0
+  0
+LINE
+  5
+311
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.97660412967684
+ 20
+22.744328788866078
+ 30
+0.0
+ 11
+69.0104718689853
+ 21
+22.69012906520939
+ 31
+0.0
+  0
+LINE
+  5
+312
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+69.0104718689853
+ 20
+22.69012906520939
+ 30
+0.0
+ 11
+69.04047635998064
+ 21
+22.63369888884744
+ 31
+0.0
+  0
+LINE
+  5
+313
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+69.04047635998064
+ 20
+22.63369888884744
+ 30
+0.0
+ 11
+69.06647133704561
+ 21
+22.575313158535053
+ 31
+0.0
+  0
+LINE
+  5
+314
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+69.06647133704561
+ 20
+22.575313158535053
+ 30
+0.0
+ 11
+69.08833023815932
+ 21
+22.515256344944653
+ 31
+0.0
+  0
+LINE
+  5
+315
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+69.08833023815932
+ 20
+22.515256344944653
+ 30
+0.0
+ 11
+69.10594654075383
+ 21
+22.45382100729885
+ 31
+0.0
+  0
+LINE
+  5
+316
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+69.10594654075383
+ 20
+22.45382100729885
+ 30
+0.0
+ 11
+69.11923437745199
+ 21
+22.39130649192559
+ 31
+0.0
+  0
+LINE
+  5
+317
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+69.11923437745199
+ 20
+22.39130649192559
+ 30
+0.0
+ 11
+69.1281290958281
+ 21
+22.3280173369384
+ 31
+0.0
+  0
+LINE
+  5
+318
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+69.1281290958281
+ 20
+22.3280173369384
+ 30
+0.0
+ 11
+69.1325873143847
+ 21
+22.264261886827484
+ 31
+0.0
+  0
+LINE
+  5
+319
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+69.1325873143847
+ 20
+22.264261886827484
+ 30
+0.0
+ 11
+69.1328440768747
+ 21
+22.255784416243895
+ 31
+0.0
+  0
+LINE
+  5
+31A
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+69.1328440768747
+ 20
+24.040119159869306
+ 30
+0.0
+ 11
+69.12897657437601
+ 21
+23.976325150953834
+ 31
+0.0
+  0
+LINE
+  5
+31B
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+69.12897657437601
+ 20
+23.976325150953834
+ 30
+0.0
+ 11
+69.1206684858005
+ 21
+23.91295632094828
+ 31
+0.0
+  0
+LINE
+  5
+31C
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+69.1206684858005
+ 20
+23.91295632094828
+ 30
+0.0
+ 11
+69.10796022591113
+ 21
+23.850321400927925
+ 31
+0.0
+  0
+LINE
+  5
+31D
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+69.10796022591113
+ 20
+23.850321400927925
+ 30
+0.0
+ 11
+69.09091376027945
+ 21
+23.788725537746743
+ 31
+0.0
+  0
+LINE
+  5
+31E
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+69.09091376027945
+ 20
+23.788725537746743
+ 30
+0.0
+ 11
+69.06961204552414
+ 21
+23.72846883341034
+ 31
+0.0
+  0
+LINE
+  5
+31F
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+69.06961204552414
+ 20
+23.72846883341034
+ 30
+0.0
+ 11
+69.04415897333512
+ 21
+23.669844812729508
+ 31
+0.0
+  0
+LINE
+  5
+320
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+69.04415897333512
+ 20
+23.669844812729508
+ 30
+0.0
+ 11
+69.01467847485537
+ 21
+23.61313914986335
+ 31
+0.0
+  0
+LINE
+  5
+321
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+69.01467847485537
+ 20
+23.61313914986335
+ 30
+0.0
+ 11
+68.98131424080043
+ 21
+23.558628059005713
+ 31
+0.0
+  0
+LINE
+  5
+322
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.98131424080043
+ 20
+23.558628059005713
+ 30
+0.0
+ 11
+68.94422876986408
+ 21
+23.50657709089841
+ 31
+0.0
+  0
+LINE
+  5
+323
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.94422876986408
+ 20
+23.50657709089841
+ 30
+0.0
+ 11
+68.90360269700494
+ 21
+23.457239901356473
+ 31
+0.0
+  0
+LINE
+  5
+324
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.90360269700494
+ 20
+23.457239901356473
+ 30
+0.0
+ 11
+68.85963406575692
+ 21
+23.410856851865017
+ 31
+0.0
+  0
+LINE
+  5
+325
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.85963406575692
+ 20
+23.410856851865017
+ 30
+0.0
+ 11
+68.81253698480205
+ 21
+23.367653862068657
+ 31
+0.0
+  0
+LINE
+  5
+326
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.81253698480205
+ 20
+23.367653862068657
+ 30
+0.0
+ 11
+68.76254095625691
+ 21
+23.327841458177296
+ 31
+0.0
+  0
+LINE
+  5
+327
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.76254095625691
+ 20
+23.327841458177296
+ 30
+0.0
+ 11
+68.7098895322458
+ 21
+23.291613541491504
+ 31
+0.0
+  0
+LINE
+  5
+328
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.7098895322458
+ 20
+23.291613541491504
+ 30
+0.0
+ 11
+68.65483922336624
+ 21
+23.259146660712723
+ 31
+0.0
+  0
+LINE
+  5
+329
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.65483922336624
+ 20
+23.259146660712723
+ 30
+0.0
+ 11
+68.59765823922602
+ 21
+23.230599004373044
+ 31
+0.0
+  0
+LINE
+  5
+32A
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.59765823922602
+ 20
+23.230599004373044
+ 30
+0.0
+ 11
+68.53862517300435
+ 21
+23.20610961716951
+ 31
+0.0
+  0
+LINE
+  5
+32B
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.53862517300435
+ 20
+23.20610961716951
+ 30
+0.0
+ 11
+68.47802763003662
+ 21
+23.185797840202788
+ 31
+0.0
+  0
+LINE
+  5
+32C
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.47802763003662
+ 20
+23.185797840202788
+ 30
+0.0
+ 11
+68.41616078642943
+ 21
+23.169762583287557
+ 31
+0.0
+  0
+LINE
+  5
+32D
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.41616078642943
+ 20
+23.169762583287557
+ 30
+0.0
+ 11
+68.35332610160938
+ 21
+23.15808204507185
+ 31
+0.0
+  0
+LINE
+  5
+32E
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.35332610160938
+ 20
+23.15808204507185
+ 30
+0.0
+ 11
+68.28982969501557
+ 21
+23.150813041323552
+ 31
+0.0
+  0
+LINE
+  5
+32F
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.28982969501557
+ 20
+23.150813041323552
+ 30
+0.0
+ 11
+68.22598089159516
+ 21
+23.147991060906605
+ 31
+0.0
+  0
+LINE
+  5
+330
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.22598089159516
+ 20
+23.147991060906605
+ 30
+0.0
+ 11
+68.21749962600512
+ 21
+23.147951765666136
+ 31
+0.0
+  0
+LINE
+  5
+331
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.21749962600512
+ 20
+24.040119167216158
+ 30
+0.0
+ 11
+69.13314509408995
+ 21
+24.040119167216176
+ 31
+0.0
+  0
+LINE
+  5
+332
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.21749962600512
+ 20
+24.087075345066662
+ 30
+0.0
+ 11
+69.13314509408995
+ 21
+24.08707534506668
+ 31
+0.0
+  0
+LINE
+  5
+333
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+69.13314509408995
+ 20
+24.040119167216176
+ 30
+0.0
+ 11
+69.13314509408995
+ 21
+24.08707534506668
+ 31
+0.0
+  0
+LINE
+  5
+334
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.21749962600512
+ 20
+24.087075345066662
+ 30
+0.0
+ 11
+68.21749962600512
+ 21
+24.040119167216158
+ 31
+0.0
+  0
+LINE
+  5
+335
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.32184668789465
+ 20
+22.20882823104457
+ 30
+0.0
+ 11
+68.32184668789465
+ 21
+24.087075345066662
+ 31
+0.0
+  0
+LINE
+  5
+336
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.32184668789465
+ 20
+24.087075345066662
+ 30
+0.0
+ 11
+68.1131525641117
+ 21
+24.087075345066662
+ 31
+0.0
+  0
+LINE
+  5
+337
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.1131525641117
+ 20
+24.087075345066662
+ 30
+0.0
+ 11
+68.1131525641117
+ 21
+22.20882823104457
+ 31
+0.0
+  0
+LINE
+  5
+338
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+68.1131525641117
+ 20
+22.20882823104457
+ 30
+0.0
+ 11
+68.32184668789465
+ 21
+22.20882823104457
+ 31
+0.0
+  0
+LINE
+  5
+339
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+62.06100502465701
+ 20
+42.032944382409845
+ 30
+0.0
+ 11
+61.145359556572174
+ 21
+42.032944382409845
+ 31
+0.0
+  0
+LINE
+  5
+33A
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+62.06100502465701
+ 20
+42.07990056026035
+ 30
+0.0
+ 11
+61.145359556572174
+ 21
+42.07990056026035
+ 31
+0.0
+  0
+LINE
+  5
+33B
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+62.06100502465701
+ 20
+42.032944382409845
+ 30
+0.0
+ 11
+62.06100502465701
+ 21
+42.07990056026035
+ 31
+0.0
+  0
+LINE
+  5
+33C
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.145359556572174
+ 20
+42.07990056026035
+ 30
+0.0
+ 11
+61.145359556572174
+ 21
+42.032944382409845
+ 31
+0.0
+  0
+LINE
+  5
+33D
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+62.06100502465701
+ 20
+42.97206796181039
+ 30
+0.0
+ 11
+61.99713282234127
+ 21
+42.969837481117025
+ 31
+0.0
+  0
+LINE
+  5
+33E
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.99713282234127
+ 20
+42.969837481117025
+ 30
+0.0
+ 11
+61.933571805304034
+ 21
+42.963156954381546
+ 31
+0.0
+  0
+LINE
+  5
+33F
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.933571805304034
+ 20
+42.963156954381546
+ 30
+0.0
+ 11
+61.870631619480484
+ 21
+42.95205890373316
+ 31
+0.0
+  0
+LINE
+  5
+340
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.870631619480484
+ 20
+42.95205890373316
+ 30
+0.0
+ 11
+61.80861891608288
+ 21
+42.936597402109584
+ 31
+0.0
+  0
+LINE
+  5
+341
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.80861891608288
+ 20
+42.936597402109584
+ 30
+0.0
+ 11
+61.747835812257414
+ 21
+42.916847793376434
+ 31
+0.0
+  0
+LINE
+  5
+342
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.747835812257414
+ 20
+42.916847793376434
+ 30
+0.0
+ 11
+61.688578449698774
+ 21
+42.89290624451823
+ 31
+0.0
+  0
+LINE
+  5
+343
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.688578449698774
+ 20
+42.89290624451823
+ 30
+0.0
+ 11
+61.631135497288845
+ 21
+42.864889465757685
+ 31
+0.0
+  0
+LINE
+  5
+344
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.631135497288845
+ 20
+42.864889465757685
+ 30
+0.0
+ 11
+61.57578683565765
+ 21
+42.83293387091392
+ 31
+0.0
+  0
+LINE
+  5
+345
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.57578683565765
+ 20
+42.83293387091392
+ 30
+0.0
+ 11
+61.522802129792254
+ 21
+42.79719524154563
+ 31
+0.0
+  0
+LINE
+  5
+346
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.522802129792254
+ 20
+42.79719524154563
+ 30
+0.0
+ 11
+61.47243945762172
+ 21
+42.75784760742859
+ 31
+0.0
+  0
+LINE
+  5
+347
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.47243945762172
+ 20
+42.75784760742859
+ 30
+0.0
+ 11
+61.42494421848241
+ 21
+42.71508274277055
+ 31
+0.0
+  0
+LINE
+  5
+348
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.42494421848241
+ 20
+42.71508274277055
+ 30
+0.0
+ 11
+61.38054781767939
+ 21
+42.66910887876028
+ 31
+0.0
+  0
+LINE
+  5
+349
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.38054781767939
+ 20
+42.66910887876028
+ 30
+0.0
+ 11
+61.33946654696352
+ 21
+42.62015014380633
+ 31
+0.0
+  0
+LINE
+  5
+34A
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.33946654696352
+ 20
+42.62015014380633
+ 30
+0.0
+ 11
+61.301900520985356
+ 21
+42.56844494022941
+ 31
+0.0
+  0
+LINE
+  5
+34B
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.301900520985356
+ 20
+42.56844494022941
+ 30
+0.0
+ 11
+61.268032781676894
+ 21
+42.514245216572746
+ 31
+0.0
+  0
+LINE
+  5
+34C
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.268032781676894
+ 20
+42.514245216572746
+ 30
+0.0
+ 11
+61.238028290681484
+ 21
+42.45781504021078
+ 31
+0.0
+  0
+LINE
+  5
+34D
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.238028290681484
+ 20
+42.45781504021078
+ 30
+0.0
+ 11
+61.21203331361651
+ 21
+42.399429309898395
+ 31
+0.0
+  0
+LINE
+  5
+34E
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.21203331361651
+ 20
+42.399429309898395
+ 30
+0.0
+ 11
+61.19017441250287
+ 21
+42.33937249630799
+ 31
+0.0
+  0
+LINE
+  5
+34F
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.19017441250287
+ 20
+42.33937249630799
+ 30
+0.0
+ 11
+61.172558109908294
+ 21
+42.2779371586622
+ 31
+0.0
+  0
+LINE
+  5
+350
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.172558109908294
+ 20
+42.2779371586622
+ 30
+0.0
+ 11
+61.159270273210204
+ 21
+42.21542264328892
+ 31
+0.0
+  0
+LINE
+  5
+351
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.159270273210204
+ 20
+42.21542264328892
+ 30
+0.0
+ 11
+61.15037555483403
+ 21
+42.15213348830174
+ 31
+0.0
+  0
+LINE
+  5
+352
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.15037555483403
+ 20
+42.15213348830174
+ 30
+0.0
+ 11
+61.145917336277506
+ 21
+42.08837803819081
+ 31
+0.0
+  0
+LINE
+  5
+353
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.145917336277506
+ 20
+42.08837803819081
+ 30
+0.0
+ 11
+61.14566057378743
+ 21
+42.07990056760722
+ 31
+0.0
+  0
+LINE
+  5
+354
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.14566057378743
+ 20
+43.86423531123263
+ 30
+0.0
+ 11
+61.14952807628612
+ 21
+43.800441302317154
+ 31
+0.0
+  0
+LINE
+  5
+355
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.14952807628612
+ 20
+43.800441302317154
+ 30
+0.0
+ 11
+61.157836164861635
+ 21
+43.7370724723116
+ 31
+0.0
+  0
+LINE
+  5
+356
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.157836164861635
+ 20
+43.7370724723116
+ 30
+0.0
+ 11
+61.170544424751
+ 21
+43.67443755229126
+ 31
+0.0
+  0
+LINE
+  5
+357
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.170544424751
+ 20
+43.67443755229126
+ 30
+0.0
+ 11
+61.18759089038275
+ 21
+43.612841689110084
+ 31
+0.0
+  0
+LINE
+  5
+358
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.18759089038275
+ 20
+43.612841689110084
+ 30
+0.0
+ 11
+61.20889260513806
+ 21
+43.55258498477369
+ 31
+0.0
+  0
+LINE
+  5
+359
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.20889260513806
+ 20
+43.55258498477369
+ 30
+0.0
+ 11
+61.23434567732708
+ 21
+43.49396096409284
+ 31
+0.0
+  0
+LINE
+  5
+35A
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.23434567732708
+ 20
+43.49396096409284
+ 30
+0.0
+ 11
+61.26382617580682
+ 21
+43.437255301226706
+ 31
+0.0
+  0
+LINE
+  5
+35B
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.26382617580682
+ 20
+43.437255301226706
+ 30
+0.0
+ 11
+61.29719040986177
+ 21
+43.38274421036907
+ 31
+0.0
+  0
+LINE
+  5
+35C
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.29719040986177
+ 20
+43.38274421036907
+ 30
+0.0
+ 11
+61.33427588079811
+ 21
+43.33069324226175
+ 31
+0.0
+  0
+LINE
+  5
+35D
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.33427588079811
+ 20
+43.33069324226175
+ 30
+0.0
+ 11
+61.37490195365719
+ 21
+43.281356052719815
+ 31
+0.0
+  0
+LINE
+  5
+35E
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.37490195365719
+ 20
+43.281356052719815
+ 30
+0.0
+ 11
+61.41887058490521
+ 21
+43.23497300322837
+ 31
+0.0
+  0
+LINE
+  5
+35F
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.41887058490521
+ 20
+43.23497300322837
+ 30
+0.0
+ 11
+61.46596766586015
+ 21
+43.19177001343199
+ 31
+0.0
+  0
+LINE
+  5
+360
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.46596766586015
+ 20
+43.19177001343199
+ 30
+0.0
+ 11
+61.51596369440528
+ 21
+43.15195760954065
+ 31
+0.0
+  0
+LINE
+  5
+361
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.51596369440528
+ 20
+43.15195760954065
+ 30
+0.0
+ 11
+61.56861511841633
+ 21
+43.115729692854856
+ 31
+0.0
+  0
+LINE
+  5
+362
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.56861511841633
+ 20
+43.115729692854856
+ 30
+0.0
+ 11
+61.6236654272959
+ 21
+43.08326281207606
+ 31
+0.0
+  0
+LINE
+  5
+363
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.6236654272959
+ 20
+43.08326281207606
+ 30
+0.0
+ 11
+61.68084641143611
+ 21
+43.05471515573638
+ 31
+0.0
+  0
+LINE
+  5
+364
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.68084641143611
+ 20
+43.05471515573638
+ 30
+0.0
+ 11
+61.739879477657844
+ 21
+43.03022576853285
+ 31
+0.0
+  0
+LINE
+  5
+365
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.739879477657844
+ 20
+43.03022576853285
+ 30
+0.0
+ 11
+61.8004770206255
+ 21
+43.009913991566144
+ 31
+0.0
+  0
+LINE
+  5
+366
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.8004770206255
+ 20
+43.009913991566144
+ 30
+0.0
+ 11
+61.86234386423276
+ 21
+42.99387873465089
+ 31
+0.0
+  0
+LINE
+  5
+367
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.86234386423276
+ 20
+42.99387873465089
+ 30
+0.0
+ 11
+61.925178549052816
+ 21
+42.982198196435185
+ 31
+0.0
+  0
+LINE
+  5
+368
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.925178549052816
+ 20
+42.982198196435185
+ 30
+0.0
+ 11
+61.98867495564656
+ 21
+42.97492919268691
+ 31
+0.0
+  0
+LINE
+  5
+369
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.98867495564656
+ 20
+42.97492919268691
+ 30
+0.0
+ 11
+62.052523759067036
+ 21
+42.97210721226995
+ 31
+0.0
+  0
+LINE
+  5
+36A
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+62.052523759067036
+ 20
+42.97210721226995
+ 30
+0.0
+ 11
+62.06100502465701
+ 21
+42.97206791702948
+ 31
+0.0
+  0
+LINE
+  5
+36B
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+62.06100502465701
+ 20
+43.864235318579496
+ 30
+0.0
+ 11
+61.145359556572174
+ 21
+43.864235318579496
+ 31
+0.0
+  0
+LINE
+  5
+36C
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+62.06100502465701
+ 20
+43.91119149643
+ 30
+0.0
+ 11
+61.145359556572174
+ 21
+43.91119149643
+ 31
+0.0
+  0
+LINE
+  5
+36D
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.145359556572174
+ 20
+43.864235318579496
+ 30
+0.0
+ 11
+61.145359556572174
+ 21
+43.91119149643
+ 31
+0.0
+  0
+LINE
+  5
+36E
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+62.06100502465701
+ 20
+43.91119149643
+ 30
+0.0
+ 11
+62.06100502465701
+ 21
+43.864235318579496
+ 31
+0.0
+  0
+LINE
+  5
+36F
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.956657962763636
+ 20
+43.91119149643
+ 30
+0.0
+ 11
+61.956657962763636
+ 21
+42.032944382409845
+ 31
+0.0
+  0
+LINE
+  5
+370
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+61.956657962763636
+ 20
+42.032944382409845
+ 30
+0.0
+ 11
+62.16535208654628
+ 21
+42.032944382409845
+ 31
+0.0
+  0
+LINE
+  5
+371
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+62.16535208654628
+ 20
+42.032944382409845
+ 30
+0.0
+ 11
+62.16535208654628
+ 21
+43.91119149643
+ 31
+0.0
+  0
+LINE
+  5
+372
+330
+17
+100
+AcDbEntity
+  8
+0-门
+100
+AcDbLine
+ 10
+62.16535208654628
+ 20
+43.91119149643
+ 30
+0.0
+ 11
+61.956657962763636
+ 21
+43.91119149643
+ 31
+0.0
+  0
+LWPOLYLINE
+  5
+373
+330
+17
+100
+AcDbEntity
+  8
+0-柱
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+32.91001104568035
+ 20
+26.737007859503628
+ 10
+33.84581531441652
+ 20
+26.737007859503628
+ 10
+33.84581531441652
+ 20
+27.279612581330696
+ 10
+32.91001104568035
+ 20
+27.279612581330696
+  0
+LWPOLYLINE
+  5
+374
+330
+17
+100
+AcDbEntity
+  8
+0-柱
+100
+AcDbPolyline
+ 90
+4
+ 70
+1
+ 10
+34.55537533526879
+ 20
+26.73700785950362
+ 10
+35.49117960400466
+ 20
+26.73700785950362
+ 10
+35.49117960400466
+ 20
+27.279612581329726
+ 10
+34.55537533526879
+ 20
+27.279612581329726
+  0
+CIRCLE
+  5
+375
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbCircle
+ 10
+16.246648423941956
+ 20
+47.92300977633266
+ 30
+0.0
+ 40
+0.35
+  0
+TEXT
+  5
+376
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbText
+ 10
+16.246648423941956
+ 20
+48.47300977633266
+ 30
+0.0
+ 40
+0.6
+  1
+正宗武汉热干面
+100
+AcDbText
+  0
+CIRCLE
+  5
+377
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbCircle
+ 10
+16.246648423941956
+ 20
+40.31150488816633
+ 30
+0.0
+ 40
+0.35
+  0
+TEXT
+  5
+378
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbText
+ 10
+16.246648423941956
+ 20
+40.86150488816633
+ 30
+0.0
+ 40
+0.6
+  1
+鲜烫鸡汤米线·鸡汤饭
+100
+AcDbText
+  0
+CIRCLE
+  5
+379
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbCircle
+ 10
+16.246648423941956
+ 20
+32.70000000000001
+ 30
+0.0
+ 40
+0.35
+  0
+TEXT
+  5
+37A
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbText
+ 10
+16.246648423941956
+ 20
+33.25000000000001
+ 30
+0.0
+ 40
+0.6
+  1
+大内脆皮鸭
+100
+AcDbText
+  0
+CIRCLE
+  5
+37B
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbCircle
+ 10
+16.246648423941956
+ 20
+25.088495111833687
+ 30
+0.0
+ 40
+0.35
+  0
+TEXT
+  5
+37C
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbText
+ 10
+16.246648423941956
+ 20
+25.638495111833688
+ 30
+0.0
+ 40
+0.6
+  1
+许鲜包子
+100
+AcDbText
+  0
+CIRCLE
+  5
+37D
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbCircle
+ 10
+16.246648423941956
+ 20
+17.476990223667357
+ 30
+0.0
+ 40
+0.35
+  0
+TEXT
+  5
+37E
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbText
+ 10
+16.246648423941956
+ 20
+18.026990223667358
+ 30
+0.0
+ 40
+0.6
+  1
+乔记香兰州牛肉面
+100
+AcDbText
+  0
+CIRCLE
+  5
+37F
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbCircle
+ 10
+20.400860118746294
+ 20
+51.83365472840394
+ 30
+0.0
+ 40
+0.35
+  0
+TEXT
+  5
+380
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbText
+ 10
+20.400860118746294
+ 20
+52.38365472840394
+ 30
+0.0
+ 40
+0.6
+  1
+重庆小面
+100
+AcDbText
+  0
+CIRCLE
+  5
+381
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbCircle
+ 10
+27.450573412497526
+ 20
+51.83365472840394
+ 30
+0.0
+ 40
+0.35
+  0
+TEXT
+  5
+382
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbText
+ 10
+27.450573412497526
+ 20
+52.38365472840394
+ 30
+0.0
+ 40
+0.6
+  1
+极上鲜茶
+100
+AcDbText
+  0
+CIRCLE
+  5
+383
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbCircle
+ 10
+34.500286706248765
+ 20
+51.83365472840394
+ 30
+0.0
+ 40
+0.35
+  0
+TEXT
+  5
+384
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbText
+ 10
+34.500286706248765
+ 20
+52.38365472840394
+ 30
+0.0
+ 40
+0.6
+  1
+十七档·黔味蘸水牛肉
+100
+AcDbText
+  0
+CIRCLE
+  5
+385
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbCircle
+ 10
+41.55
+ 20
+51.83365472840394
+ 30
+0.0
+ 40
+0.35
+  0
+TEXT
+  5
+386
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbText
+ 10
+41.55
+ 20
+52.38365472840394
+ 30
+0.0
+ 40
+0.6
+  1
+多翼点便利店
+100
+AcDbText
+  0
+CIRCLE
+  5
+387
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbCircle
+ 10
+48.599713293751236
+ 20
+51.83365472840394
+ 30
+0.0
+ 40
+0.35
+  0
+TEXT
+  5
+388
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbText
+ 10
+48.599713293751236
+ 20
+52.38365472840394
+ 30
+0.0
+ 40
+0.6
+  1
+佳乐水吧
+100
+AcDbText
+  0
+CIRCLE
+  5
+389
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbCircle
+ 10
+55.64942658750246
+ 20
+51.83365472840394
+ 30
+0.0
+ 40
+0.35
+  0
+TEXT
+  5
+38A
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbText
+ 10
+55.64942658750246
+ 20
+52.38365472840394
+ 30
+0.0
+ 40
+0.6
+  1
+炖肉饭
+100
+AcDbText
+  0
+CIRCLE
+  5
+38B
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbCircle
+ 10
+62.6991398812537
+ 20
+51.83365472840394
+ 30
+0.0
+ 40
+0.35
+  0
+TEXT
+  5
+38C
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbText
+ 10
+62.6991398812537
+ 20
+52.38365472840394
+ 30
+0.0
+ 40
+0.6
+  1
+水果捞鸭货
+100
+AcDbText
+  0
+CIRCLE
+  5
+38D
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbCircle
+ 10
+66.85335157605803
+ 20
+42.21438111020792
+ 30
+0.0
+ 40
+0.35
+  0
+TEXT
+  5
+38E
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbText
+ 10
+66.85335157605803
+ 20
+42.764381110207914
+ 30
+0.0
+ 40
+0.6
+  1
+老成都卤肉饭
+100
+AcDbText
+  0
+CIRCLE
+  5
+38F
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbCircle
+ 10
+66.85335157605803
+ 20
+23.185618889792103
+ 30
+0.0
+ 40
+0.35
+  0
+TEXT
+  5
+390
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbText
+ 10
+66.85335157605803
+ 20
+23.735618889792104
+ 30
+0.0
+ 40
+0.6
+  1
+豆蔻蛋糕
+100
+AcDbText
+  0
+CIRCLE
+  5
+391
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbCircle
+ 10
+20.400860118746294
+ 20
+12.936990223667362
+ 30
+0.0
+ 40
+0.35
+  0
+TEXT
+  5
+392
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbText
+ 10
+20.400860118746294
+ 20
+13.486990223667362
+ 30
+0.0
+ 40
+0.6
+  1
+安庆馄饨
+100
+AcDbText
+  0
+CIRCLE
+  5
+393
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbCircle
+ 10
+27.450573412497526
+ 20
+12.936990223667362
+ 30
+0.0
+ 40
+0.35
+  0
+TEXT
+  5
+394
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbText
+ 10
+27.450573412497526
+ 20
+13.486990223667362
+ 30
+0.0
+ 40
+0.6
+  1
+邹记大碗麻辣烫
+100
+AcDbText
+  0
+CIRCLE
+  5
+395
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbCircle
+ 10
+34.500286706248765
+ 20
+12.936990223667362
+ 30
+0.0
+ 40
+0.35
+  0
+TEXT
+  5
+396
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbText
+ 10
+34.500286706248765
+ 20
+13.486990223667362
+ 30
+0.0
+ 40
+0.6
+  1
+饭搭子现炒下饭菜
+100
+AcDbText
+  0
+CIRCLE
+  5
+397
+330
+17
+100
+AcDbEntity
+  8
+实采档口-歇业
+100
+AcDbCircle
+ 10
+41.55
+ 20
+12.936990223667362
+ 30
+0.0
+ 40
+0.35
+  0
+TEXT
+  5
+398
+330
+17
+100
+AcDbEntity
+  8
+实采档口-歇业
+100
+AcDbText
+ 10
+41.55
+ 20
+13.486990223667362
+ 30
+0.0
+ 40
+0.6
+  1
+自选套餐
+100
+AcDbText
+  0
+CIRCLE
+  5
+399
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbCircle
+ 10
+48.599713293751236
+ 20
+12.936990223667362
+ 30
+0.0
+ 40
+0.35
+  0
+TEXT
+  5
+39A
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbText
+ 10
+48.599713293751236
+ 20
+13.486990223667362
+ 30
+0.0
+ 40
+0.6
+  1
+洗碗间
+100
+AcDbText
+  0
+CIRCLE
+  5
+39B
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbCircle
+ 10
+55.64942658750246
+ 20
+12.936990223667362
+ 30
+0.0
+ 40
+0.35
+  0
+TEXT
+  5
+39C
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbText
+ 10
+55.64942658750246
+ 20
+13.486990223667362
+ 30
+0.0
+ 40
+0.6
+  1
+江西小炒
+100
+AcDbText
+  0
+CIRCLE
+  5
+39D
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbCircle
+ 10
+62.6991398812537
+ 20
+12.936990223667362
+ 30
+0.0
+ 40
+0.35
+  0
+TEXT
+  5
+39E
+330
+17
+100
+AcDbEntity
+  8
+实采档口-营业中
+100
+AcDbText
+ 10
+62.6991398812537
+ 20
+13.486990223667362
+ 30
+0.0
+ 40
+0.6
+  1
+豆蔻蛋糕店
+100
+AcDbText
+  0
+CIRCLE
+  5
+39F
+330
+17
+100
+AcDbEntity
+  8
+指北针
+100
+AcDbCircle
+ 10
+78.1
+ 20
+52.4
+ 30
+0.0
+ 40
+1.8
+  0
+LINE
+  5
+3A0
+330
+17
+100
+AcDbEntity
+  8
+指北针
+100
+AcDbLine
+ 10
+78.1
+ 20
+50.6
+ 30
+0.0
+ 11
+78.1
+ 21
+54.199999999999996
+ 31
+0.0
+  0
+TEXT
+  5
+3A1
+330
+17
+100
+AcDbEntity
+  8
+指北针
+100
+AcDbText
+ 10
+77.8
+ 20
+54.6
+ 30
+0.0
+ 40
+1.0
+  1
+N
+100
+AcDbText
+  0
+TEXT
+  5
+3A2
+330
+17
+100
+AcDbEntity
+  8
+文字
+100
+AcDbText
+ 10
+3.0
+ 20
+56.9
+ 30
+0.0
+ 40
+1.4
+  1
+东苑食堂一层 · 现状平面（按实采档口位置修正）
+100
+AcDbText
+  0
+TEXT
+  5
+3A3
+330
+17
+100
+AcDbEntity
+  8
+文字
+100
+AcDbText
+ 10
+3.0
+ 20
+55.4
+ 30
+0.0
+ 40
+0.8
+  1
+墙线包络 51.05 × 43.28 m · 一层实采档口 21 处（营业 20） · 底图坐标与原图一致
+100
+AcDbText
+  0
+TEXT
+  5
+3A4
+330
+17
+100
+AcDbEntity
+  8
+文字
+100
+AcDbText
+ 10
+3.0
+ 20
+9.0
+ 30
+0.0
+ 40
+0.7
+  1
+说明：档口为按实采方位与相邻关系近似定位，非测绘坐标；矩形框为建筑原墙线，未改动。
+100
+AcDbText
+  0
+ENDSEC
+  0
+SECTION
+  2
+OBJECTS
+  0
+DICTIONARY
+  5
+A
+330
+0
+100
+AcDbDictionary
+281
+1
+  3
+ACAD_COLOR
+350
+B
+  3
+ACAD_GROUP
+350
+C
+  3
+ACAD_LAYOUT
+350
+D
+  3
+ACAD_MATERIAL
+350
+E
+  3
+ACAD_MLEADERSTYLE
+350
+F
+  3
+ACAD_MLINESTYLE
+350
+10
+  3
+ACAD_PLOTSETTINGS
+350
+11
+  3
+ACAD_PLOTSTYLENAME
+350
+12
+  3
+ACAD_SCALELIST
+350
+14
+  3
+ACAD_TABLESTYLE
+350
+15
+  3
+ACAD_VISUALSTYLE
+350
+16
+  3
+EZDXF_META
+350
+2D
+  0
+DICTIONARY
+  5
+B
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+C
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+D
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Model
+350
+1A
+  3
+Layout1
+350
+1E
+  0
+DICTIONARY
+  5
+E
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+ByBlock
+350
+1F
+  3
+ByLayer
+350
+20
+  3
+Global
+350
+21
+  0
+DICTIONARY
+  5
+F
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Standard
+350
+2C
+  0
+DICTIONARY
+  5
+10
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Standard
+350
+22
+  0
+DICTIONARY
+  5
+11
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+ACDBDICTIONARYWDFLT
+  5
+12
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+Normal
+350
+13
+100
+AcDbDictionaryWithDefault
+340
+13
+  0
+ACDBPLACEHOLDER
+  5
+13
+330
+12
+  0
+DICTIONARY
+  5
+14
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+15
+330
+A
+100
+AcDbDictionary
+281
+1
+  0
+DICTIONARY
+  5
+16
+330
+A
+100
+AcDbDictionary
+281
+1
+  3
+2dWireframe
+350
+5A
+  3
+Basic
+350
+5B
+  3
+Brighten
+350
+5C
+  3
+ColorChange
+350
+5D
+  3
+Conceptual
+350
+5E
+  3
+Dim
+350
+5F
+  3
+EdgeColorOff
+350
+60
+  3
+Facepattern
+350
+61
+  3
+Flat
+350
+62
+  3
+FlatWithEdges
+350
+63
+  3
+Gouraud
+350
+64
+  3
+GouraudWithEdges
+350
+65
+  3
+Hidden
+350
+66
+  3
+JitterOff
+350
+67
+  3
+Linepattern
+350
+68
+  3
+Modeling
+350
+69
+  3
+OverhangOff
+350
+6A
+  3
+Realistic
+350
+6B
+  3
+Shaded
+350
+6C
+  3
+Shaded with edges
+350
+6D
+  3
+Shades of Gray
+350
+6E
+  3
+Sketchy
+350
+6F
+  3
+Thicken
+350
+70
+  3
+Wireframe
+350
+71
+  3
+X-Ray
+350
+72
+  0
+LAYOUT
+  5
+1A
+330
+D
+100
+AcDbPlotSettings
+  1
+
+  4
+A3
+  6
+
+ 40
+7.5
+ 41
+20.0
+ 42
+7.5
+ 43
+20.0
+ 44
+420.0
+ 45
+297.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+1024
+ 72
+1
+ 73
+0
+ 74
+5
+  7
+
+ 75
+16
+ 76
+0
+ 77
+2
+ 78
+300
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Model
+ 70
+1
+ 71
+0
+ 10
+0.0
+ 20
+0.0
+ 11
+420.0
+ 21
+297.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+1e+20
+ 24
+1e+20
+ 34
+1e+20
+ 15
+-1e+20
+ 25
+-1e+20
+ 35
+-1e+20
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+1
+330
+17
+  0
+LAYOUT
+  5
+1E
+330
+D
+100
+AcDbPlotSettings
+  1
+
+  4
+A3
+  6
+
+ 40
+7.5
+ 41
+20.0
+ 42
+7.5
+ 43
+20.0
+ 44
+420.0
+ 45
+297.0
+ 46
+0.0
+ 47
+0.0
+ 48
+0.0
+ 49
+0.0
+140
+0.0
+141
+0.0
+142
+1.0
+143
+1.0
+ 70
+0
+ 72
+1
+ 73
+0
+ 74
+5
+  7
+
+ 75
+16
+ 76
+0
+ 77
+2
+ 78
+300
+147
+1.0
+148
+0.0
+149
+0.0
+100
+AcDbLayout
+  1
+Layout1
+ 70
+1
+ 71
+1
+ 10
+0.0
+ 20
+0.0
+ 11
+420.0
+ 21
+297.0
+ 12
+0.0
+ 22
+0.0
+ 32
+0.0
+ 14
+1e+20
+ 24
+1e+20
+ 34
+1e+20
+ 15
+-1e+20
+ 25
+-1e+20
+ 35
+-1e+20
+146
+0.0
+ 13
+0.0
+ 23
+0.0
+ 33
+0.0
+ 16
+1.0
+ 26
+0.0
+ 36
+0.0
+ 17
+0.0
+ 27
+1.0
+ 37
+0.0
+ 76
+1
+330
+1B
+  0
+MATERIAL
+  5
+1F
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+ByBlock
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MATERIAL
+  5
+20
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+ByLayer
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MATERIAL
+  5
+21
+102
+{ACAD_REACTORS
+330
+E
+102
+}
+330
+E
+100
+AcDbMaterial
+  1
+Global
+  2
+
+ 70
+0
+ 40
+1.0
+ 71
+1
+ 41
+1.0
+ 91
+-1023410177
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 44
+0.5
+ 73
+0
+ 45
+1.0
+ 46
+1.0
+ 77
+1
+  4
+
+ 78
+1
+ 79
+1
+170
+1
+ 48
+1.0
+171
+1
+  6
+
+172
+1
+173
+1
+174
+1
+140
+1.0
+141
+1.0
+175
+1
+  7
+
+176
+1
+177
+1
+178
+1
+143
+1.0
+179
+1
+  8
+
+270
+1
+271
+1
+272
+1
+145
+1.0
+146
+1.0
+273
+1
+  9
+
+274
+1
+275
+1
+276
+1
+ 42
+1.0
+ 72
+1
+  3
+
+ 73
+1
+ 74
+1
+ 75
+1
+ 94
+63
+  0
+MLINESTYLE
+  5
+22
+102
+{ACAD_REACTORS
+330
+10
+102
+}
+330
+10
+100
+AcDbMlineStyle
+  2
+Standard
+ 70
+0
+  3
+
+ 62
+256
+ 51
+90.0
+ 52
+90.0
+ 71
+2
+ 49
+0.5
+ 62
+256
+  6
+BYLAYER
+ 49
+-0.5
+ 62
+256
+  6
+BYLAYER
+  0
+MLEADERSTYLE
+  5
+2C
+102
+{ACAD_REACTORS
+330
+F
+102
+}
+330
+F
+100
+AcDbMLeaderStyle
+179
+2
+170
+2
+171
+1
+172
+0
+ 90
+2
+ 40
+0.0
+ 41
+0.0
+173
+1
+ 91
+-1056964608
+ 92
+-2
+290
+1
+ 42
+2.0
+291
+1
+ 43
+8.0
+  3
+Standard
+ 44
+4.0
+300
+
+342
+29
+174
+1
+175
+1
+176
+0
+178
+1
+ 93
+-1056964608
+ 45
+4.0
+292
+0
+297
+0
+ 46
+4.0
+ 94
+-1056964608
+ 47
+1.0
+ 49
+1.0
+140
+1.0
+294
+1
+141
+0.0
+177
+0
+142
+1.0
+295
+0
+296
+0
+143
+3.75
+271
+0
+272
+9
+273
+9
+  0
+DICTIONARY
+  5
+2D
+330
+A
+100
+AcDbDictionary
+280
+1
+281
+1
+  3
+CREATED_BY_EZDXF
+350
+2E
+  3
+WRITTEN_BY_EZDXF
+350
+3A7
+  0
+DICTIONARYVAR
+  5
+2E
+330
+2D
+100
+DictionaryVariables
+280
+0
+  1
+1.4.5 @ 2026-11-30T01:56:03.317712+00:00
+  0
+VISUALSTYLE
+  5
+5A
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+2dWireframe
+ 70
+4
+ 90
+0
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+5B
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Basic
+ 70
+7
+ 90
+1
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+5C
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Brighten
+ 70
+12
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+5D
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+ColorChange
+ 70
+16
+ 90
+2
+ 40
+0.6
+ 62
+8
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+5E
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Conceptual
+ 70
+9
+ 90
+3
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+5F
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Dim
+ 70
+11
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+60
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+EdgeColorOff
+ 70
+22
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+61
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Facepattern
+ 70
+15
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+62
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Flat
+ 70
+0
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+63
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+FlatWithEdges
+ 70
+1
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+64
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Gouraud
+ 70
+2
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+65
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+GouraudWithEdges
+ 70
+3
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+66
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Hidden
+ 70
+6
+ 90
+1
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+67
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+JitterOff
+ 70
+20
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+68
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Linepattern
+ 70
+14
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+69
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Modeling
+ 70
+10
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+6A
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+OverhangOff
+ 70
+21
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+6B
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Realistic
+ 70
+8
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+6C
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Shaded
+ 70
+27
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+6D
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Shaded with edges
+ 70
+26
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+6E
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Shades of Gray
+ 70
+23
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+6F
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Sketchy
+ 70
+24
+ 90
+1
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+70
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Thicken
+ 70
+13
+ 90
+2
+ 40
+0.6
+ 62
+7
+290
+0
+291
+1
+  0
+VISUALSTYLE
+  5
+71
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+Wireframe
+ 70
+5
+ 90
+0
+ 40
+0.6
+ 62
+7
+290
+0
+291
+0
+  0
+VISUALSTYLE
+  5
+72
+102
+{ACAD_REACTORS
+330
+16
+102
+}
+330
+16
+100
+AcDbVisualStyle
+  2
+X-Ray
+ 70
+25
+ 90
+2
+ 40
+0.5
+ 62
+7
+290
+0
+291
+0
+  0
+DICTIONARYVAR
+  5
+3A7
+330
+2D
+100
+DictionaryVariables
+280
+0
+  1
+1.4.5 @ 2026-11-30T01:56:03.335375+00:00
+  0
+ENDSEC
+  0
+EOF

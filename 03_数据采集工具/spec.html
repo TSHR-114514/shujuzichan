@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>东苑食堂数据采集工具 · 说明表</title>
+<style>
+:root{
+  --bg:#faf8f5;--surface:#fff;--ink:#2b2622;--muted:#8a8179;--line:#e4ddd4;
+  --brand:#c8613a;--brand-soft:#fbe9e0;--open:#2e8b6b;--head:#f4f0ea;
+}
+*{box-sizing:border-box}
+body{margin:0;padding:36px 24px 60px;background:var(--bg);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  font-size:13px;line-height:1.75}
+.page{max-width:920px;margin:0 auto}
+h1{font-size:22px;font-weight:600;margin:0 0 4px}
+.sub{font-size:12px;color:var(--muted);margin-bottom:26px}
+h2{font-size:15px;font-weight:600;margin:30px 0 10px;padding-left:10px;border-left:3px solid var(--brand)}
+table{width:100%;border-collapse:collapse;background:var(--surface);
+  border:1px solid var(--line);border-radius:8px;overflow:hidden}
+th,td{padding:10px 13px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--head);font-weight:600;font-size:12.5px;color:#5c534b;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#fdfaf6}
+.no{color:var(--muted);width:34px}
+.name{font-weight:500;white-space:nowrap}
+.tag{display:inline-block;font-size:10.5px;padding:0 7px;border-radius:20px;line-height:19px;white-space:nowrap}
+.t-req{background:var(--brand-soft);color:var(--brand)}
+.t-opt{background:#f0eeeb;color:var(--muted)}
+code{background:#f4f1ec;padding:1px 6px;border-radius:4px;font-size:12px;font-family:ui-monospace,Menlo,Consolas,monospace}
+.note{margin-top:28px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:14px 18px;
+  font-size:12px;color:#6d645c;line-height:1.9}
+.note b{color:var(--ink)}
+.foot{margin-top:20px;text-align:center;font-size:11px;color:var(--muted)}
+@media print{body{background:#fff;padding:0}.page{max-width:none}table{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="page">
+
+<h1>东苑食堂数据采集工具 · 说明表</h1>
+<div class="sub">海口经济学院东苑食堂 · 24城规《数据资产导论》课程作业 · 单文件网页工具</div>
+
+<h2>一、采集字段</h2>
+<table>
+<thead><tr><th class="no">#</th><th>字段</th><th>是否必填</th><th>取值 / 格式</th><th>填写示例</th><th>说明</th></tr></thead>
+<tbody>
+<tr><td class="no">1</td><td class="name">档口名称</td><td><span class="tag t-req">必填</span></td><td>文本</td><td>正宗武汉热干面</td><td>档口或商户的招牌名称，作为记录唯一标识</td></tr>
+<tr><td class="no">2</td><td class="name">楼层</td><td><span class="tag t-req">必填</span></td><td>1F / 2F / 3F</td><td>1F</td><td>档口所在楼层</td></tr>
+<tr><td class="no">3</td><td class="name">方位</td><td><span class="tag t-req">必填</span></td><td>西 W / 北 N / 东 E / 南 S</td><td>西侧 W</td><td>档口在建筑中靠近的边侧</td></tr>
+<tr><td class="no">4</td><td class="name">类别</td><td><span class="tag t-req">必填</span></td><td>档口 / 餐厅 / 其他 / 通道 / 卫生间</td><td>档口</td><td>空间使用性质，非餐饮点也按实际类别记录</td></tr>
+<tr><td class="no">5</td><td class="name">营业状态</td><td><span class="tag t-req">必填</span></td><td>营业中 / 歇业 / 空置</td><td>营业中</td><td>采集当日的实际经营状态</td></tr>
+<tr><td class="no">6</td><td class="name">相对位置描述</td><td><span class="tag t-opt">选填</span></td><td>文本</td><td>西侧入口第一家；左侧许鲜包子，右侧极上鲜茶</td><td>用相邻关系或入口参照描述位置，弥补无测绘坐标</td></tr>
+<tr><td class="no">7</td><td class="name">现场照片</td><td><span class="tag t-opt">选填</span></td><td>图片，自动压缩至最长边 640px / JPEG</td><td>档口门头实拍</td><td>拍照或选图，压缩后本地内嵌，不上传服务器</td></tr>
+</tbody>
+</table>
+
+<h2>二、功能清单</h2>
+<table>
+<thead><tr><th class="no">#</th><th>功能</th><th>具体操作</th><th>作用</th></tr></thead>
+<tbody>
+<tr><td class="no">1</td><td class="name">采集录入</td><td>表单填写 7 个字段，点击「保存记录」</td><td>现场逐条录入档口数据</td></tr>
+<tr><td class="no">2</td><td class="name">照片压缩</td><td>拍照 / 选图后自动压缩并预览</td><td>控制照片体积，避免占用过多本地空间</td></tr>
+<tr><td class="no">3</td><td class="name">编辑 / 删除</td><td>记录列表中点「编辑」或「删除」</td><td>现场核对时修改或移除记录</td></tr>
+<tr><td class="no">4</td><td class="name">本地保存</td><td>数据自动存入浏览器本地存储</td><td>刷新页面不丢失，无需联网</td></tr>
+<tr><td class="no">5</td><td class="name">查看 / 筛选</td><td>按楼层、营业状态筛选；关键词搜索名称或位置描述</td><td>快速定位已采集记录</td></tr>
+<tr><td class="no">6</td><td class="name">导出 JSON</td><td>点击「导出 JSON」，含照片</td><td>完整备份，换设备续采</td></tr>
+<tr><td class="no">7</td><td class="name">导出 CSV</td><td>点击「导出 CSV」，字段与金山文档对齐</td><td>贴入在线表格汇总提交</td></tr>
+<tr><td class="no">8</td><td class="name">导入 JSON</td><td>选择此前导出的 JSON 文件</td><td>续采或合并，同名记录覆盖</td></tr>
+<tr><td class="no">9</td><td class="name">载入底稿</td><td>点击「载入 55 条实采底稿」</td><td>以既有数据为起点现场核对，按名称去重</td></tr>
+</tbody>
+</table>
+
+<h2>三、数据口径与说明</h2>
+<div class="note">
+<b>数据来源：</b>字段口径沿用 2026-11-16 学生实地采集的金山文档多维表格（104 行原始记录）。<br>
+<b>底稿：</b>内置 55 条实采数据（1F 21 条 / 2F 16 条 / 3F 18 条），其中 18 条带实拍照片，仅作采集起点，需现场核对更新。<br>
+<b>照片处理：</b>拍照后在浏览器本地压缩，最长边 640px、JPEG 质量 0.7，不上传任何服务器。<br>
+<b>存储位置：</b>数据保存在当前浏览器的本地存储中；清除浏览器数据会丢失，请定期导出 JSON 备份。<br>
+<b>未设置字段：</b>菜品价格、营业时间、评分数据 —— 无可靠来源，不设字段、不作填充。<br>
+<b>导出格式：</b>CSV 共 9 列（编号 / 档口名称 / 楼层 / 方位 / 类别 / 相对位置 / 营业状态 / 照片有无），带 UTF-8 BOM，可直接用 Excel 或在线表格打开。
+</div>
+
+<div class="foot">东苑食堂数据采集工具 · 单文件 HTML · 无外部依赖</div>
+
+</div>
+</body>
+</html>

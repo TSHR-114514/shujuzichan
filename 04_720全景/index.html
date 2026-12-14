@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>海口经济学院 · 720° 全景图集</title>
+<style>
+:root{
+  --bg:#f4f6fb; --card:#fff; --ink:#17233b; --muted:#6b7891;
+  --line:#e3e9f4; --brand:#2563eb; --brand2:#5b9cff;
+  --shadow:0 8px 28px rgba(31,58,110,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"PingFang SC","Microsoft YaHei",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  background:var(--bg);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+
+/* ---------- hero ---------- */
+.hero{background:linear-gradient(125deg,#123a86 0%,#2563eb 52%,#5b9cff 100%);
+  color:#fff;padding:52px 24px 58px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-90px;top:-120px;width:460px;height:460px;
+  border-radius:50%;background:rgba(255,255,255,.08)}
+.hero::before{content:"";position:absolute;right:110px;bottom:-190px;width:300px;height:300px;
+  border-radius:50%;background:rgba(255,255,255,.06)}
+.wrap{max-width:1240px;margin:0 auto;position:relative;z-index:1}
+.tag{display:inline-flex;align-items:center;gap:7px;font-size:13px;letter-spacing:.12em;
+  background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);
+  padding:6px 14px;border-radius:20px;margin-bottom:16px}
+.tag i{width:7px;height:7px;border-radius:50%;background:#8ef0c0;display:block}
+h1{font-size:clamp(30px,4.4vw,50px);font-weight:750;letter-spacing:-.02em;line-height:1.2}
+.hero p{font-size:16px;opacity:.86;margin-top:10px;max-width:680px}
+.stats{display:flex;gap:34px;margin-top:22px;flex-wrap:wrap}
+.stat b{display:block;font-size:25px;font-weight:750;line-height:1.2}
+.stat span{font-size:12px;opacity:.72;letter-spacing:.06em}
+.srcbtn{display:inline-flex;align-items:center;gap:9px;margin-top:24px;background:#fff;color:#1d4ed8;
+  font-size:14px;font-weight:650;padding:11px 19px;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.12);
+  transition:transform .2s,box-shadow .2s}
+.srcbtn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(0,0,0,.18)}
+.srcbtn svg{width:17px;height:17px}
+
+/* ---------- panorama stage ---------- */
+.pano{max-width:1240px;margin:-26px auto 0;padding:0 24px;position:relative;z-index:5}
+.panobox{position:relative;height:clamp(380px,52vw,620px);background:#0d1830;border-radius:16px;
+  overflow:hidden;box-shadow:0 20px 55px rgba(20,45,95,.26)}
+.panobox canvas{display:block;width:100%;height:100%;cursor:grab;touch-action:none}
+.panobox canvas.drag{cursor:grabbing}
+.panobg{position:absolute;inset:0;background:linear-gradient(160deg,#1b3c78,#0a1730);
+  display:flex;align-items:center;justify-content:center;color:rgba(255,255,255,.7);font-size:14px}
+.panoinfo{position:absolute;left:0;right:0;bottom:0;padding:52px 22px 18px;pointer-events:none;
+  background:linear-gradient(transparent,rgba(5,12,30,.82));color:#fff;
+  display:flex;align-items:flex-end;justify-content:space-between;gap:14px}
+.panoinfo .ttl{font-size:21px;font-weight:700;text-shadow:0 2px 10px rgba(0,0,0,.4)}
+.panoinfo .sub{font-size:12px;opacity:.78;margin-top:3px}
+.panoinfo .tip{font-size:12px;opacity:.82;background:rgba(255,255,255,.13);
+  border:1px solid rgba(255,255,255,.2);padding:6px 12px;border-radius:18px;white-space:nowrap}
+.panobtns{position:absolute;top:16px;right:16px;display:flex;gap:8px;z-index:3}
+.pb{background:rgba(10,22,48,.55);border:1px solid rgba(255,255,255,.25);color:#fff;
+  font-size:13px;padding:7px 13px;border-radius:8px;cursor:pointer;backdrop-filter:blur(6px);
+  font-family:inherit;transition:.18s}
+.pb:hover{background:rgba(10,22,48,.8)}
+.panoarrow{position:absolute;top:50%;transform:translateY(-50%);width:44px;height:44px;border-radius:50%;
+  background:rgba(10,22,48,.5);border:1px solid rgba(255,255,255,.25);color:#fff;font-size:26px;
+  cursor:pointer;z-index:3;line-height:1;backdrop-filter:blur(6px)}
+.panoarrow:hover{background:rgba(10,22,48,.78)}
+.panoarrow.l{left:14px}.panoarrow.r{right:14px}
+.panofallback{position:absolute;inset:0;display:none;align-items:center;justify-content:center;
+  color:#fff;text-align:center;padding:30px;background:#101e3c;font-size:15px}
+.panofallback.on{display:flex}
+
+/* ---------- toolbar ---------- */
+.bar{position:sticky;top:0;z-index:20;background:rgba(244,246,251,.92);backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);margin-top:26px}
+.barin{max-width:1240px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;
+  gap:10px;flex-wrap:wrap}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.fbtn{border:1px solid var(--line);background:#fff;color:var(--muted);font-size:13px;
+  padding:7px 15px;border-radius:20px;cursor:pointer;transition:.18s;font-family:inherit}
+.fbtn:hover{border-color:var(--brand2);color:var(--brand)}
+.fbtn.on{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(37,99,235,.25)}
+.count{margin-left:auto;font-size:13px;color:var(--muted)}
+
+/* ---------- gallery ---------- */
+.gallery{max-width:1240px;margin:0 auto;padding:28px 24px 70px;
+  display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border-radius:14px;overflow:hidden;cursor:pointer;box-shadow:var(--shadow);
+  transition:transform .25s,box-shadow .25s;border:1px solid rgba(227,233,244,.8)}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 38px rgba(31,58,110,.15)}
+.thumb{position:relative;aspect-ratio:3/2;overflow:hidden;background:#dfe6f2}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.045)}
+.thumb::after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(8,20,45,.68))}
+.num{position:absolute;top:12px;left:12px;z-index:2;background:rgba(10,24,54,.55);color:#fff;
+  font-size:11px;letter-spacing:.08em;padding:4px 9px;border-radius:6px;backdrop-filter:blur(4px)}
+.ap{position:absolute;right:12px;bottom:12px;z-index:2;background:rgba(37,99,235,.9);color:#fff;
+  font-size:11px;padding:3px 9px;border-radius:12px}
+.meta{padding:12px 16px 15px;display:flex;align-items:center;justify-content:space-between}
+.meta .kind{font-size:12px;color:var(--muted)}
+.meta .open{font-size:12px;color:var(--brand);font-weight:600}
+.empty{grid-column:1/-1;text-align:center;padding:70px 0;color:var(--muted)}
+
+/* ---------- footer ---------- */
+footer{background:#fff;border-top:1px solid var(--line);padding:28px 24px;text-align:center;
+  color:var(--muted);font-size:13px}
+footer a{color:var(--brand)}
+
+/* ---------- lightbox ---------- */
+.lb{position:fixed;inset:0;background:rgba(8,14,28,.97);z-index:100;display:none;
+  flex-direction:column;padding:14px 20px 12px}
+.lb.show{display:flex}
+.lbtop{display:flex;align-items:center;justify-content:space-between;gap:14px;color:#fff;padding:0 4px 12px}
+.lbtop h3{font-size:19px;font-weight:650}
+.lbtop .tools{display:flex;gap:8px;align-items:center}
+.tbtn{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);color:#fff;
+  padding:8px 14px;border-radius:8px;cursor:pointer;font-size:13px;font-family:inherit}
+.tbtn:hover{background:rgba(255,255,255,.22)}
+.tbtn.on{background:#fff;color:#17233b}
+.lbstage{flex:1;min-height:0;position:relative;display:flex;align-items:center;justify-content:center}
+.lbstage canvas{width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+.lbstage canvas.drag{cursor:grabbing}
+.lbstage img{max-width:100%;max-height:100%;object-fit:contain;border-radius:6px;user-select:none}
+.lbstage .flat{display:none}
+.lbstage.photo canvas{display:none}
+.lbstage.photo .flat{display:block}
+.arrow{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.22);color:#fff;font-size:24px;
+  cursor:pointer;z-index:4;line-height:1}
+.arrow:hover{background:rgba(255,255,255,.25)}
+.prev{left:12px}.next{right:12px}
+.lbfoot{color:rgba(255,255,255,.62);font-size:12px;text-align:center;padding-top:10px}
+
+@media(max-width:900px){.gallery{grid-template-columns:repeat(2,1fr)}.stats{gap:22px}}
+@media(max-width:560px){
+  .gallery{grid-template-columns:1fr;gap:14px}.hero{padding:40px 20px 52px}
+  .count{width:100%;margin-left:0}.pano{padding:0 12px}.panobox{height:360px}
+  .panoinfo .tip{display:none}.panoarrow{width:36px;height:36px;font-size:20px}
+  .lbtop{flex-direction:column;align-items:flex-start;gap:8px}.arrow{width:36px;height:36px;font-size:19px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="tag"><i></i>720° PANORAMA COLLECTION</div>
+    <h1>海口经济学院<br>720° 全景图集</h1>
+    <p>从 720 云校园全景提取的实景影像。下方为可交互全景，拖动环视、滚轮缩放；点击图集可单独查看全景。</p>
+    <div class="stats">
+      <div class="stat"><b>54</b><span>实景场景</span></div>
+      <div class="stat"><b>360°</b><span>全景环视</span></div>
+      <div class="stat"><b>静 态</b><span>网页交付</span></div>
+    </div>
+    <a class="srcbtn" href="https://www.720yun.com/vr/d73jt5hOvm3" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6M10 14 21 3"/></svg>
+      打开 720 云原始全景
+    </a>
+  </div>
+</header>
+
+<section class="pano">
+  <div class="panobox" id="panobox">
+    <div class="panobg" id="panobg">正在载入全景…</div>
+    <canvas id="mainCanvas"></canvas>
+    <div class="panofallback" id="fallback">当前浏览器不支持 WebGL，请点击下方照片查看，或使用最新版 Chrome / Edge 浏览器。</div>
+    <button class="panoarrow l" id="mainPrev" aria-label="上一场景">‹</button>
+    <button class="panoarrow r" id="mainNext" aria-label="下一场景">›</button>
+    <div class="panobtns">
+      <button class="pb" id="mainReset">重置视角</button>
+      <button class="pb" id="mainFull">全屏</button>
+    </div>
+    <div class="panoinfo">
+      <div><div class="ttl" id="mainTitle">航拍全景</div><div class="sub" id="mainSub">1 / 54 · 拖动环视，滚轮缩放</div></div>
+      <div class="tip">按住拖动 360° 环视　·　滚轮缩放</div>
+    </div>
+  </div>
+</section>
+
+<div class="bar"><div class="barin">
+  <div class="filters" id="filters"></div>
+  <div class="count" id="count"></div>
+</div></div>
+
+<main class="gallery" id="gallery"></main>
+
+<footer>
+  素材来源：<a href="https://www.720yun.com/vr/d73jt5hOvm3" target="_blank" rel="noopener">720 云 · 海口经济学院校园全景 VR</a>
+  ｜ 本页面为静态整理版，影像版权归原作者所有
+</footer>
+
+<div class="lb" id="lb">
+  <div class="lbtop">
+    <h3 id="lbTitle"></h3>
+    <div class="tools">
+      <button class="tbtn" id="modeBtn">照片模式</button>
+      <button class="tbtn" id="closeBtn">关闭 ✕</button>
+    </div>
+  </div>
+  <div class="lbstage" id="lbstage">
+    <canvas id="lbCanvas"></canvas>
+    <img class="flat" id="lbImg" alt="">
+    <button class="arrow prev" id="prevBtn">‹</button>
+    <button class="arrow next" id="nextBtn">›</button>
+  </div>
+  <div class="lbfoot" id="lbFoot"></div>
+</div>
+
+<script>
+const DATA = [{"id":0,"name":"航拍全景","photo":"images/p00.jpg","wide":"images/w00.jpg","yaw":4.31815,"pitch":-0.47009,"square":false,"category":1},{"id":1,"name":"田径场","photo":"images/p01.jpg","wide":"images/w01.jpg","yaw":-5.13006,"pitch":-0.25644,"square":true,"category":1},{"id":2,"name":"校门","photo":"images/p02.jpg","wide":"images/w02.jpg","yaw":0.03573,"pitch":0.23611,"square":false,"category":1},{"id":3,"name":"校训石","photo":"images/p03.jpg","wide":"images/w03.jpg","yaw":-0.01518,"pitch":0.1127,"square":false,"category":1},{"id":4,"name":"传媒学院","photo":"images/p04.jpg","wide":"images/w04.jpg","yaw":0.00311,"pitch":0.4334,"square":false,"category":1},{"id":5,"name":"艺术长廊","photo":"images/p05.jpg","wide":"images/w05.jpg","yaw":-0.24004,"pitch":0.01244,"square":false,"category":1},{"id":6,"name":"博物馆","photo":"images/p06.jpg","wide":"images/w06.jpg","yaw":-0.0,"pitch":-0.0,"square":false,"category":1},{"id":7,"name":"美术馆","photo":"images/p07.jpg","wide":"images/w07.jpg","yaw":-3.05893,"pitch":0.03409,"square":false,"category":1},{"id":8,"name":"北苑篮球场","photo":"images/p08.jpg","wide":"images/w08.jpg","yaw":-0.0,"pitch":-0.0,"square":false,"category":1},{"id":9,"name":"大剧院（芭蕾舞学院）","photo":"images/p09.jpg","wide":"images/w09.jpg","yaw":0.00311,"pitch":0.21591,"square":false,"category":1},{"id":10,"name":"大剧院（内景）","photo":"images/p10.jpg","wide":"images/w10.jpg","yaw":0.00777,"pitch":0.22991,"square":false,"category":1},{"id":11,"name":"第一教学大楼（中庭）","photo":"images/p11.jpg","wide":"images/w11.jpg","yaw":0.00536,"pitch":0.50169,"square":false,"category":1},{"id":12,"name":"第一教学楼","photo":"images/p12.jpg","wide":"images/w12.jpg","yaw":-0.04349,"pitch":0.03728,"square":false,"category":1},{"id":13,"name":"图书馆 行政楼","photo":"images/p13.jpg","wide":"images/w13.jpg","yaw":1.17105,"pitch":-0.14933,"square":false,"category":1},{"id":14,"name":"图书馆（内景）","photo":"images/p14.jpg","wide":"images/w14.jpg","yaw":-0.01087,"pitch":0.21902,"square":false,"category":1},{"id":15,"name":"电竞室","photo":"images/p15.jpg","wide":"images/w15.jpg","yaw":-1.98997,"pitch":0.00733,"square":false,"category":1},{"id":16,"name":"电影大楼","photo":"images/p16.jpg","wide":"images/w16.jpg","yaw":-0.01087,"pitch":0.29826,"square":false,"category":1},{"id":17,"name":"东门教师活动中心","photo":"images/p17.jpg","wide":"images/w17.jpg","yaw":-0.01398,"pitch":0.31378,"square":false,"category":1},{"id":18,"name":"东苑足球场","photo":"images/p18.jpg","wide":"images/w18.jpg","yaw":-4.69818,"pitch":-0.19844,"square":false,"category":1},{"id":19,"name":"东苑篮球场","photo":"images/p19.jpg","wide":"images/w19.jpg","yaw":-7.97629,"pitch":-0.58236,"square":false,"category":1},{"id":20,"name":"东苑食堂","photo":"images/p20.jpg","wide":"images/w20.jpg","yaw":0.04833,"pitch":0.30765,"square":false,"category":1},{"id":21,"name":"东苑食堂（内景）","photo":"images/p21.jpg","wide":"images/w21.jpg","yaw":0.20586,"pitch":0.00545,"square":false,"category":1},{"id":22,"name":"工程大楼","photo":"images/p22.jpg","wide":"images/w22.jpg","yaw":-0.0,"pitch":0.44579,"square":false,"category":1},{"id":23,"name":"海经影棚","photo":"images/p23.jpg","wide":"images/w23.jpg","yaw":0.0022,"pitch":0.30025,"square":false,"category":1},{"id":24,"name":"创新创业大楼","photo":"images/p24.jpg","wide":"images/w24.jpg","yaw":-16.07188,"pitch":0.01881,"square":false,"category":1},{"id":25,"name":"行政大楼 大堂","photo":"images/p25.jpg","wide":"images/w25.jpg","yaw":0.10718,"pitch":0.2796,"square":false,"category":1},{"id":26,"name":"驾校","photo":"images/p26.jpg","wide":"images/w26.jpg","yaw":-3.28459,"pitch":-0.15746,"square":false,"category":1},{"id":27,"name":"南音琴房","photo":"images/p27.jpg","wide":"images/w27.jpg","yaw":0.03728,"pitch":0.25319,"square":false,"category":1},{"id":28,"name":"南苑综合大楼（海口经济学院附属艺术学校）","photo":"images/p28.jpg","wide":"images/w28.jpg","yaw":-0.0,"pitch":0.18485,"square":false,"category":1},{"id":29,"name":"人工湖（音乐舞台）","photo":"images/p29.jpg","wide":"images/w29.jpg","yaw":0.03883,"pitch":-0.08233,"square":false,"category":1},{"id":30,"name":"人工湖","photo":"images/p30.jpg","wide":"images/w30.jpg","yaw":-0.08725,"pitch":-0.03917,"square":true,"category":1},{"id":31,"name":"匹克球场","photo":"images/p31.jpg","wide":"images/w31.jpg","yaw":-4.08004,"pitch":0.05447,"square":false,"category":1},{"id":32,"name":"沙滩排球场","photo":"images/p32.jpg","wide":"images/w32.jpg","yaw":-7.88555,"pitch":-0.52355,"square":false,"category":1},{"id":33,"name":"沙排小吃街","photo":"images/p33.jpg","wide":"images/w33.jpg","yaw":0.13095,"pitch":0.04519,"square":false,"category":1},{"id":34,"name":"实验中心","photo":"images/p34.jpg","wide":"images/w34.jpg","yaw":0.00777,"pitch":0.23921,"square":false,"category":1},{"id":35,"name":"体育馆","photo":"images/p35.jpg","wide":"images/w35.jpg","yaw":0.01087,"pitch":0.21747,"square":false,"category":1},{"id":36,"name":"音乐厅","photo":"images/p36.jpg","wide":"images/w36.jpg","yaw":1.32486,"pitch":0.07135,"square":false,"category":1},{"id":37,"name":"网球场","photo":"images/p37.jpg","wide":"images/w37.jpg","yaw":-0.12271,"pitch":-0.00621,"square":false,"category":1},{"id":38,"name":"西苑食堂","photo":"images/p38.jpg","wide":"images/w38.jpg","yaw":0.00311,"pitch":0.29048,"square":false,"category":1},{"id":39,"name":"西苑食堂（内景）","photo":"images/p39.jpg","wide":"images/w39.jpg","yaw":0.02712,"pitch":-0.02608,"square":false,"category":1},{"id":40,"name":"南洋小街","photo":"images/p40.jpg","wide":"images/w40.jpg","yaw":-0.05868,"pitch":0.2559,"square":false,"category":1},{"id":41,"name":"中马国际学院","photo":"images/p41.jpg","wide":"images/w41.jpg","yaw":-0.02019,"pitch":0.25475,"square":false,"category":1},{"id":42,"name":"校史馆","photo":"images/p42.jpg","wide":"images/w42.jpg","yaw":-0.11495,"pitch":-0.00777,"square":false,"category":1},{"id":43,"name":"艺术大楼 中庭","photo":"images/p43.jpg","wide":"images/w43.jpg","yaw":-9.46166,"pitch":0.03932,"square":false,"category":1},{"id":44,"name":"艺术大楼","photo":"images/p44.jpg","wide":"images/w44.jpg","yaw":-0.02019,"pitch":0.21591,"square":false,"category":1},{"id":45,"name":"南苑剧场","photo":"images/p45.jpg","wide":"images/w45.jpg","yaw":-0.03826,"pitch":0.27925,"square":false,"category":1},{"id":46,"name":"南苑舞蹈大楼","photo":"images/p46.jpg","wide":"images/w46.jpg","yaw":0.04147,"pitch":0.27091,"square":false,"category":1},{"id":47,"name":"南苑食堂","photo":"images/p47.jpg","wide":"images/w47.jpg","yaw":-0.01965,"pitch":0.49787,"square":false,"category":1},{"id":48,"name":"南苑食堂（内景）","photo":"images/p48.jpg","wide":"images/w48.jpg","yaw":-4.48276,"pitch":0.14423,"square":false,"category":1},{"id":49,"name":"游泳馆（室内）","photo":"images/p49.jpg","wide":"images/w49.jpg","yaw":0.03262,"pitch":0.0233,"square":false,"category":1},{"id":50,"name":"游泳馆","photo":"images/p50.jpg","wide":"images/w50.jpg","yaw":-0.01553,"pitch":0.19883,"square":false,"category":1},{"id":51,"name":"游泳池","photo":"images/p51.jpg","wide":"images/w51.jpg","yaw":0.99575,"pitch":0.06528,"square":false,"category":1},{"id":52,"name":"电影院","photo":"images/p52.jpg","wide":"images/w52.jpg","yaw":-0.49466,"pitch":-0.27386,"square":false,"category":1},{"id":53,"name":"数字展馆","photo":"images/p53.jpg","wide":"images/w53.jpg","yaw":-6.84427,"pitch":-0.06002,"square":false,"category":1}];
+const CATS = ["全部","航拍","教学科研","体育运动","艺术设计","校园生活","其他"];
+function catOf(n){
+  if(/航拍/.test(n)) return "航拍";
+  if(/音乐|美术|艺术|剧院|剧场|影棚|琴房|舞蹈|长廊|电影/.test(n)) return "艺术设计";
+  if(/场|体育|游泳|网球|排球|篮球|足球|跑道/.test(n)) return "体育运动";
+  if(/教学|大楼|图书|实验|实训|学院|博物馆|校史|展馆|传媒|创新/.test(n)) return "教学科研";
+  if(/食堂|小吃|校门|校训|活动中心|行政|驾校|街/.test(n)) return "校园生活";
+  return "其他";
+}
+DATA.forEach(d=>d.cat=catOf(d.name));
+
+/* ================= WebGL equirectangular viewer ================= */
+const VS = `attribute vec2 aPos; varying vec2 vUv;
+void main(){vUv=aPos;gl_Position=vec4(aPos,0.0,1.0);}`;
+const FS = `precision highp float;
+uniform sampler2D uTex; uniform vec2 uAng; uniform float uFov; uniform vec2 uRes;
+varying vec2 vUv;
+void main(){
+  float t=tan(uFov*0.5);
+  vec3 ray=vec3(vUv.x*(uRes.x/uRes.y)*t, vUv.y*t, -1.0);
+  float cp=cos(uAng.y),sp=sin(uAng.y);
+  vec3 r1=vec3(ray.x, ray.y*cp-ray.z*sp, ray.y*sp+ray.z*cp);
+  float cy=cos(uAng.x),sy=sin(uAng.x);
+  vec3 d=vec3(r1.x*cy+r1.z*sy, r1.y, -r1.x*sy+r1.z*cy);
+  d=normalize(d);
+  float u=atan(d.x,-d.z)/6.28318530718+0.5;
+  float v=asin(clamp(d.y,-1.0,1.0))/3.14159265359+0.5;
+  gl_FragColor=texture2D(uTex,vec2(u,v));
+}`;
+function compile(gl,type,src){
+  const s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);
+  if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw new Error(gl.getShaderInfoLog(s));
+  return s;
+}
+class PanoViewer{
+  constructor(canvas){
+    this.c=canvas;
+    this.gl=canvas.getContext('webgl',{antialias:true})||canvas.getContext('experimental-webgl');
+    if(!this.gl)return;
+    const gl=this.gl,p=gl.createProgram();
+    gl.attachShader(p,compile(gl,gl.VERTEX_SHADER,VS));
+    gl.attachShader(p,compile(gl,gl.FRAGMENT_SHADER,FS));
+    gl.linkProgram(p);
+    if(!gl.getProgramParameter(p,gl.LINK_STATUS))throw new Error(gl.getProgramInfoLog(p));
+    gl.useProgram(p);this.p=p;
+    const buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);
+    gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
+    const a=gl.getAttribLocation(p,'aPos');
+    gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
+    this.uAng=gl.getUniformLocation(p,'uAng');
+    this.uFov=gl.getUniformLocation(p,'uFov');
+    this.uRes=gl.getUniformLocation(p,'uRes');
+    this.uTex=gl.getUniformLocation(p,'uTex');
+    const tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);
+    gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+    gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);
+    gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);
+    gl.pixelStorei(gl.UNPACK_FLIP_Y_WEBGL,true);
+    gl.uniform1i(this.uTex,0);
+    this.tex=tex;
+    this.yaw=0;this.pitch=0;this.fov=Math.PI/3;this.tgtYaw=0;this.tgtPitch=0;this.ready=false;
+    this.bind();
+  }
+  bind(){
+    const c=this.c;let last=null;
+    const down=e=>{last={x:e.clientX,y:e.clientY};c.classList.add('drag');e.preventDefault();};
+    const move=e=>{
+      if(!last)return;
+      this.tgtYaw+=(e.clientX-last.x)*0.005;
+      this.tgtPitch=Math.max(-1.45,Math.min(1.45,this.tgtPitch+(e.clientY-last.y)*0.005));
+      last={x:e.clientX,y:e.clientY};
+    };
+    const up=()=>{last=null;c.classList.remove('drag');};
+    c.addEventListener('mousedown',down);
+    window.addEventListener('mousemove',move);
+    window.addEventListener('mouseup',up);
+    c.addEventListener('touchstart',e=>{if(e.touches.length===1)down(e.touches[0]);},{passive:true});
+    c.addEventListener('touchmove',e=>{if(e.touches.length===1)move(e.touches[0]);},{passive:true});
+    c.addEventListener('touchend',up);
+    c.addEventListener('wheel',e=>{e.preventDefault();this.fov=Math.max(0.28,Math.min(2.1,this.fov+e.deltaY*0.0012));},{passive:false});
+    window.addEventListener('resize',()=>this.resize());
+  }
+  resize(){
+    if(!this.gl)return;
+    const dpr=Math.min(window.devicePixelRatio||1,2);
+    const w=Math.max(1,Math.round(this.c.clientWidth*dpr));
+    const h=Math.max(1,Math.round(this.c.clientHeight*dpr));
+    if(this.c.width!==w||this.c.height!==h){this.c.width=w;this.c.height=h;}
+    this.gl.viewport(0,0,w,h);
+  }
+  load(d){
+    if(!this.gl)return;
+    this.ready=false;
+    const gl=this.gl,img=new Image();
+    img.onload=()=>{
+      gl.bindTexture(gl.TEXTURE_2D,this.tex);
+      gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,img);
+      this.tgtYaw=d.yaw||0;this.tgtPitch=d.pitch||0;
+      this.yaw=this.tgtYaw;this.pitch=this.tgtPitch;this.fov=Math.PI/3;
+      this.ready=true;
+      document.getElementById('panobg').style.display='none';
+    };
+    img.src=d.wide;
+  }
+  reset(d){if(!d)return;this.tgtYaw=d.yaw||0;this.tgtPitch=d.pitch||0;this.fov=Math.PI/3;}
+  draw(){
+    if(!this.gl||!this.ready)return;
+    const gl=this.gl;
+    this.resize();
+    this.yaw+=(this.tgtYaw-this.yaw)*0.16;
+    this.pitch+=(this.tgtPitch-this.pitch)*0.16;
+    gl.useProgram(this.p);
+    gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,this.tex);
+    gl.uniform2f(this.uAng,this.yaw,this.pitch);
+    gl.uniform1f(this.uFov,this.fov);
+    gl.uniform2f(this.uRes,this.c.width,this.c.height);
+    gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+  }
+}
+const mainV=new PanoViewer(document.getElementById('mainCanvas'));
+const lbV=new PanoViewer(document.getElementById('lbCanvas'));
+if(!mainV.gl||!lbV.gl)document.getElementById('fallback').classList.add('on');
+function loop(){mainV.draw();lbV.draw();requestAnimationFrame(loop);}
+
+/* ================= gallery ================= */
+let cur="全部",list=[],idx=0,panoMode=true;
+const gallery=document.getElementById("gallery");
+const filters=document.getElementById("filters");
+const count=document.getElementById("count");
+CATS.forEach(c=>{
+  const b=document.createElement("button");
+  b.className="fbtn"+(c===cur?" on":"");b.textContent=c;
+  b.onclick=()=>{cur=c;render();[...filters.children].forEach(x=>x.classList.toggle("on",x.textContent===c));};
+  filters.appendChild(b);
+});
+function render(){
+  list=DATA.filter(d=>cur==="全部"||d.cat===cur);
+  count.textContent=`显示 ${list.length} / ${DATA.length} 个场景`;
+  gallery.innerHTML=list.length?list.map((d,i)=>`
+    <article class="card" data-i="${i}">
+      <div class="thumb"><span class="num">${String(d.id+1).padStart(2,"0")}</span>
+        ${d.square?'':`<span class="ap">360°</span>`}
+        <img src="${d.photo}" alt="${d.name}" loading="lazy"></div>
+      <div class="meta"><span class="kind">${d.cat}</span><span class="open">查看 ↗</span></div>
+    </article>`).join(""):`<div class="empty">该分类暂无场景</div>`;
+  gallery.querySelectorAll(".card").forEach(el=>el.onclick=()=>openLB(+el.dataset.i));
+}
+render();
+
+/* ================= main panorama ================= */
+let mainIdx=0;
+function showMain(i){
+  mainIdx=(i+DATA.length)%DATA.length;
+  const d=DATA[mainIdx];
+  document.getElementById('mainTitle').textContent=d.name;
+  document.getElementById('mainSub').textContent=`${mainIdx+1} / ${DATA.length} · ${d.cat} · 拖动环视，滚轮缩放`;
+  mainV.load(d);
+}
+document.getElementById('mainPrev').onclick=()=>showMain(mainIdx-1);
+document.getElementById('mainNext').onclick=()=>showMain(mainIdx+1);
+document.getElementById('mainReset').onclick=()=>mainV.reset(DATA[mainIdx]);
+document.getElementById('mainFull').onclick=()=>{
+  const el=document.getElementById('panobox');
+  if(document.fullscreenElement)document.exitFullscreen();else el.requestFullscreen&&el.requestFullscreen();
+};
+showMain(0);
+loop();
+
+/* ================= lightbox ================= */
+const lb=document.getElementById("lb"),lbImg=document.getElementById("lbImg");
+const stage=document.getElementById("lbstage"),modeBtn=document.getElementById("modeBtn");
+function showLB(){
+  const d=list[idx];
+  document.getElementById("lbTitle").textContent=d.name;
+  document.getElementById("lbFoot").textContent=`${idx+1} / ${list.length} · ${d.cat}　|　拖动环视 · 滚轮缩放`;
+  panoMode=!d.square;
+  stage.classList.toggle('photo',!panoMode);
+  modeBtn.textContent=panoMode?"照片模式":"全景模式";
+  modeBtn.classList.toggle("on",panoMode);
+  if(panoMode)lbV.load(d);else lbImg.src=d.photo;
+}
+function openLB(i){idx=i;lb.classList.add("show");showLB();}
+function closeLB(){lb.classList.remove("show");}
+function step(n){idx=(idx+n+list.length)%list.length;showLB();}
+document.getElementById("closeBtn").onclick=closeLB;
+document.getElementById("prevBtn").onclick=()=>step(-1);
+document.getElementById("nextBtn").onclick=()=>step(1);
+modeBtn.onclick=()=>{
+  panoMode=!panoMode;
+  stage.classList.toggle('photo',!panoMode);
+  modeBtn.textContent=panoMode?"照片模式":"全景模式";
+  modeBtn.classList.toggle("on",panoMode);
+  if(panoMode)lbV.load(list[idx]);
+};
+lb.onclick=e=>{if(e.target===lb)closeLB();};
+document.addEventListener("keydown",e=>{
+  if(!lb.classList.contains("show"))return;
+  if(e.key==="Escape")closeLB();
+  if(e.key==="ArrowLeft")step(-1);
+  if(e.key==="ArrowRight")step(1);
+});
+const hash=location.hash.match(/scene=(\d+)/);
+if(hash){const n=+hash[1],li=list.findIndex(x=>x.id===n);if(li>=0)openLB(li);}
+</script>
+</body>
+</html>

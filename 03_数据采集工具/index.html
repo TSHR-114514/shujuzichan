@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>东苑食堂 · 工具集合</title>
+<style>
+:root{--bg:#faf8f5;--surface:#fff;--ink:#2b2622;--muted:#8a8179;--line:#e8e1d8;--brand:#c8613a;--brand-soft:#fbe9e0;--open:#2e8b6b;--shadow:0 2px 12px rgba(60,45,30,.07)}
+*{box-sizing:border-box}
+body{margin:0;padding:48px 20px 60px;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:14px;line-height:1.7}
+.page{max-width:860px;margin:0 auto}
+h1{font-size:24px;font-weight:600;margin:0 0 4px}
+.sub{font-size:12px;color:var(--muted);margin-bottom:28px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:720px){.grid{grid-template-columns:1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:var(--shadow);text-decoration:none;color:inherit;display:block;transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-2px);border-color:var(--brand)}
+.num{font-size:11px;color:var(--brand);font-weight:600;letter-spacing:1px}
+.card h2{font-size:17px;font-weight:600;margin:8px 0 6px}
+.card p{font-size:12px;color:var(--muted);margin:0 0 14px;min-height:56px}
+.go{display:inline-block;font-size:12px;color:var(--brand);background:var(--brand-soft);padding:5px 12px;border-radius:20px}
+.note{margin-top:26px;font-size:11.5px;color:var(--muted);line-height:1.9}
+</style>
+</head>
+<body>
+<div class="page">
+<h1>东苑食堂 · 工具集合</h1>
+<div class="sub">海口经济学院 · 24城规《数据资产导论》课程作业</div>
+<div class="grid">
+  <a class="card" href="collector.html">
+    <div class="num">01 / 数据采集</div>
+    <h2>数据采集工具</h2>
+    <p>现场录入档口数据，拍照自动压缩，本地保存，导出 JSON 与 CSV。手机可填。</p>
+    <span class="go">打开工具 →</span>
+  </a>
+  <a class="card" href="guide.html">
+    <div class="num">02 / 查询展示</div>
+    <h2>食客助手</h2>
+    <p>按名称、楼层、方位、营业状态检索 55 条档口数据，平面落位图与信息卡。</p>
+    <span class="go">打开工具 →</span>
+  </a>
+  <a class="card" href="spec.html">
+    <div class="num">03 / 说明文档</div>
+    <h2>工具说明表</h2>
+    <p>采集字段、功能清单与数据口径汇总表，可直接打印为 PDF。</p>
+    <span class="go">查看说明 →</span>
+  </a>
+</div>
+<div class="note">
+  数据口径：档口名称、楼层、方位、类别、相对位置与营业状态来自 2026-11-16 学生实地采集（共 55 条，18 条带实拍照片）。<br>
+  位置按方位与相邻关系落位，为示意非测绘坐标；未设置价格、营业时间与评分字段。
+</div>
+</div>
+</body>
+</html>
