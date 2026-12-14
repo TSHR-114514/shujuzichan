@@ -1,6 +1,6 @@
 import json, re, pathlib
 
-SRC = pathlib.Path(r"C:/Users/许延皓/WorkBuddy/2026-11-18-10-39-16/canteen3d/index.html")
+SRC = pathlib.Path(r"C:/Users/<用户名>/WorkBuddy/2026-11-18-10-39-16/canteen3d/index.html")
 OUT = pathlib.Path(__file__).parent / "data.json"
 
 s = SRC.read_text(encoding="utf-8")
